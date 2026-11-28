@@ -1,6 +1,24 @@
 {
   "newsletters": [
     {
+      "id": "28bb1859",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-11-28",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "PitchBook identifies three major AI investment bets for 2027: edge AI for autonomous robots, nuclear power for data center infrastructure, and task-specific/industry-specific foundation models. The analysis frames AI as the fourth major technological revolution in 250 years, expecting 100 million robots annually by 2036 and a 4x increase in data center electricity consumption within 7-9 years, while noting that Nvidia's stricter infrastructure financing guardrails pose stress tests for the AI venture ecosystem.",
+      "keyTakeaways": [
+        "Edge AI and on-device processing represent a major allocation opportunity, with expectations for 500+ million robots annually by 2040 driving immense demand for fast, cheap compute at the device level rather than centralized cloud infrastructure.",
+        "Nuclear power infrastructure plays a critical but overlooked role in AI's growth: data center electricity needs will quadruple in 7-9 years, and small modular reactors designed for assembly-line production offer faster, cheaper alternatives to grid/pipeline connections that are currently backlogged.",
+        "Foundation models remain venture-fertile ground despite Anthropic's $1.7T IPO, as task-specific and industry-specific models for coding, finance, healthcare, law, and video will fragment the market and create multiple generational companies rather than winner-take-all dynamics."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 8,
+      "originalTitle": "Our AI bets for 2027"
+    },
+    {
       "id": "14568c0f",
       "title": "Maddyness",
       "source": "Maddyness",
@@ -25951,14 +25969,14 @@
   ],
   "themes": [
     {
+      "name": "VC & Deal Flow",
+      "color": "#E84B2E",
+      "count": 597
+    },
+    {
       "name": "European VC",
       "color": "#059669",
       "count": 154
-    },
-    {
-      "name": "VC & Deal Flow",
-      "color": "#E84B2E",
-      "count": 596
     },
     {
       "name": "Deep Tech & Science",
@@ -25981,5 +25999,5 @@
       "count": 61
     }
   ],
-  "lastUpdated": "2026-11-27T17:04:50.881568Z"
+  "lastUpdated": "2026-11-28T15:53:36.617989Z"
 }
