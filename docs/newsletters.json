@@ -1,6 +1,42 @@
 {
   "newsletters": [
     {
+      "id": "b1c8944b",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-11-29",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Limited partners increasingly face conflicts of interest in continuation vehicle deals as they simultaneously sit on advisory committees while holding investments through secondaries funds or affiliate entities, creating potential incentives to underprice assets. Industry guidance from ILPA highlights these structural conflicts, though academic research suggests standard CV contracts actually incentivize GPs to push prices higher, with the real risk emerging from specific scenarios like secondaries arms providing kickbacks. Record $121 billion in global secondaries volume in H1 2026\u2014with GP-led deals comprising 54%\u2014suggests these conflicts will intensify as LP portfolio complexity grows.",
+      "keyTakeaways": [
+        "LPAC members can now be simultaneously invested through multiple arms of their organizations (direct stakes, secondaries funds, debt positions, sponsor commitments), creating undisclosed conflicts that disclosure alone may not adequately address.",
+        "The traditional assumption that GPs want low continuation vehicle prices is flawed; standard contracts actually reward GPs for higher pricing, shifting conflict risk to multi-armed LP investors seeking better secondary returns.",
+        "With secondaries reaching record volumes and GP-led deals dominating the market, LP governance structures designed for simpler fund portfolios are breaking down, requiring more robust conflict management frameworks than current disclosure practices."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 5,
+      "originalTitle": "Can investors police their own deals?"
+    },
+    {
+      "id": "0c268b99",
+      "title": "Fintech Business Weekly",
+      "source": "Jason Mikula",
+      "date": "2026-11-29",
+      "theme": "Fintech",
+      "themeColor": "#0D9488",
+      "region": "Global",
+      "summary": "Evolve Bank & Trust's Q3 results show stabilization in fintech partnership revenues despite ongoing Synapse-related litigation, with deposits and assets largely flat quarter-over-quarter at approximately $990 million and $1.2 billion respectively. The bank faces structural challenges including heavy reliance on brokered deposits (30%+ of base) and over 40% uninsured deposits, while year-over-year metrics remain pressured with assets down 12% and deposits down 7% versus 2025. Net deposit and referral fees rebounded 24% quarter-over-quarter though still down nearly 50% year-over-year, suggesting a bottoming effect in partnership revenue after earlier declines.",
+      "keyTakeaways": [
+        "Evolve's fintech partnership revenue appears to have stabilized, with deposit/referral fees up 24% QoQ, potentially signaling that client departures post-Synapse have plateaued\u2014critical for assessing whether the bank can retain its fintech customer base through ongoing litigation.",
+        "The composition of Evolve's funding base presents regulatory and operational risk: over 30% brokered deposits and 40%+ uninsured deposits create vulnerability to deposit flight and limit the bank's strategic optionality in a rising-rate environment.",
+        "Year-over-year declines of 12% in assets and 7% in deposits indicate the Synapse collapse continues to inflict material damage to Evolve's growth trajectory, suggesting investors should monitor Q4 results closely for signs of stabilization versus continued contraction in the fintech partnership ecosystem."
+      ],
+      "url": "https://fintechbusinessweekly.substack.com",
+      "readTime": 8,
+      "originalTitle": "Q3 Call Reports: Checking In On Evolve & Varo"
+    },
+    {
       "id": "28bb1859",
       "title": "PitchBook",
       "source": "PitchBook",
@@ -25971,7 +26007,12 @@
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 597
+      "count": 598
+    },
+    {
+      "name": "Fintech",
+      "color": "#0D9488",
+      "count": 62
     },
     {
       "name": "European VC",
@@ -25992,12 +26033,7 @@
       "name": "Strategy & Thesis",
       "color": "#0891B2",
       "count": 41
-    },
-    {
-      "name": "Fintech",
-      "color": "#0D9488",
-      "count": 61
     }
   ],
-  "lastUpdated": "2026-11-28T15:53:36.617989Z"
+  "lastUpdated": "2026-11-29T15:56:46.102517Z"
 }
