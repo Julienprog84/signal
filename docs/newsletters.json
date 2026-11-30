@@ -1,6 +1,132 @@
 {
   "newsletters": [
     {
+      "id": "0d993ece",
+      "title": "Maddyness",
+      "source": "Maddyness",
+      "date": "2026-11-30",
+      "theme": "European VC",
+      "themeColor": "#059669",
+      "region": "Europe",
+      "summary": "French tech ecosystem is repositioning itself beyond the \"Startup Nation\" branding after a decade of Macron-era policy, now seeking recognition as a strategic economic pillar ahead of 2027 elections. The government launched French Tech Nova, a new program targeting 36 mature startups founded by underrepresented entrepreneurs, aiming to scale them toward unicorn status. Meanwhile, the sector faces a paradox: while France pursues technological sovereignty through startup initiatives, the CNRS\u2014Europe's premier research institute and source of many deeptech startups\u2014faces severe funding crisis.",
+      "keyTakeaways": [
+        "French tech ecosystem is shifting from startup-focused incentives to scaling programs for mature companies; investors should monitor French Tech Nova's 36 laureates as potential acquisition or growth stage targets with government backing.",
+        "Structural risk: government-backed unicorn ambitions are undermined by underfunding of foundational research at CNRS, threatening the pipeline of deeptech innovation and creating medium-term capital allocation inefficiencies.",
+        "Executive talent acquisition accelerating\u2014former Amazon France head joining Agryco signals confidence in agricultural tech as a European scaling opportunity, suggesting consolidation and professionalization in underutilized sectors."
+      ],
+      "url": "https://www.maddyness.com",
+      "readTime": 8,
+      "originalTitle": "30.11 - La tech fran\u00e7aise veut sortir du clich\u00e9 de la \u00abStartup Nation\u00bb"
+    },
+    {
+      "id": "94505ca3",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-11-30",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Private credit fundraising reached $225 billion in the first nine months of 2026, but the number of funds closing has plummeted to 136 from 349 in 2025, indicating mega-funds are consolidating capital while smaller managers struggle amid concerns about mounting distress and AI's impact on software loans. Health and wellness companies are driving exit activity, with the Procter & Gamble acquisition of Thorne Research for $3.8 billion signaling strong strategic buyer appetite outside traditional food industries. Clean energy PE is on pace for a record year with $126.5 billion in deal value driven by data center power demand and electrification trends.",
+      "keyTakeaways": [
+        "Capital concentration risk: mega-funds captured 63.5% of private credit commitments in 2026 versus 37.1% in 2025, suggesting LP caution is weeding out smaller managers despite strong overall fundraising\u2014investors should monitor consolidation trends and fund manager concentration in their portfolios.",
+        "Health and wellness exits are outperforming traditional food M&A as strategic buyers outside the CPG industry (like P&G's $3.8B Thorne acquisition at 6x revenue) drive valuations higher, making value-added protein, hydration, and scaled wellness platforms attractive investment targets.",
+        "Clean energy's record $126.5 billion year is insulated from commodity price volatility and driven by structural demand from data centers and electrification, suggesting this sector could sustain momentum independent of energy price cycles."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 5,
+      "originalTitle": "Under the private credit hood"
+    },
+    {
+      "id": "8d4eb8dd",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-11-30",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Spain's conservative People's Party victory over Pedro S\u00e1nchez's Socialist government likely signals an end to Europe's last nuclear phaseout policy, marking a significant reversal from a decade of aggressive renewable expansion that built 40 gigawatts of solar capacity. The new Spanish government, expected to form a coalition with the far-right Vox party, plans to reverse the phaseout and preserve Spain's seven-reactor nuclear fleet, reflecting a broader European policy shift recognizing nuclear as essential for decarbonization and meeting rising electricity demand.",
+      "keyTakeaways": [
+        "Spanish nuclear policy reversal creates investment opportunity in European nuclear energy and related industries\u2014both the People's Party and Vox campaigned explicitly on saving the country's reactor fleet, signaling strong political consensus for fleet preservation rather than retirement.",
+        "This represents a significant policy pivot from the S\u00e1nchez era's renewable-heavy strategy (40 GW solar, 10 GW wind, minimal battery storage) to a more balanced energy mix, potentially reshaping capital allocation in European energy infrastructure toward nuclear and grid modernization investments.",
+        "Spain's shift reflects evolving EU consensus on nuclear's role in meeting 2050 climate targets amid rising electricity demand, suggesting similar policy reversals may follow in other European countries previously committed to nuclear phaseouts, with implications for reactor vendors, fuel suppliers, and grid infrastructure companies."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 8,
+      "originalTitle": "Spain\u2019s Atomic Reversal"
+    },
+    {
+      "id": "4bce590a",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-11-30",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Energy system experts argue that decades of market-based deregulation in U.S. electricity markets have failed to deliver promised benefits and should be replaced with re-regulation. The piece, authored by Matthew T. Huber, William Boyd, and Fred Stafford, challenges the fundamental premise of competitive electricity markets and suggests a policy pivot toward greater government oversight of power systems.",
+      "keyTakeaways": [
+        "Re-regulation of electricity markets represents a significant policy shift risk for investors in deregulated power producers and energy traders who have built business models on market competition; this signals potential headwinds for merchant generators and market-dependent energy companies.",
+        "Capital allocation in energy infrastructure may need to pivot away from pure merchant models toward regulated utility structures or government-backed energy projects, as policy momentum appears to favor utility-style regulation over competitive markets.",
+        "This reflects broader climate and energy policy trend favoring direct government control over market mechanisms for decarbonization, suggesting investors should monitor regulatory risk in power markets and consider exposure to companies benefiting from regulated infrastructure models."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 7,
+      "originalTitle": "Ideas: It\u2019s Time to Re-Regulate Our Electricity Markets"
+    },
+    {
+      "id": "9199df55",
+      "title": "Latitude Media",
+      "source": "Latitude Media",
+      "date": "2026-11-30",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Voltus is positioning itself as a leader in distributed energy resources for commercial and industrial sites by acquiring Stem's Athena battery optimization platform and launching a network of nearly 40 storage companies. The company is capitalizing on acute stress in the PJM capacity market, where costs have surged from $2.2 billion to $16 billion in three years, and C&I facilities\u2014which account for over 60% of U.S. electricity consumption\u2014represent a major untapped opportunity for battery deployment under bring-your-own-capacity arrangements like Voltus's partnership with Google.",
+      "keyTakeaways": [
+        "Voltus's aggressive consolidation strategy (acquiring Athena, building a 40-company network) signals that battery deployment at C&I sites is becoming a critical bottleneck in the energy transition; investors should track whether this network model succeeds in unlocking capital and deployment speed.",
+        "The PJM capacity market dysfunction\u2014with costs increasing 7x in three years\u2014creates a structural arbitrage opportunity for companies that can rapidly deploy distributed batteries; this validates the bring-your-own-capacity business model as a path to bankability for DERs.",
+        "C&I facilities represent the largest untapped reservoir for battery siting in the U.S. grid; successful players in this space could capture significant value as capacity scarcity and grid stress intensify, particularly in regulated markets experiencing resource adequacy crises."
+      ],
+      "url": "https://www.latitudemedia.com",
+      "readTime": 3,
+      "originalTitle": "This Thursday: Behind Voltus\u2019 big bet on C&I batteries"
+    },
+    {
+      "id": "73e1db60",
+      "title": "Term Sheet",
+      "source": "Fortune / Dan Primack",
+      "date": "2026-11-30",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Chemistry, a new VC firm founded by Ethan Kurzweil, Kristina Shen, and Mark Goldberg, has raised $500 million for its second fund, up from $350 million for its first fund, to invest in physical AI, robotics, drug discovery, and applied AI. The founders argue that the definition of early-stage investing has fundamentally shifted in the AI era\u2014no longer seed and Series A, but rather companies with potential to generate 10x fund returns regardless of stage. The team notes that venture dynamics have accelerated dramatically, with the shelf life of good ideas shrinking and the pace of AI-driven trends creating unprecedented opportunities for founders and investors alike.",
+      "keyTakeaways": [
+        "Early-stage VC is being redefined by outcome potential rather than traditional funding stages; Chemistry explicitly targets companies that can be 'fund returners' rather than following the conventional seed-to-Series-A framework, suggesting LPs and GPs should reassess portfolio construction metrics.",
+        "Physical AI and robotics combined with biology/drug discovery represent the next major venture thesis, with wet labs and embodied AI systems positioning as the intersection where computational models meet real-world impact\u2014a signal that capital may rotate from pure software toward hardware and life sciences applications.",
+        "The $500 million fund size decision reflects a strategic sweet spot in market conditions: large enough to capture emerging mega-outcomes but disciplined enough to avoid capital deployment conflicts and maintain early-stage return profiles, suggesting optimal fund sizing for AI-era venture may differ materially from megafund models."
+      ],
+      "url": "https://fortune.com/section/term-sheet/",
+      "readTime": 5,
+      "originalTitle": "\u201cThe shelf life of a good idea\u2019s never been shorter\u201d"
+    },
+    {
+      "id": "4a2f0a6d",
+      "title": "Pro Rata",
+      "source": "Axios / Dan Primack",
+      "date": "2026-11-30",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "AI token prices have plummeted over 50% this year while GPU rental costs surged 41%, creating a widening gap between infrastructure costs and AI service revenues that threatens industry profitability. Meanwhile, Clariant and CD&R agreed to acquire chemical maker Ashland for $4.7 billion, exemplifying a trend of private equity firms facilitating acquisitions for public companies seeking transformation.",
+      "keyTakeaways": [
+        "The AI industry's unit economics are deteriorating rapidly\u2014while token costs crash due to open-source competition and price wars between OpenAI and Anthropic, the underlying infrastructure remains expensive and getting pricier due to rising borrowing costs and political headwinds, threatening the ROI assumptions underlying data center investments.",
+        "Even as AI usage surges, total AI spending is slowing as companies optimize toward cheaper models and reduce expenditures, violating the Jevons paradox that typically drives profitable scaling\u2014this suggests investors should scrutinize which AI infrastructure plays can survive margin compression.",
+        "PE-backed public company acquisitions are becoming a consolidation vehicle in mature sectors like chemicals, where firms like Clariant use PE partnerships to gain scale in the consumer segment, signaling mature tech and industrial companies may face M&A pressure if they can't generate sufficient organic growth."
+      ],
+      "url": "https://www.axios.com/newsletters/axios-pro-rata",
+      "readTime": 5,
+      "originalTitle": "Axios Pro Rata: Token tumult"
+    },
+    {
       "id": "b1c8944b",
       "title": "PitchBook",
       "source": "PitchBook",
@@ -26005,9 +26131,19 @@
   ],
   "themes": [
     {
+      "name": "European VC",
+      "color": "#059669",
+      "count": 155
+    },
+    {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 598
+      "count": 601
+    },
+    {
+      "name": "Climate & Energy",
+      "color": "#D97706",
+      "count": 559
     },
     {
       "name": "Fintech",
@@ -26015,19 +26151,9 @@
       "count": 62
     },
     {
-      "name": "European VC",
-      "color": "#059669",
-      "count": 154
-    },
-    {
       "name": "Deep Tech & Science",
       "color": "#7C3AED",
       "count": 35
-    },
-    {
-      "name": "Climate & Energy",
-      "color": "#D97706",
-      "count": 556
     },
     {
       "name": "Strategy & Thesis",
@@ -26035,5 +26161,5 @@
       "count": 41
     }
   ],
-  "lastUpdated": "2026-11-29T15:56:46.102517Z"
+  "lastUpdated": "2026-11-30T19:50:40.090491Z"
 }
