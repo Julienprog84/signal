@@ -1,6 +1,168 @@
 {
   "newsletters": [
     {
+      "id": "99aab871",
+      "title": "Maddyness",
+      "source": "Maddyness",
+      "date": "2026-12-01",
+      "theme": "European VC",
+      "themeColor": "#059669",
+      "region": "Europe",
+      "summary": "Photoroom, a European AI startup, is pivoting to accelerate video capabilities as a strategic priority, capitalizing on the growing adoption of agentic AI in e-commerce. The newsletter also covers Fundtruck 2026, a startup competition with 13 finalists, and highlights emerging workplace trends showing that employees expect corporate support for AI-driven job transformation, with emphasis on training and tool accessibility.",
+      "keyTakeaways": [
+        "Photoroom's shift from photo-focused AI tools to video represents a strategic bet on agentic commerce, where autonomous AI agents handle purchasing decisions\u2014this signals where European AI tooling companies see market expansion opportunity",
+        "The Fundtruck competition winner and 13 finalist cohort indicate a healthy pipeline of European tech startups, relevant for tracking Series A/B investment activity in the region",
+        "The Work Relationship Index 2026 reveals a critical gap: workers demand transparency and training as AI adoption accelerates, creating potential investment opportunities in HR-tech, workforce upskilling platforms, and change management solutions"
+      ],
+      "url": "https://www.maddyness.com",
+      "readTime": 5,
+      "originalTitle": "01.12 - IA : pourquoi Photoroom acc\u00e9l\u00e8re dans la vid\u00e9o"
+    },
+    {
+      "id": "25ff6bbd",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-01",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "GTCR closed its $15.7 billion flagship fund in just seven months, 37% larger than its predecessor, exemplifying how top-tier PE firms are pulling away from the rest of the market. Meanwhile, UK take-privates have accelerated to \u00a325.1 billion in 2025, up 76% year-over-year, as mega-funds deploy capital into discounted London-listed companies\u2014with EQT's \u00a310.9 billion Intertek deal representing the largest pending transaction. Additionally, Nvidia is tightening standards for neocloud providers, introducing scrutiny to a critical link in AI's circular funding ecosystem.",
+      "keyTakeaways": [
+        "Elite PE firms like GTCR are consolidating fundraising advantage\u2014closing funds in 7 months versus a 12.2-month median\u2014creating a widening performance gap that favors established managers with strong distribution track records over mid-market competitors.",
+        "The UK take-private surge reflects structural arbitrage: mega-funds need larger deployment opportunities, UK public markets are offering 30-40% discounts versus overseas peers, and listing has become less attractive\u2014creating sustained deal flow in a formerly sleepy market.",
+        "Nvidia's tighter neocloud standards signal that speculative AI infrastructure financing may face headwinds, potentially constraining the circular funding loop where AI labs funded by VCs rent compute from specialized cloud providers\u2014a bellwether for AI sector capital efficiency expectations."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 5,
+      "originalTitle": "Fundraising\u2019s best\u2014and  the rest"
+    },
+    {
+      "id": "da94cb32",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-01",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "The House of Representatives is advancing permitting reform legislation (the Bipartisan American Affordability and Jobs Act) through floor votes scheduled for December 1, 2026, with debate beginning at 11:15 a.m. ET and final rule votes at 1:30 p.m. The bill faces significant opposition from environmental groups like the Natural Resources Defense Council over concerns about weakened environmental protections, while some Democrats including Representatives Scott Peters and Jake Auchincloss plan to support it despite party leadership urging votes against the procedural rule. The passage hinges on Republican unity with their current single-digit majority, as the rule process requires simple majorities on three sequential votes.",
+      "keyTakeaways": [
+        "Permitting reform is a critical inflection point for transmission and clean energy infrastructure investment\u2014passage would substantially accelerate project timelines for developers, but failure signals extended regulatory uncertainty that could delay capital deployment in grid modernization for another congressional cycle.",
+        "The 8-5 Committee vote with one GOP defection (Rep. Chip Roy) suggests Republicans have narrow working margins; investor conviction on infrastructure plays should account for binary passage/failure risk rather than assuming legislative tailwinds will continue.",
+        "The split between environmental advocates opposing the bill and pragmatic energy journalists/Democrats supporting it reflects a fundamental sector tension: permitting acceleration benefits renewable transmission developers and grid operators but may come at cost of local environmental review processes that institutional capital typically builds into ESG risk models."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 4,
+      "originalTitle": "House Rules"
+    },
+    {
+      "id": "63a81cd2",
+      "title": "Term Sheet",
+      "source": "Fortune / Dan Primack",
+      "date": "2026-12-01",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "SpaceX and Tesla are nearing a $3.4 trillion merger that could be announced by end of 2026, according to Wall Street Journal reports. While the deal would create operational efficiencies by consolidating engineers and technology across both companies, the financial benefits heavily favor Tesla shareholders\u2014who would own approximately 50% of the combined entity despite contributing only 15% of projected EBITDA, while SpaceX shareholders would see minimal earnings-per-share accretion. SpaceX's profitability is accelerating sharply (161% revenue growth, $4.4B net profit in Q3 2026) compared to Tesla's stagnation (flat revenue, 43% net income decline), making the timing potentially dilutive for SpaceX investors if delayed.",
+      "keyTakeaways": [
+        "SpaceX shareholders face significant downside risk: they would own a smaller ownership stake than their financial contribution warrants, and the deal becomes increasingly dilutive for them the longer it's delayed given SpaceX's accelerating profitability versus Tesla's earnings decline",
+        "Tesla shareholders are essentially getting a rescue\u2014HSBC values Tesla at $507/share under acquisition versus $212 standalone\u2014suggesting the deal solves Tesla's growth and profitability problems by grafting it onto SpaceX's high-margin, fast-growing business",
+        "Strategic consolidation economics appear sound (eliminating duplicate engineering, shared chip development, cross-company procurement), but valuation alignment between parties will determine deal success; Musk's controlling stakes in both entities may override typical minority shareholder protections"
+      ],
+      "url": "https://fortune.com/section/term-sheet/",
+      "readTime": 5,
+      "originalTitle": "Elon Musk\u2019s dream deal"
+    },
+    {
+      "id": "300ac584",
+      "title": "Benedict Evans",
+      "source": "Benedict Evans",
+      "date": "2026-12-01",
+      "theme": "Strategy & Thesis",
+      "themeColor": "#0891B2",
+      "region": "Global",
+      "summary": "Benedict Evans examines the AI industry's dominant 'token factory' thesis\u2014where exponential scaling through compute efficiency drives value\u2014following Jensen Huang's reinstatement as Nvidia CEO. The newsletter explores critical vulnerabilities in this narrative, particularly Nvidia's exposure to China through Southeast Asian datacenters that the Trump administration has now frozen, potentially disrupting both Chinese AI labs and the financing underpinning these operations.",
+      "keyTakeaways": [
+        "Nvidia's core business model and China exposure strategy face significant regulatory risk; Trump's closure of the cloud AI loophole freezes Malaysian datacenter financing and creates uncertainty around $billions in existing chip orders and infrastructure",
+        "The prevailing 'token factory as AI value center' thesis depends on continuous scaling assumptions that may be load-bearing\u2014if compute efficiency gains, chip design improvements, and model optimization don't materialize as expected, the entire exponential growth model falters",
+        "Geopolitical fragmentation of AI infrastructure is now the defining capital allocation problem; investors must reassess valuations of compute-heavy businesses (Nvidia, hyperscalers, datacenter operators) under scenarios where Chinese market access remains closed and regional alternatives emerge"
+      ],
+      "url": "https://www.ben-evans.com/newsletter",
+      "readTime": 8,
+      "originalTitle": "Benedict's Newsletter: No. 671"
+    },
+    {
+      "id": "09bb1e89",
+      "title": "Pro Rata",
+      "source": "Axios / Dan Primack",
+      "date": "2026-12-01",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Michael Dell's $6.25 billion in Trump Account donations remain largely unclaimed due to low parent awareness, unfavorable political branding, and friction in the account setup process. The Treasury has auto-enrolled nearly 70 million children since the program launched in July 2026, but actual account claims are expected to accelerate significantly when tax filing services integrate the option this season and major philanthropic commitments are announced.",
+      "keyTakeaways": [
+        "Tax filing integration this season is likely to unlock major account claim growth, suggesting a near-term catalyst for fintech platforms and wealth management services that facilitate these enrollments.",
+        "The Trump Account represents a novel distribution mechanism for philanthropic capital targeting low-income children, with tech billionaires (Dell, Musk) using it as a preferred giving vehicle\u2014creating opportunity for advisors and platforms that can simplify enrollment and management.",
+        "The program's reauthorization deadline in 2028 creates potential policy uncertainty and opportunity for political rebranding, which could affect long-term participation rates and the viability of this asset-light giving model for future major donors."
+      ],
+      "url": "https://www.axios.com/newsletters/axios-pro-rata",
+      "readTime": 5,
+      "originalTitle": "Axios Pro Rata: Trump Account math"
+    },
+    {
+      "id": "17fe173b",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-01",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "The House has passed the Bipartisan American Affordability and Jobs Act by a wide margin, a significant permitting reform bill that is now headed to President Trump's desk. This legislation represents a major policy shift in streamlining infrastructure and energy project approval processes, with bipartisan support indicating broad consensus on reducing regulatory timelines.",
+      "keyTakeaways": [
+        "Permitting reform acceleration could unlock significant capital deployment in infrastructure and energy sectors by reducing project timelines and regulatory uncertainty, creating opportunities for companies operating in construction, renewables, and grid modernization.",
+        "Wide bipartisan passage suggests durable policy support across administrations, reducing political risk for long-term infrastructure investments and potentially accelerating project pipelines for investors betting on energy transition and infrastructure buildout.",
+        "Trump administration adoption of this reform signals potential alignment between traditional Republican deregulation priorities and infrastructure development goals, potentially reshaping which sectors and project types become investment priorities in 2026-2027."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 3,
+      "originalTitle": "Permitting Reform Heads to Trump\u2019s Desk"
+    },
+    {
+      "id": "1d8ef335",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-01",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "The Bipartisan American Affordability and Jobs Act (BAAJA) passed the House with bipartisan support and heads to President Trump's desk, marking a major permitting reform victory after two months of intensive legislative debate. The bill includes transmission reforms and data center provisions that could significantly impact energy infrastructure deployment and renewable energy buildout. Heatmap's coverage emphasized the bill's project certainty provisions and ratepayer protections, while flagging concerns from climate advisers and environmental lawyers about potential unintended consequences.",
+      "keyTakeaways": [
+        "BAAJA's passage signals permitting reform is now law, which will accelerate energy infrastructure projects including renewables transmission lines and data centers\u2014this reduces regulatory risk for companies in those sectors and could unlock billions in capital deployment.",
+        "The bill's transmission reforms and data center provisions create new market opportunities for companies involved in grid modernization, renewable energy infrastructure, and hyperscale facilities, though ratepayer protections mean utility business models face new constraints.",
+        "The legislative success of BAAJA despite environmental opposition suggests the political center has shifted toward enabling energy infrastructure development faster, which favors capital-intensive clean energy and infrastructure investors over permitting-focused advocacy organizations."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 4,
+      "originalTitle": "Heatmap Daily: Your Climate Giving, Sorted"
+    },
+    {
+      "id": "ec4819a6",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-11-30",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "The Bipartisan American Affordability and Jobs Act (BAAJA) permitting reform bill is moving toward a House vote and has become a flashpoint in debates over data center expansion and energy infrastructure. The legislation contains four major policies affecting data centers: transmission grid buildout, which benefits all electricity users including renewables; streamlined environmental review processes; and other regulatory changes. While critics argue BAAJA fast-tracks \"dirty\" data center development, supporters contend it actually penalizes data centers while enabling climate solutions like electric vehicles and heat pumps.",
+      "keyTakeaways": [
+        "BAAJA's transmission grid expansion is a major capital opportunity for renewable energy and grid infrastructure investors, though critics worry it primarily benefits data center operators seeking cheap power for AI computing.",
+        "The bill represents a rare bipartisan push to streamline permitting across multiple infrastructure types, which could accelerate deployment timelines for energy transition projects competing with data center buildout for grid capacity.",
+        "Data center demand is reshaping U.S. energy policy at the highest levels\u2014the fact that opponents specifically targeted this sector in messaging strategy signals that AI infrastructure development may face continued political friction despite bipartisan support for permitting reform."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 5,
+      "originalTitle": "Heatmap Daily: Is BAAJA Good or Bad for Data Centers?"
+    },
+    {
       "id": "0d993ece",
       "title": "Maddyness",
       "source": "Maddyness",
@@ -26133,17 +26295,22 @@
     {
       "name": "European VC",
       "color": "#059669",
-      "count": 155
+      "count": 156
     },
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 601
+      "count": 604
     },
     {
       "name": "Climate & Energy",
       "color": "#D97706",
-      "count": 559
+      "count": 563
+    },
+    {
+      "name": "Strategy & Thesis",
+      "color": "#0891B2",
+      "count": 42
     },
     {
       "name": "Fintech",
@@ -26154,12 +26321,7 @@
       "name": "Deep Tech & Science",
       "color": "#7C3AED",
       "count": 35
-    },
-    {
-      "name": "Strategy & Thesis",
-      "color": "#0891B2",
-      "count": 41
     }
   ],
-  "lastUpdated": "2026-11-30T19:50:40.090491Z"
+  "lastUpdated": "2026-12-02T03:47:51.994190Z"
 }
