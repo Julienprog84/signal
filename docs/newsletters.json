@@ -1,6 +1,60 @@
 {
   "newsletters": [
     {
+      "id": "a8de25ba",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-05",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Venture capital's primary wish for 2027 is a robust IPO pipeline to unlock liquidity, as only $178 billion of VC-backed valuations are positioned for near-term exits amid a $12 trillion private market. Meanwhile, global private capital fundraising is stabilizing after four years of decline, with VC poised for its first annual increase since 2022, though real estate and fund-of-funds strategies face headwinds from elevated interest rates.",
+      "keyTakeaways": [
+        "IPO activity is the critical lever for 2027 VC performance\u2014the lack of exit liquidity is constraining LP distributions and limiting capital recycling across the broader VC market, with current pipeline representing less than 2% of total VC-backed valuations.",
+        "Private capital fundraising appears to be bottoming in 2026, with Q4 likely to reach $440 billion and keep the year flat versus 2025, ending a four-year decline and positioning VC for growth in 2027 while debt and certain alternative strategies show relative strength.",
+        "High private market valuations and abundant late-stage capital sources have reduced IPO incentives, creating a structural challenge where companies can grow and consolidate without going public, potentially prolonging the liquidity crisis unless macro conditions shift to favor public markets."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 8,
+      "originalTitle": "All VC wants for 2027 is IPOs"
+    },
+    {
+      "id": "f619b66d",
+      "title": "Latitude Media",
+      "source": "Latitude Media",
+      "date": "2026-12-04",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Utilities have contracted to supply 120 gigawatts of new data center capacity\u20145.5 times current levels\u2014but Latitude Intelligence research finds roughly 25% of that capacity through 2035 lacks secured power supply. The November midterm elections, driven partly by voter frustration over rising energy bills and data center impacts, have created policy uncertainty around FERC's large load interconnection rules and PJM proceedings, leaving critical questions about construction feasibility, timelines, and financing unanswered heading into 2027.",
+      "keyTakeaways": [
+        "A substantial gap exists between announced AI data center load and actual contracted capacity with power supply secured\u2014approximately 30 gigawatts of the 120 GW committed lacks confirmed supply through 2035, creating significant execution risk for infrastructure investors and data center operators.",
+        "Interconnection and transmission constraints are emerging as the primary bottleneck, not raw generation capacity; investors should prioritize plays focused on grid modernization, transmission buildout, and developers with direct utility partnerships over pure generation plays.",
+        "Post-midterm political sentiment has shifted against rapid data center expansion due to energy cost concerns, meaning future development will depend heavily on regulatory decisions still being written in 2027\u2014carbon-free power requirements and interconnection priority rules could fundamentally reshape project economics and timelines for major tech infrastructure investors."
+      ],
+      "url": "https://www.latitudemedia.com",
+      "readTime": 3,
+      "originalTitle": "The 2027 AI power outlook, with Latitude Intelligence"
+    },
+    {
+      "id": "a16e3a62",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-04",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "The Bipartisan American Affordability and Jobs Act, a major permitting reform bill, has been signed into law by President Trump, marking one of the most significant changes to U.S. environmental law in decades with implications for both clean energy and fossil fuel sectors. The newsletter also highlights a surge in anti-solar restrictions in New York State (96 local ordinances, up from 12 in three years) driven by organized activist opposition, alongside analysis of electricity market re-regulation needs and extreme weather forecasts tied to a potential 1,000-year El Ni\u00f1o event.",
+      "keyTakeaways": [
+        "The permitting reform law removes regulatory bottlenecks that have slowed both clean energy and infrastructure projects\u2014expect accelerated deployment timelines and reduced project development costs across renewables, grid modernization, and fossil fuel infrastructure over the next 2-3 years.",
+        "New York's anti-solar ordinance trend reveals organized local opposition to renewable energy buildout, creating regulatory fragmentation that could fragment clean energy deployment strategies and create arbitrage opportunities for developers in less-restricted markets.",
+        "Electricity market restructuring debate signals potential regulatory shift away from deregulation toward 'cost of service' models, which could reduce wholesale power market volatility but increase utility capex needs and create winners among regulated utilities versus competitive generators."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 8,
+      "originalTitle": "Heatmap Daily: Our Top 5 Stories This Week"
+    },
+    {
       "id": "9f270301",
       "title": "Maddyness",
       "source": "Maddyness",
@@ -26797,19 +26851,19 @@
   ],
   "themes": [
     {
-      "name": "European VC",
-      "color": "#059669",
-      "count": 159
-    },
-    {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 614
+      "count": 615
     },
     {
       "name": "Climate & Energy",
       "color": "#D97706",
-      "count": 576
+      "count": 578
+    },
+    {
+      "name": "European VC",
+      "color": "#059669",
+      "count": 159
     },
     {
       "name": "Deep Tech & Science",
@@ -26827,5 +26881,5 @@
       "count": 42
     }
   ],
-  "lastUpdated": "2026-12-04T15:33:33.867504Z"
+  "lastUpdated": "2026-12-05T16:00:10.344151Z"
 }
