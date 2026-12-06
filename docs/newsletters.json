@@ -1,6 +1,42 @@
 {
   "newsletters": [
     {
+      "id": "9af8f06d",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-06",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Warren Buffett's long-standing critique of private equity\u2014that it incentivizes salesmanship over investment skill\u2014has become increasingly relevant since 2022 as rising capital costs disrupted PE's traditional buy-harvest-sell cycle. Buffett argued that guaranteed management fees on closed-end funds (typically 1.5% annually for a decade) allow even mediocre managers to become wealthy without exceptional performance, creating misalignment between fund managers and investors despite rhetoric about tight financial coupling.",
+      "keyTakeaways": [
+        "PE fund structures with contractually guaranteed fees over 10+ years decouple manager compensation from performance outcomes, particularly once firms reach scale\u2014this structural misalignment persists even as fees theoretically step down over time.",
+        "Rising cost of capital since 2022 has exposed PE's vulnerability to fee-dependent economics; investors should scrutinize whether managers have genuine skin in the game beyond management fee streams.",
+        "As alternative asset managers scale, the industry faces a reckoning between its promised alignment model and the reality that large fee pools can sustain mediocre returns\u2014this pressure may reshape fundraising and fee structures in coming cycles."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 5,
+      "originalTitle": "Buffett\u2019s  PE critique still stings"
+    },
+    {
+      "id": "155359a7",
+      "title": "Fintech Business Weekly",
+      "source": "Jason Mikula",
+      "date": "2026-12-06",
+      "theme": "Fintech",
+      "themeColor": "#0D9488",
+      "region": "Global",
+      "summary": "Block's Afterpay, acquired for $29 billion in 2022, has entered a consent order with California's Department of Financial Protection and Innovation over failures to assess borrowers' ability to repay on its pay-in-four product between January 2020 and March 2022. The regulatory exam found that Afterpay did not adequately evaluate new borrowers' financial capacity to repay loans as required by California Financing Law, representing a significant compliance failure in the BNPL sector.",
+      "keyTakeaways": [
+        "Regulatory risk in BNPL is materializing: Afterpay's consent order signals that state regulators are actively enforcing underwriting standards against major fintech players, potentially requiring other BNPL providers to audit their underwriting practices and face similar enforcement actions.",
+        "Block's acquisition integration concerns: The compliance failures occurred during the period Afterpay was operating pre-acquisition through post-acquisition integration, suggesting potential governance or operational control gaps that could impact Block's reputation and future regulatory scrutiny of its fintech subsidiaries.",
+        "BNPL sector consolidation pressure: Stricter regulatory enforcement and compliance costs favor larger, better-capitalized players like Block while creating barriers for smaller competitors, but may also limit growth rates across the category as companies invest more in compliance infrastructure."
+      ],
+      "url": "https://fintechbusinessweekly.substack.com",
+      "readTime": 4,
+      "originalTitle": "Block\u2019s BNPL Unit Afterpay Enters Consent Order Over Failures to Assess Borrowers\u2019 Ability to Repay"
+    },
+    {
       "id": "a8de25ba",
       "title": "PitchBook",
       "source": "PitchBook",
@@ -26853,7 +26889,12 @@
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 615
+      "count": 616
+    },
+    {
+      "name": "Fintech",
+      "color": "#0D9488",
+      "count": 64
     },
     {
       "name": "Climate & Energy",
@@ -26871,15 +26912,10 @@
       "count": 36
     },
     {
-      "name": "Fintech",
-      "color": "#0D9488",
-      "count": 63
-    },
-    {
       "name": "Strategy & Thesis",
       "color": "#0891B2",
       "count": 42
     }
   ],
-  "lastUpdated": "2026-12-05T16:00:10.344151Z"
+  "lastUpdated": "2026-12-06T16:01:38.839836Z"
 }
