@@ -1,6 +1,132 @@
 {
   "newsletters": [
     {
+      "id": "7d28b28a",
+      "title": "Maddyness",
+      "source": "Maddyness",
+      "date": "2026-12-07",
+      "theme": "European VC",
+      "themeColor": "#059669",
+      "region": "Europe",
+      "summary": "French startups raised \u20ac696.45 million in November 2026, with Genesis AI's Series A accounting for two-thirds of total funding, representing a 13.3% month-over-month increase despite fewer deals. The newsletter covers key AI policy positions from France's 2027 presidential candidates and highlights emerging trends in French tech, including a \u20ac130 million funding round for quantum computing startup Quandela and the consolidation of Paris's North of Bonneuil district as the new heart of French tech.",
+      "keyTakeaways": [
+        "Genesis AI's oversized Series A signals mega-round concentration risk in French VC: single deals now dominating funding landscapes, suggesting institutional capital is clustering around select champions rather than diversifying across the ecosystem.",
+        "Shadow AI adoption (Sweden case study) presents operational risk for enterprises selecting AI platforms; investors should monitor regulatory and corporate adoption patterns as governments increasingly restrict employee access to consumer-grade tools.",
+        "French quantum computing (Quandela \u20ac130M) and deep tech funding momentum indicates capital is rotating toward hard tech solutions beyond consumer AI, potentially signaling investor rebalancing away from crowded generative AI space."
+      ],
+      "url": "https://www.maddyness.com",
+      "readTime": 7,
+      "originalTitle": "07.12 - Pr\u00e9sidentielle 2027 : ce qu\u2019il faut retenir du d\u00e9bat sur l\u2019IA"
+    },
+    {
+      "id": "93126e8a",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-07",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Emerging venture capital firms are relocating from San Francisco to New York in record numbers, with New York-based emerging managers closing more funds than Bay Area counterparts in 2026 for the first time in over 20 years, as the AI boom concentrates capital among mega-funds and crowds out smaller investors. Meanwhile, private equity is increasingly investing in plant genetics companies that develop climate-resilient crops through breeding and licensing models, capitalizing on a $4.9 trillion agricultural market facing pressure from extreme weather. Additionally, distressed debt opportunities are expanding significantly, with over $260 billion in leveraged loans and high-yield bonds trading at distressed levels as of November 2026, nearly doubling from $135 billion at year-end 2025.",
+      "keyTakeaways": [
+        "Geographic capital reallocation is happening: emerging VCs can find better LP reception and less AI-focused competition in New York, suggesting limited partners are actively diversifying funding beyond Silicon Valley's dominant mega-funds focused on artificial intelligence.",
+        "Plant genetics represents an underappreciated PE opportunity with recurring revenue potential through royalty-driven licensing models that avoid direct farmland ownership, while addressing a critical market need as climate change pressures crop yields across a multi-trillion dollar industry.",
+        "Distressed debt markets are entering a potential boom cycle with nearly $260 billion in distressed securities creating substantial opportunities for specialized investors, particularly as macroeconomic conditions continue to stress leveraged companies."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 8,
+      "originalTitle": "VCs  \u2764\ufe0f  NY"
+    },
+    {
+      "id": "2cc8cc9f",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-07",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Israel's opposition leader Gadi Eisenkot has formed a coalition government to oust Prime Minister Benjamin Netanyahu, with expected appointment of Orit Farkash-Hacohen as minister of energy and infrastructure. Despite the political shift, energy policy continuity is likely, with renewables already comprising 16% of Israel's electricity mix and government targets to nearly triple that within a decade, though the landmark $35 billion offshore Mediterranean gas deal with Egypt remains a defining policy.",
+      "keyTakeaways": [
+        "New Israeli energy minister Farkash-Hacohen has a track record of opening utility markets to competition and backing solar and gas investments, signaling potential regulatory shifts for renewable energy companies and infrastructure investors operating in Israel",
+        "Political transition creates uncertainty around the $35 billion Mediterranean gas export deal to Egypt\u2014a cornerstone of current energy strategy\u2014that could be renegotiated or deprioritized under new leadership focused on renewables acceleration",
+        "Israel's renewable energy targets (16% to ~48% of electricity mix in 10 years) and government fusion research investments represent emerging opportunities in solar, storage, and advanced nuclear technology sectors within the Middle East region"
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 4,
+      "originalTitle": "Israel\u2019s Power Shift"
+    },
+    {
+      "id": "baa5ed51",
+      "title": "Term Sheet",
+      "source": "Fortune / Dan Primack",
+      "date": "2026-12-07",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Defense tech startups are reshaping a traditionally consolidated industry, with Second Front, a $1.2 billion software company led by former Army officer Tyler Sweatt, exemplifying the trend. Q3 2026 saw defense tech reach a record $37.9 billion across 269 deals, up 117.5% quarter-over-quarter, though questions persist about market sustainability. Sweatt argues the proliferation of capital and competition will strengthen the sector and national security rather than indicate a bubble, positioning modern software solutions as the next wave of defense innovation.",
+      "keyTakeaways": [
+        "Defense tech is consolidating capital at unprecedented scale ($37.9B in Q3 2026) with VC backing challenging legacy defense contractors\u2014investors should evaluate whether portfolio companies can bridge the gap between innovation and battlefield deployment, as this operational reality separates winners from failures.",
+        "The founder's argument that industry maturation requires startup attrition, not perfection, suggests a prolonged selection period ahead; allocators should prepare for extended runway requirements and expect significant portfolio company failures before emerging platforms dominate.",
+        "Palantir's successful disruption of defense contracting in 2003 established the proof-of-concept for tech-forward entrants; today's $1.2B+ valuations in defense software indicate the market is willing to fund multiple challengers to incumbents like Lockheed Martin and RTX, reshaping long-term government spending patterns."
+      ],
+      "url": "https://fortune.com/section/term-sheet/",
+      "readTime": 5,
+      "originalTitle": "A former soccer goalie\u2019s mission to modernize the battlefield"
+    },
+    {
+      "id": "8fedcdcb",
+      "title": "Pro Rata",
+      "source": "Axios / Dan Primack",
+      "date": "2026-12-07",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "SpaceX and Tesla terminated merger discussions over valuation disagreements, which would have been the largest deal in history combining two of the world's ten most valuable companies. The failed merger highlights Elon Musk's strategic vision of consolidating Tesla's chip and battery technology with SpaceX's infrastructure needs, though Tesla shareholders reportedly resisted being positioned as the junior partner despite SpaceX's higher valuation. Meanwhile, Blue Origin secured $10 billion in Series A funding at a $140 billion valuation from major institutional investors including Coatue, Amazon, and OpenAI, signaling intensifying competition in the space sector.",
+      "keyTakeaways": [
+        "Mega-deal terminations reveal shareholder dynamics: Tesla shareholders rejected the merger despite strategic logic, suggesting board-level resistance to perceived subordinate positioning can override financial rationale, even when valuations favor consolidation.",
+        "Post-quantum cryptography is seeing accelerated commercialization before quantum computing materializes\u2014QIZ Security raised $19 million on cybersecurity tailwinds, indicating a capital opportunity window where infrastructure solutions precede the actual threat.",
+        "Blue Origin's $10 billion raise at $140 billion valuation demonstrates institutional confidence in space infrastructure competing with SpaceX, while downstream venture capital remains robust across AI data curation ($100M for DatologyAI), military software, and voice AI applications."
+      ],
+      "url": "https://www.axios.com/newsletters/axios-pro-rata",
+      "readTime": 5,
+      "originalTitle": "Axios Pro Rata: Elon impasse"
+    },
+    {
+      "id": "6bf35198",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-07",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "U.S. electricity demand is rising sharply for the first time in nearly two decades, driven by data center expansion, industrial growth, and electrification of transportation and buildings. A new Consumer Technology Association report examines how utilities can maximize existing grid capacity through AI, digital twins, and advanced sensors, while identifying pathways to commercialize emerging energy technologies at scale, including lessons from a Phoenix trial on data center load shifting.",
+      "keyTakeaways": [
+        "Grid infrastructure is becoming a material constraint on corporate expansion; companies choosing facility locations increasingly depend on power availability, creating investment opportunities in grid modernization and demand management technologies.",
+        "AI and digital monitoring systems for grid optimization represent a near-term commercialization opportunity, while data center demand flexibility programs could unlock billions in efficiency gains and grid services revenue for both tech companies and utilities.",
+        "The report signals growing investor appetite for risk-sharing mechanisms between utilities and capital providers to scale pilot projects into production, suggesting venture and infrastructure funds should focus on proven grid technologies ready for wider deployment."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 5,
+      "originalTitle": "How can the grid keep up with rising power demand?\u00a0"
+    },
+    {
+      "id": "ca2ff0d6",
+      "title": "Latitude Media",
+      "source": "Latitude Media",
+      "date": "2026-12-07",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "The Power Resilience Forum is hosting a December 14 webinar featuring Caitlin Durkovich (Civira Partners) and Richard Dovere (Dispatch Energy) to discuss how utilities and energy technology providers can position cybersecurity as a competitive business advantage rather than a mere compliance cost. The discussion will explore utility leaders' expectations from technology partners and preview themes for the 2027 Power Resilience Forum in San Diego.",
+      "keyTakeaways": [
+        "Market shift underway: utilities are increasingly viewing cybersecurity investments as strategic business assets rather than cost centers, creating differentiation opportunities for energy tech vendors who can articulate ROI beyond compliance",
+        "Rising vendor scrutiny: utility leaders are establishing higher expectations for technology partners' cybersecurity capabilities, suggesting consolidation risk for underdifferentiated providers and premium valuations for companies with proven security-first architectures",
+        "Sector tailwind: evolving cyber threats in critical infrastructure are driving structural demand for cybersecurity solutions in energy, with potential for recurring revenue models and higher margins than traditional energy tech"
+      ],
+      "url": "https://www.latitudemedia.com",
+      "readTime": 2,
+      "originalTitle": "One week away: The business case for stronger cybersecurity"
+    },
+    {
       "id": "9af8f06d",
       "title": "PitchBook",
       "source": "PitchBook",
@@ -26887,24 +27013,24 @@
   ],
   "themes": [
     {
+      "name": "European VC",
+      "color": "#059669",
+      "count": 160
+    },
+    {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 616
+      "count": 619
+    },
+    {
+      "name": "Climate & Energy",
+      "color": "#D97706",
+      "count": 581
     },
     {
       "name": "Fintech",
       "color": "#0D9488",
       "count": 64
-    },
-    {
-      "name": "Climate & Energy",
-      "color": "#D97706",
-      "count": 578
-    },
-    {
-      "name": "European VC",
-      "color": "#059669",
-      "count": 159
     },
     {
       "name": "Deep Tech & Science",
@@ -26917,5 +27043,5 @@
       "count": 42
     }
   ],
-  "lastUpdated": "2026-12-06T16:01:38.839836Z"
+  "lastUpdated": "2026-12-07T20:22:59.095586Z"
 }
