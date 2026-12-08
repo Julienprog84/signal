@@ -1,6 +1,168 @@
 {
   "newsletters": [
     {
+      "id": "bba1d1f8",
+      "title": "Maddyness",
+      "source": "Maddyness",
+      "date": "2026-12-08",
+      "theme": "European VC",
+      "themeColor": "#059669",
+      "region": "Europe",
+      "summary": "Adopt AI, Europe's dedicated AI conference, expanded its 2nd edition to 25,000 attendees at Paris's Grand Palais and plans a 3rd edition for November 30-December 2, 2027, plus an American expansion. The newsletter also covers French political debate on AI policy and highlights Blaxel, a 2024-founded French startup that progressed through Y Combinator in 2025 and was acquired by Baseten in September 2026, exemplifying the rapid M&A cycles in AI-focused companies.",
+      "keyTakeaways": [
+        "Adopt AI's growth trajectory\u2014from inaugural event to 25,000 attendees with international expansion planned\u2014signals strong market demand for AI-focused conference infrastructure and ecosystem-building in Europe, potentially indicating robust VC activity and deal flow in the region.",
+        "Blaxel's path from founding (2024) \u2192 Y Combinator (2025) \u2192 acquisition by Baseten (2026) demonstrates accelerated exit timelines for AI startups, suggesting investors should expect compressed fund cycles and earlier liquidity events in this sector.",
+        "The prominence of AI in French 2027 presidential debate, coupled with major conference growth, indicates AI policy and regulation are becoming central to European capital allocation decisions\u2014VCs should monitor regulatory positioning closely as it may impact startup valuations and exit strategies."
+      ],
+      "url": "https://www.maddyness.com",
+      "readTime": 5,
+      "originalTitle": "08.12 - Comment Adopt AI veut s\u2019\u00e9largir en 2027"
+    },
+    {
+      "id": "30897ca7",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-08",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Evergreen PE funds are becoming mainstream fixtures in private equity, with Blackstone's $30 billion BXPE fund and KKR's $20 billion K-PEC leading the way, followed by launches from TPG, Brookfield, Carlyle, and others since early 2025. Space tech fundraising surged to $34.6 billion in 2026\u2014triple the prior year\u2014driven by megadeals, with Blue Origin's $10 billion Series A accounting for nearly 30% of sector investment. Healthcare AI dealmaking is concentrated in technology systems companies and pharma/biotech, with Philadelphia emerging as a breakout region for health AI capital.",
+      "keyTakeaways": [
+        "Evergreen PE funds are transitioning from retail-only vehicles to institutional adoption, with major firms launching offerings and planning target date funds and laddered share classes\u2014expect small to midsized institutions to move first as track records mature through 2027.",
+        "Space tech's growth is heavily concentrated in megadeals ($100M+), with just 60 of 656 deals capturing 86% of sector value ($29.8B), signaling that smaller space tech companies face a tougher fundraising environment despite sector tailwinds.",
+        "Healthcare AI investment is shifting toward operational efficiency (documentation, billing automation) through healthcare technology systems companies rather than pure biotech, suggesting institutional capital is prioritizing near-term ROI over early-stage drug discovery risk."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 8,
+      "originalTitle": "Our 2027 PE outlook"
+    },
+    {
+      "id": "ddb47d48",
+      "title": "Term Sheet",
+      "source": "Fortune / Dan Primack",
+      "date": "2026-12-08",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Wall Street expects a modest pickup in IPO activity for 2027, with deals increasing in volume but lacking the explosive growth many anticipate. Key challenges include investor skepticism toward AI companies with no clear path to profitability and massive cash burn, though market insiders believe new AI-specific performance metrics and improved geopolitical conditions could unlock stronger dealmaking. OpenAI's anticipated 2027 public debut will serve as a critical bellwether for whether public investors will accept the risk profile of cash-intensive AI businesses.",
+      "keyTakeaways": [
+        "AI company IPOs face a fundamental investor credibility gap: public market participants won't accept the cash-burn business models that private investors tolerate, creating a valuation and structuring problem that new KPIs alone may not solve.",
+        "Volume matters more than velocity in 2027\u2014expect higher deal counts but each deal will be more selective and contested, suggesting capital will concentrate in companies with demonstrable unit economics and revenue visibility.",
+        "OpenAI's IPO timing is critical signaling event for the broader AI sector; its reception will directly determine whether downstream AI companies can access public markets or face extended private fundraising cycles."
+      ],
+      "url": "https://fortune.com/section/term-sheet/",
+      "readTime": 4,
+      "originalTitle": "2027 IPO preview"
+    },
+    {
+      "id": "d7814094",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-08",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "The newsletter covers three major climate and energy policy developments: a farm bill provision enabling year-round E15 ethanol fuel sales despite environmental concerns about its 24% higher carbon intensity than gasoline, the Energy Department's consideration of expanding the Strategic Petroleum Reserve to include diesel stockpiling, and regulatory shifts favoring renewable energy siting under the USDA's Rural Energy for America Program.",
+      "keyTakeaways": [
+        "Ethanol producers secured a major legislative win with year-round E15 sales approval, but this represents a setback for climate-focused investors given research showing corn ethanol is significantly more carbon-intensive than gasoline when accounting for land use conversion.",
+        "The solar industry gained meaningful policy tailwinds through USDA restrictions elimination on renewable siting, removing barriers to rural solar deployment and creating expansion opportunities for renewable energy developers and installers.",
+        "The Strategic Petroleum Reserve diesel stockpiling proposal signals the government is prioritizing energy security and price stability over aggressive fossil fuel drawdowns, suggesting continued infrastructure investment in traditional energy systems despite climate commitments."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 4,
+      "originalTitle": "Shuck It"
+    },
+    {
+      "id": "818075c7",
+      "title": "Latitude Media",
+      "source": "Latitude Media",
+      "date": "2026-12-08",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Transition-AI 2027 conference (March 22-24 in San Francisco) will focus on the AI-energy nexus, examining how gigawatt-scale data center development is creating tensions around electricity costs, grid reliability, and community impact. The event features speakers from Nvidia, Google, PG&E, and Lowercarbon Capital, plus new original research from Latitude Intelligence on U.S. utility landscape dynamics, large load tariffs, and clean energy benchmarks.",
+      "keyTakeaways": [
+        "Data center infrastructure is now a critical constraint on AI deployment, with tariffs, ratepayer protections, and utility relationships becoming central investment theses\u2014speakers from Nvidia and Google signal this is a priority for major compute players.",
+        "Emerging solutions like bring-your-own-capacity deals, on-site generation, batteries, and demand flexibility are reshaping energy procurement for data centers, creating opportunities for infrastructure and clean energy startups, but regulatory and community pushback is intensifying.",
+        "Grid interconnection, permitting, and transmission bottlenecks are becoming material business risks for AI infrastructure expansion; investor focus should shift toward companies solving last-mile grid integration and utilities managing the tariff/affordability balance."
+      ],
+      "url": "https://www.latitudemedia.com",
+      "readTime": 3,
+      "originalTitle": "Registration is open! Transition-AI returns to SF, March 22-24"
+    },
+    {
+      "id": "d4abbf2e",
+      "title": "Pro Rata",
+      "source": "Axios / Dan Primack",
+      "date": "2026-12-08",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Congressional transcripts reveal Nvidia made secret agreements with Chinese antitrust regulators to acquire Mellanox for $6.9 billion in 2020, including keeping Israeli engineers in Israel and supplying GPUs to China on non-discriminatory terms. These provisions allegedly enabled Chinese firms like DeepSeek to combine less-powerful Nvidia chips with Mellanox networking technology to develop competitive AI models while circumventing U.S. export controls. Meanwhile, the DOJ is reassigning nearly all antitrust attorneys to immigration litigation, effectively halting technology sector antitrust enforcement.",
+      "keyTakeaways": [
+        "The Mellanox deal exposed a critical export control loophole: Chinese competitors can now legally combine restricted Nvidia chips with acquired Mellanox technology to build frontier AI models, fundamentally reshaping competitive dynamics in the AI sector and potentially diminishing Nvidia's moat in China.",
+        "With DOJ antitrust enforcement essentially paused due to personnel reallocation to immigration cases, tech giants face minimal regulatory risk for large acquisitions and competitive practices through at least early 2027, creating a window for consolidation deals in semiconductors, AI, and networking.",
+        "The 401(k) rule change allowing alternative asset investments creates a new capital source for PE/VC (described as the largest new money pool ever accessed), but geopolitical tech restrictions and export control enforcement gaps mean returns will increasingly depend on navigating U.S.-China bifurcation rather than pure market dynamics."
+      ],
+      "url": "https://www.axios.com/newsletters/axios-pro-rata",
+      "readTime": 5,
+      "originalTitle": "Axios Pro Rata: Nvidia's secret deal"
+    },
+    {
+      "id": "3d8eb8bc",
+      "title": "Benedict Evans",
+      "source": "Benedict Evans",
+      "date": "2026-12-08",
+      "theme": "Strategy & Thesis",
+      "themeColor": "#0891B2",
+      "region": "Global",
+      "summary": "Benedict Evans analyzes Nvidia's congressional testimony and CEO Jensen Huang's repeated claims of ignorance about chip export controls to China, suggesting either severe unpreparedness or intentional memory lapses regarding lobbying activities and potential smuggling. The newsletter explores how AI's ability to solve problems depends critically on closed-loop feedback systems (like in mathematics and software), limiting its current applicability in fields like drug discovery where real-world validation isn't automated, while also touching on emerging trends in encryption, robotics regulation, and agentic commerce.",
+      "keyTakeaways": [
+        "Nvidia faces serious reputational and potentially legal risk from testimony contradictions between Huang and the company's general counsel regarding China chip exports; investors should monitor congressional follow-up and potential regulatory actions that could impact China revenue streams and geopolitical risk exposure.",
+        "AI's effectiveness varies dramatically by domain\u2014it excels where machines can self-verify work (mathematics, code, games) but remains limited in biology and drug discovery without expensive real-world feedback loops, suggesting current AI productivity gains are concentrated in specific verticals rather than broadly transformative.",
+        "The willingness of Republicans to challenge Huang signals potential shifts in tech-government relationships independent of Trump's direct influence, which could reshape the regulatory environment for semiconductor exports and AI infrastructure deployment going forward."
+      ],
+      "url": "https://www.ben-evans.com/newsletter",
+      "readTime": 8,
+      "originalTitle": "Benedict's Newsletter: No. 672"
+    },
+    {
+      "id": "5313239c",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-07",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Despite Trump's stated opposition to offshore wind energy, a minor legislative change may inadvertently limit the administration's ability to aggressively regulate the sector, potentially preserving existing offshore wind projects and development pipelines. The provision could significantly undermine the anti-wind regulatory agenda that activists expected from the current administration.",
+      "keyTakeaways": [
+        "Offshore wind developers and their investors may face less regulatory headwinds than anticipated, creating a potential opportunity for companies with existing permits or projects in advanced stages of development.",
+        "Capital allocation in renewable energy should account for unexpected legislative guardrails that may protect certain clean energy sectors despite executive branch opposition, suggesting resilience in offshore wind valuations.",
+        "The incident illustrates how technical drafting choices in legislation can have outsized impacts on regulatory authority\u2014investors should monitor fine print in regulatory bills as closely as headline policy positions."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 5,
+      "originalTitle": "Did Trump Just Sign Away His War on Offshore Wind?"
+    },
+    {
+      "id": "b0c2213a",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-07",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "A tribal consultation amendment to the permitting reform law (BAAJA) has passed the Senate unanimously and is now on the House calendar, potentially lowering regulatory barriers for both clean and fossil fuel infrastructure projects. The debate reveals a significant power shift in environmental advocacy, where traditional big green organizations like the Sierra Club and NRDC have lost influence to decentralized influencers and individual experts less beholden to Democratic Party politics, fundamentally reshaping how environmental policy is contested.",
+      "keyTakeaways": [
+        "BAAJA's advancement signals permitting acceleration for renewable energy projects (solar, offshore wind) alongside fossil fuels; investors should monitor House passage timeline as this could materially reduce project timelines and costs for clean energy infrastructure developers.",
+        "The erosion of traditional environmental NGO gatekeeping power suggests future energy and climate policy will be shaped by fragmented advocacy coalitions, reducing predictability around regulatory opposition and potentially creating opportunities for companies that can navigate multiple stakeholder groups directly.",
+        "Trump's weakened offshore wind opposition (mentioned in headline) combined with BAAJA's bipartisan support indicates durable policy infrastructure for renewable deployment is forming independent of partisan swings, reducing political risk for utility-scale clean energy capital allocation."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 5,
+      "originalTitle": "Heatmap Daily: Big Green Machine"
+    },
+    {
       "id": "7d28b28a",
       "title": "Maddyness",
       "source": "Maddyness",
@@ -27015,17 +27177,22 @@
     {
       "name": "European VC",
       "color": "#059669",
-      "count": 160
+      "count": 161
     },
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 619
+      "count": 622
     },
     {
       "name": "Climate & Energy",
       "color": "#D97706",
-      "count": 581
+      "count": 585
+    },
+    {
+      "name": "Strategy & Thesis",
+      "color": "#0891B2",
+      "count": 43
     },
     {
       "name": "Fintech",
@@ -27036,12 +27203,7 @@
       "name": "Deep Tech & Science",
       "color": "#7C3AED",
       "count": 36
-    },
-    {
-      "name": "Strategy & Thesis",
-      "color": "#0891B2",
-      "count": 42
     }
   ],
-  "lastUpdated": "2026-12-07T20:22:59.095586Z"
+  "lastUpdated": "2026-12-08T19:12:52.949224Z"
 }
