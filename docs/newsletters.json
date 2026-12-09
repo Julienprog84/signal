@@ -1,6 +1,186 @@
 {
   "newsletters": [
     {
+      "id": "1f4b728d",
+      "title": "Maddyness",
+      "source": "Maddyness",
+      "date": "2026-12-09",
+      "theme": "European VC",
+      "themeColor": "#059669",
+      "region": "Europe",
+      "summary": "European SaaS companies without AI capabilities have seen their valuation multiples collapse from over 10x revenue in 2022 to 5.6x today, nearly halving in four years according to a new ScaleX Invest and LCL Bank barometer. The report reveals a widening valuation gap between AI-integrated software companies and traditional SaaS vendors, signaling a fundamental market repricing. Meanwhile, French quantum computing startup Quobly raised an additional \u20ac140 million in Series A funding to commercialize its silicon-based quantum technology, and AI compliance startup Dotfile secured $12 million for US expansion.",
+      "keyTakeaways": [
+        "AI integration has become a valuation prerequisite for SaaS companies\u2014those without it face structural valuation compression that may persist, creating a two-tier market where traditional software faces margin pressure and difficulty raising capital at prior multiples.",
+        "The valuation cliff for non-AI SaaS creates acquisition opportunities for well-capitalized AI-enabled competitors and suggests consolidation waves ahead in fragmented European software markets where legacy companies struggle to maintain valuations.",
+        "Europe's venture ecosystem is bifurcating sharply: AI and deeptech (quantum, compliance automation) are attracting substantial capital while traditional SaaS faces headwinds, implying capital allocation should shift toward founders with credible AI competitive moats or hard-tech differentiation."
+      ],
+      "url": "https://www.maddyness.com",
+      "readTime": 8,
+      "originalTitle": "09.12 - SaaS : les multiples de valorisation des entreprises sans IA s'effondrent"
+    },
+    {
+      "id": "ceca9b2d",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-09",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "EMEA private capital faced significant headwinds in H1 2026, with geopolitical tensions, rising energy costs, and AI funding frenzy potentially pushing central banks toward higher interest rates that could compress LBO returns. US investor participation in EMEA deals has plummeted to just 18% of deal count, signaling a capital retreat that threatens deal flow momentum and IPO market conditions throughout the remainder of 2026.",
+      "keyTakeaways": [
+        "US investor pullback to 18% participation in EMEA deals represents a material shift in capital flows that could significantly reduce deal count and valuations in the second half of 2026\u2014investors should anticipate larger check sizes from remaining European sponsors or geographic diversification pressure.",
+        "Interest rate pressure from macro headwinds (Iran tensions, energy prices, AI funding competition) threatens LBO economics specifically; deals dependent on leverage refinancing or multiple arbitrage face compressed returns, making asset-light and cash-generative targets more valuable.",
+        "EMEA IPO window durability is uncertain in this environment; combined capital scarcity and higher financing costs may force longer holding periods and lower exit multiples, suggesting investors should stress-test exit assumptions and consider secondary sales strategies for mature portfolio companies."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 8,
+      "originalTitle": "Midyear Outlook Report: Will H1 headwinds continue for EMEA private\r\n capital?"
+    },
+    {
+      "id": "be9d5b0d",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-09",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Private equity firms increasingly claim to be building the next Berkshire Hathaway by adopting longer hold periods and perpetual fund structures, but structural misalignments between PE fundraising cycles and market conditions prevent them from replicating Buffett's contrarian success. Meanwhile, AI hardware startups are attempting a second wave of market disruption through incremental augmentation rather than comprehensive replacement, with mixed early results, while PE firms are turning to costlier junior debt as elevated interest rates persist.",
+      "keyTakeaways": [
+        "PE's cycle-dependent fundraising model fundamentally conflicts with Berkshire's ability to deploy capital opportunistically when markets are fearful\u2014extending hold periods alone won't solve this structural disadvantage, requiring instead alignment reforms around when and how capital is raised.",
+        "The 2027 PE landscape demands sponsors prove measurable AI-driven value creation (revenue, margins, cash flow) while simultaneously addressing LP liquidity demands through sharper exit strategies\u2014success requires choosing between continuation funds, partial sales, or full exits based on specific value plans.",
+        "AI hardware's second wave is shifting from device replacement to friction-reducing augmentation (like AI rings capturing conversations), suggesting consumer adoption may be faster than first-wave wearables, but funding runway remains uncertain as early trade-in metrics show limited traction."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 8,
+      "originalTitle": "The Berkshire blueprint"
+    },
+    {
+      "id": "c1d70a7b",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-09",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "The Trump administration's 123 Agreement with Saudi Arabia cleared the Senate, allowing Westinghouse to propose building two AP1000 nuclear reactors for the kingdom despite concerns from Democrats and conservative analysts about proliferation risks. Unlike the UAE's \"gold standard\" agreement that prohibited uranium enrichment, Saudi Arabia rejected such restrictions, raising questions about whether the deal prioritizes reviving the struggling U.S. nuclear industry over non-proliferation safeguards.",
+      "keyTakeaways": [
+        "Westinghouse has a rare opportunity to export advanced reactor technology internationally, potentially revitalizing a declining U.S. nuclear equipment manufacturer and creating thousands of jobs\u2014but investors should monitor political and regulatory risks as the deal faces ongoing scrutiny.",
+        "The weakened non-proliferation terms of this agreement versus previous U.S. nuclear export deals signal a policy shift prioritizing industry competitiveness against Chinese and Russian suppliers, which could unlock more international reactor contracts but may invite tighter future congressional oversight.",
+        "Saudi Arabia's nuclear ambitions, combined with its regional rivalry with Iran and existing energy infrastructure investments, suggest long-term demand for multiple reactor units\u2014making this a potential multi-billion dollar anchor contract for Westinghouse and U.S. nuclear supply chains."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 4,
+      "originalTitle": "The Saudi Atom"
+    },
+    {
+      "id": "b659a64b",
+      "title": "Term Sheet",
+      "source": "Fortune / Dan Primack",
+      "date": "2026-12-09",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Exa, an AI-native search engine founded by Harvard roommates Will Bryk and Jeffrey Wang, has raised $500 million in Series D funding at a $7 billion valuation, led by Menlo Ventures. The company's valuation has tripled in just seven months since its $2.2 billion Series C, reflecting investor confidence that AI agents will soon generate more search queries than humans and that Google's human-optimized infrastructure cannot serve this new market. Exa has already attracted 7,000+ customers including AWS and positions itself as essential infrastructure for an emerging category of AI applications.",
+      "keyTakeaways": [
+        "AI-native infrastructure plays are commanding extreme valuations and rapid repricing\u2014Exa tripled valuation in seven months\u2014suggesting investors view this category as a potential multi-billion dollar winner-take-most market similar to early Google",
+        "The shift from human-centric to agent-centric search represents a fundamental infrastructure transition opportunity, with experienced operators like Menlo's Matt Murphy (who witnessed Google's PageRank dominance) betting this is as significant as search was in the 2000s",
+        "High customer concentration risk and rapidly shifting TAM definition: success depends on AI agents actually becoming the dominant searcher type, making this a high-conviction, binary outcome bet rather than incremental growth"
+      ],
+      "url": "https://fortune.com/section/term-sheet/",
+      "readTime": 5,
+      "originalTitle": "Exclusive: Exa\u2019s $500M Series D"
+    },
+    {
+      "id": "e9a1a16c",
+      "title": "Fintech Business Weekly",
+      "source": "Jason Mikula",
+      "date": "2026-12-09",
+      "theme": "Fintech",
+      "themeColor": "#0D9488",
+      "region": "Global",
+      "summary": "CBW Bank Chairman Suresh Ramamurthi discusses how AI agents are transforming banking operations and customer experience through NetXD, a banking core and agentic system platform. The interview covers CBW's positioning as an early innovator in fintech partner banking, the shift from traditional command-based interfaces to autonomous \"do it for me\" banking, and CBW's expansion into consumer and business banking services leveraging LIAM, NetXD's AI capability layer.",
+      "keyTakeaways": [
+        "CBW Bank is launching consumer and business banking services built on AI-agent architecture (NetXD), signaling market validation that autonomous banking interfaces are ready for mainstream deployment beyond niche fintech audiences.",
+        "The \"tell me\" to \"do it for me\" interface paradigm represents a structural shift in banking UX that could reshape customer acquisition and retention dynamics for both traditional and fintech players lacking AI-native core systems.",
+        "Physical banking infrastructure remains strategically relevant even in the digital-first era, suggesting hybrid models combining digital agents with physical touchpoints may outcompete pure-play digital banks."
+      ],
+      "url": "https://fintechbusinessweekly.substack.com",
+      "readTime": 52,
+      "originalTitle": "Interview: CBW Chairman Suresh Ramamurthi"
+    },
+    {
+      "id": "a436fdbe",
+      "title": "Pro Rata",
+      "source": "Axios / Dan Primack",
+      "date": "2026-12-09",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "General Catalyst's Customer Value Fund has committed $2 billion to finance Ro's customer acquisition costs, funding approximately 80% of the telehealth company's monthly marketing spend for two years. This innovative asset-based financing model, which gets repaid through real-time revenue from acquired customer cohorts, could delay or eliminate Ro's need for a public offering and may inspire similar programs from other large VC firms seeking to improve equity efficiency.",
+      "keyTakeaways": [
+        "Alternative financing structures like CVF could reduce IPO pressure for mature, profitable startups by decoupling CAC funding from equity dilution, fundamentally changing traditional exit paths",
+        "General Catalyst's investment-grade rated CVF demonstrates that customer-backed financing instruments can compete with traditional venture capital for growth-stage companies, potentially reshaping how late-stage venture allocates capital",
+        "The trend toward outcome-based financing rather than equity financing suggests venture capital's future lies in engineering better returns through financial innovation rather than pursuing higher valuations"
+      ],
+      "url": "https://www.axios.com/newsletters/axios-pro-rata",
+      "readTime": 4,
+      "originalTitle": "Axios Pro Rata: CAC cash"
+    },
+    {
+      "id": "787f6c12",
+      "title": "Latitude Media",
+      "source": "Latitude Media",
+      "date": "2026-12-09",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "ev.energy, a managed charging platform, has enrolled over 400,000 electric vehicle devices across 55 utility programs spanning two continents and three countries over eight years. The newsletter highlights that the primary challenge in aggregating distributed energy resources (DERs) into virtual power plants (VPPs) stems from lack of standardized data formats and telemetry capabilities, rather than technical barriers alone.",
+      "keyTakeaways": [
+        "The VPP market faces a critical infrastructure bottleneck: without industry-wide data standards and telemetry protocols, scaling DER aggregation remains operationally complex despite massive device enrollment, suggesting significant M&A and consolidation opportunities for platforms solving interoperability challenges.",
+        "ev.energy's 400,000-device portfolio demonstrates viable commercial traction in managed charging, but the emphasis on standards gaps indicates that competitive moats will be built by companies achieving cross-manufacturer data integration rather than device volume alone.",
+        "As utilities and aggregators scale VPP programs post-IRA, standardization becomes a critical infrastructure layer\u2014investors should track IEEE, NIST, and EEBUS standards adoption as leading indicators of which platforms will dominate the DER management market."
+      ],
+      "url": "https://www.latitudemedia.com",
+      "readTime": 3,
+      "originalTitle": "What 400,000 devices taught us about VPP data"
+    },
+    {
+      "id": "6414ded8",
+      "title": "Term Sheet",
+      "source": "Fortune / Dan Primack",
+      "date": "2026-12-08",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Warren Buffett passed away at 96 in December 2026, ending a 60-year relationship with Fortune magazine. The newsletter highlights his most famous investment metric\u2014the Buffett Indicator (total stock market value divided by GDP)\u2014which showed a reading of 232% in April 2026, well above his 200% \"playing with fire\" threshold, suggesting significant market overvaluation at the time of his death.",
+      "keyTakeaways": [
+        "The Buffett Indicator hit 232% in April 2026, more than double the 80% level where Buffett said stocks would 'work out very well,' signaling extreme market valuations and elevated risk for equity investors",
+        "Buffett's simple valuation framework\u2014comparing total stock market capitalization to GDP\u2014remains a practical macro tool for assessing whether capital should be deployed into public equities or held in reserve",
+        "The timing of Buffett's death amid historically stretched valuations marks a potential inflection point for the investment philosophy that dominated institutional capital allocation for six decades"
+      ],
+      "url": "https://fortune.com/section/term-sheet/",
+      "readTime": 8,
+      "originalTitle": "Remembering Warren Buffett, 1930\u20132026"
+    },
+    {
+      "id": "665dd75f",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-08",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Major technology companies including Meta, Microsoft, Amazon, and Google have abandoned the practice of requiring local officials to sign nondisclosure agreements for data center projects, with the Data Center Coalition adopting new voluntary industry standards prohibiting NDAs when considering proposed projects. The shift appears driven by both public opposition\u201470% of Americans oppose data centers in their communities, with lack of transparency ranking as a top concern\u2014and political pressure from Democratic lawmakers like Representative Jamie Raskin, who has been investigating the practice since fall.",
+      "keyTakeaways": [
+        "Data center transparency is becoming a competitive necessity and regulatory requirement: companies that resist NDA elimination face congressional scrutiny and reputational damage, while early adopters like Microsoft, Amazon, and Google gain public trust and reduce regulatory risk.",
+        "The industry's voluntary standards adoption signals a potential shift toward more collaborative community engagement models, which could reduce project delays and opposition but may also expose developers to greater local pushback and slower approval timelines.",
+        "This NDA elimination trend reflects broader political momentum around Big Tech accountability and could presage additional regulatory requirements around data center siting, environmental impact disclosure, and community benefit agreements that investors should monitor."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 4,
+      "originalTitle": "Heatmap Daily: An End to NDAs?"
+    },
+    {
       "id": "bba1d1f8",
       "title": "Maddyness",
       "source": "Maddyness",
@@ -27177,17 +27357,22 @@
     {
       "name": "European VC",
       "color": "#059669",
-      "count": 161
+      "count": 162
     },
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 622
+      "count": 627
     },
     {
       "name": "Climate & Energy",
       "color": "#D97706",
-      "count": 585
+      "count": 588
+    },
+    {
+      "name": "Fintech",
+      "color": "#0D9488",
+      "count": 65
     },
     {
       "name": "Strategy & Thesis",
@@ -27195,15 +27380,10 @@
       "count": 43
     },
     {
-      "name": "Fintech",
-      "color": "#0D9488",
-      "count": 64
-    },
-    {
       "name": "Deep Tech & Science",
       "color": "#7C3AED",
       "count": 36
     }
   ],
-  "lastUpdated": "2026-12-08T19:12:52.949224Z"
+  "lastUpdated": "2026-12-09T21:54:59.145563Z"
 }
