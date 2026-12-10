@@ -1,6 +1,168 @@
 {
   "newsletters": [
     {
+      "id": "5d07849b",
+      "title": "Maddyness",
+      "source": "Maddyness",
+      "date": "2026-12-10",
+      "theme": "European VC",
+      "themeColor": "#059669",
+      "region": "Europe",
+      "summary": "Two former executives from Qonto and SumUp have raised $4 million for a French fintech startup that uses AI to help CFOs develop custom financial software, gaining 20 clients within three months of launch. The newsletter also covers Fairmat's acquisition of Bonna Sabla to scale carbon fiber composite recycling, and highlights Nvidia's expanded partnership with Station F's AI program, underscoring growing US tech investment in France's startup ecosystem.",
+      "keyTakeaways": [
+        "Early-stage AI fintech targeting CFO workflow automation is achieving rapid traction\u201420 clients in 3 months post-launch suggests strong product-market fit in financial operations tooling, a space with proven exit multiples.",
+        "Fairmat's acquisition strategy to reach 500+ tonnes of carbon fiber recycling annually signals consolidation in the green materials sector; this vertical integration model may indicate a scalable path to profitability in circular economy plays.",
+        "Nvidia's deepened commitment to Station F's AI acceleration program reflects major US tech players' systematic capture of France's AI talent and startups, reshaping competitive dynamics in European deep tech funding."
+      ],
+      "url": "https://www.maddyness.com",
+      "readTime": 5,
+      "originalTitle": "10.12 - Deux anciennes de Qonto et de SumUp lancent leur startup"
+    },
+    {
+      "id": "54aa6354",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-10",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Private equity firms are aggressively acquiring commercial roofing companies, completing 194 deals since 2024 compared to 161 over the prior 14 years, driven by AI infrastructure and data center construction boom that has pushed valuations to software-like multiples. Meanwhile, companies selling skilled workers' time face existential AI risk, with healthcare billing companies potentially seeing revenue shrink by more than half as AI documentation tools compress take rates from 4-5% to below 1% over the next decade.",
+      "keyTakeaways": [
+        "Commercial roofing is experiencing a PE-driven consolidation wave similar to HVAC 10 years ago, with deal velocity up 20% year-over-year since 2024, but investors should distinguish between sustainable service revenue and speculative data center exposure.",
+        "Labor-intensive professional services businesses face severe margin compression from AI automation\u2014healthcare revenue cycle management and medical billing are prime targets for AI disruption, signaling that incumbents must acquire AI capabilities or risk obsolescence.",
+        "The divergence between PE enthusiasm for trade services and AI-driven disruption of labor arbitrage models suggests capital will bifurcate: toward fragmented, service-based sectors ripe for roll-ups, and away from payroll-heavy businesses unless they successfully integrate AI tools into their core operations."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 5,
+      "originalTitle": "PE raises the roof"
+    },
+    {
+      "id": "2da90304",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-10",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "The Federal Reserve raised benchmark interest rates to 4%-4.25% with signals of further increases in 2027, creating headwinds for capital-intensive renewable energy and nuclear power projects that depend on cheap borrowing. OpenAI released a white paper acknowledging increased water and energy consumption from AI scaling, with power users driving disproportionate resource demands. Rivian is launching new self-driving capabilities to compete with Tesla's autonomous vehicle dominance in the EV market.",
+      "keyTakeaways": [
+        "Rising interest rates threaten project economics for renewable and nuclear developers who rely heavily on debt financing\u2014investors should expect margin compression and potentially slower deployment timelines in clean energy infrastructure.",
+        "AI's environmental footprint remains quantified only at the margins; the lack of disclosed metrics on energy and water use by OpenAI and competitors suggests regulatory disclosure requirements (mentioned as forthcoming) could reshape AI company valuations.",
+        "EV market competition intensifying as Rivian moves upstream into autonomous driving\u2014Tesla's first-mover advantage in full self-driving is now under direct challenge, signaling continued capital intensity and winner-take-most dynamics in the sector."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 8,
+      "originalTitle": "A Long Hike"
+    },
+    {
+      "id": "5282b593",
+      "title": "Term Sheet",
+      "source": "Fortune / Dan Primack",
+      "date": "2026-12-10",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Tacit Labs, an AI-focused drug discovery company, raised $48 million in Series A funding led by Sequoia and a16z, alongside backing from Zetta, Basecase, Otherwise and Entrepreneurs First. Founded by former biotech entrepreneur Anne Marie Droste and ex-Microsoft/MosaicML researcher Nicole Fitzgerald, the company aims to accelerate drug development by working with frontier AI models to optimize life sciences workflows. The startup targets the massive inefficiencies in pharma: today's drug development takes roughly a decade and costs ~$1 billion per approved drug, with a 90% failure rate in clinical trials.",
+      "keyTakeaways": [
+        "AI-augmented drug discovery is attracting massive capital from top-tier VCs, signaling investor confidence that frontier AI can materially reduce the 8-10 year development timeline and $1B+ costs in pharma\u2014this represents a potential structural shift in biotech economics.",
+        "Tacit's business model of working backward from existing frontier AI models (OpenAI, Anthropic) rather than building proprietary models suggests an emerging category: specialized domain layers that unlock AI capability in regulated industries, creating partnership opportunities and de-risking deployment.",
+        "The company's vision of \"zero-person biotech\" and increased parallelization of drug programs implies consolidation risk for traditional biotech CROs and increased runway efficiency for biotech founders, potentially reshaping capital requirements and competitive dynamics across the sector."
+      ],
+      "url": "https://fortune.com/section/term-sheet/",
+      "readTime": 5,
+      "originalTitle": "Exclusive: Tacit Labs lands $48M Series A"
+    },
+    {
+      "id": "01c1f067",
+      "title": "Pro Rata",
+      "source": "Axios / Dan Primack",
+      "date": "2026-12-10",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "The newsletter covers two major investment stories: President Trump's comments revealing a $10 billion 'finder's fee' charged to Oracle, Silver Lake, and others for facilitating TikTok's U.S. business separation from ByteDance, with only $2.5 billion paid so far in installments; and Auterion, a military drone software company, raising $150 million Series C at a $1.75 billion valuation led by Valor Equity Partners, positioning vendor-neutral software as the key differentiator in the emerging drone industry.",
+      "keyTakeaways": [
+        "The TikTok deal structure reveals a significant precedent: the U.S. government is now extracting unprecedented 'finder's fees' from private equity groups facilitating geopolitical asset transfers, with payment spread over multiple years potentially timed to future administrations.",
+        "Defense tech is consolidating around software platforms rather than hardware\u2014Auterion's profitable, capital-efficient model attracting top-tier VCs signals that military drone suppliers should focus on integrations and operating systems as the competitive moat, not individual drone platforms.",
+        "The lack of transparency around $10 billion in government revenue allocation suggests potential governance risks for deals involving national security assets and regulatory arbitrage, warranting caution for investors in companies dependent on government capital flows."
+      ],
+      "url": "https://www.axios.com/newsletters/axios-pro-rata",
+      "readTime": 5,
+      "originalTitle": "Axios Pro Rata: TikTok tax"
+    },
+    {
+      "id": "675a94cc",
+      "title": "Latitude Media",
+      "source": "Latitude Media",
+      "date": "2026-12-10",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Energy buyers are increasingly paying premiums for project certainty, but a new report from Paces finds that over 75% of data rooms in 2026 M&A diligence studies revealed material deal-stopping issues. With the US interconnection queue ballooning to 2,061 gigawatts and typical projects now taking five years to reach commercial operation, the report outlines four critical due diligence questions: what's missing from documentation, what's changed since development, which claims withstand independent verification, and what permits or agreements are expiring before closing.",
+      "keyTakeaways": [
+        "Data room quality is a major risk factor in energy M&A: 75% of reviewed deals surfaced material issues, suggesting that seller-provided evidence of project viability deteriorates rapidly and buyers need rigorous independent verification before committing capital.",
+        "Buying operational readiness carries hidden risks\u2014skipping the interconnection queue line does not eliminate underlying project risks like expired permits, changed conditions, or unverified claims, requiring disciplined diligence frameworks.",
+        "The energy infrastructure bottleneck is creating a seller's market for 'certainty' but also pricing in risk; investors should demand transparency on timeline assumptions and regulatory dependencies rather than accepting seller narratives at face value."
+      ],
+      "url": "https://www.latitudemedia.com",
+      "readTime": 8,
+      "originalTitle": "Four questions to ask of every data room"
+    },
+    {
+      "id": "2ade97ee",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-10",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "This newsletter aggregates three industry reports focused on grid modernization and energy infrastructure trends through 2027. Key topics include AI and digital twins scaling in grid reliability (Consumer Technology Association), battery storage and on-site generation driving new power infrastructure investments (Shoals Technologies Group), and corporate sustainability reporting compliance challenges with multiple frameworks and shifting deadlines (Watershed).",
+      "keyTakeaways": [
+        "AI and digital twin technologies represent a critical bottleneck between pilot deployment and scale \u2014 investors should monitor which companies solve the deployment/scaling problem for grid modernization, as this is a key gating factor for infrastructure buildout.",
+        "Data center power demand is accelerating infrastructure investment cycles; large-scale battery storage and on-site generation are becoming central to project economics and site selection, creating opportunities in energy storage and distributed generation companies.",
+        "2027 sustainability reporting milestones will create operational friction and compliance risk for public companies, potentially creating demand for reporting software and ESG compliance platforms that consolidate multiple frameworks."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 5,
+      "originalTitle": "Reports: Grid Innovation, Trends in Power Infrastructure, and\r\n Sustainability Policy in 2027"
+    },
+    {
+      "id": "89d480ac",
+      "title": "Latitude Media",
+      "source": "Latitude Media",
+      "date": "2026-12-09",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) has leveled the regulatory playing field between clean and fossil fuel energy sources, shifting critical decision-making power to state governments. States now have new tools to influence data center energy choices through competitive bidding processes, ratepayer protections, and requirements for on-site generation or demand flexibility agreements, which will determine whether data centers connect to decarbonizing grids or build behind-the-meter gas power plants.",
+      "keyTakeaways": [
+        "State-level regulatory decisions will now be as influential as federal policy in determining energy outcomes post-BAAJA, particularly for data center connections and generation type, creating opportunities for investors aligned with state clean energy priorities.",
+        "The ratepayer protection provision requiring data centers to cover infrastructure costs, combined with new competitive 'open season' bidding processes, could favor data center projects offering demand flexibility and renewable generation, reshaping capital allocation in the data center and clean energy sectors.",
+        "On-site gas generation deployment by tech companies presents both a risk (higher emissions lock-in) and an opportunity (states may mandate renewable alternatives), making clean energy infrastructure and demand response technologies critical investment areas for the next decade."
+      ],
+      "url": "https://www.latitudemedia.com",
+      "readTime": 5,
+      "originalTitle": "How states can seize the BAAJA moment"
+    },
+    {
+      "id": "149da0e9",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-09",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "OpenAI released detailed data on ChatGPT's energy consumption and carbon emissions from a July 2026 sample, revealing that median queries use 0.33 Watt-hours and produce 0.15 grams of CO2 equivalent. The study represents the most comprehensive per-query environmental impact analysis published by any major AI company and notably includes pretraining energy amortization, surpassing transparency efforts from competitors like Anthropic, Google, and Microsoft.",
+      "keyTakeaways": [
+        "AI companies face intensifying pressure to disclose environmental metrics with granular detail\u2014OpenAI's move sets a new industry transparency standard that competitors will struggle to match, potentially disadvantaging firms without comparable data infrastructure",
+        "Per-query energy consumption (0.33 Wh median) suggests AI infrastructure economics are driven by power-hungry outlier users rather than typical usage patterns, implying significant untapped pricing power and margin optimization opportunities for AI platforms targeting power users",
+        "The integration of pretraining costs into per-query metrics reveals AI carbon accounting is still evolving; this methodology shift could materially change how markets assess the true environmental footprint and regulatory risk of AI infrastructure spending"
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 5,
+      "originalTitle": "Heatmap Daily: OpenAI\u2019s Astonishing Energy Finding"
+    },
+    {
       "id": "1f4b728d",
       "title": "Maddyness",
       "source": "Maddyness",
@@ -27357,17 +27519,17 @@
     {
       "name": "European VC",
       "color": "#059669",
-      "count": 162
+      "count": 163
     },
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 627
+      "count": 630
     },
     {
       "name": "Climate & Energy",
       "color": "#D97706",
-      "count": 588
+      "count": 593
     },
     {
       "name": "Fintech",
@@ -27385,5 +27547,5 @@
       "count": 36
     }
   ],
-  "lastUpdated": "2026-12-09T21:54:59.145563Z"
+  "lastUpdated": "2026-12-10T23:40:43.840439Z"
 }
