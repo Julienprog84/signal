@@ -1,6 +1,24 @@
 {
   "newsletters": [
     {
+      "id": "680af64a",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-12",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Private equity faces a challenging 2027 as higher-for-longer interest rates constrain leverage availability, forcing sponsors to increase equity contributions to a median of 65.4% versus the historical average of 58.3%. While deal-making continues through add-on acquisitions, the bigger problem is liquidity: PE has accumulated a record 13,741 companies in its backlog, but exits haven't kept pace with deal volume, resulting in limited distributions and pooled IRRs of just 5.6%\u2014well below historical standards and barely above inflation. IPO activity is unlikely to provide meaningful relief in 2027, with PE projected to reach only 25 listings at best, and VC facing even steeper headwinds as 83% of 2026 exit value concentrated in just two companies (Anthropic and SpaceX).",
+      "keyTakeaways": [
+        "PE sponsors are stuck in a capital deployment paradox: they can still buy companies through add-ons (56.2% of deals), but realizing returns has become the genuine bottleneck, with limited distributions creating four years of subdued returns for LPs",
+        "Higher equity contributions and constrained leverage are reshaping deal economics; sponsors betting on add-on strategies should model returns assuming continued elevated equity checks and slower exit timelines",
+        "IPO-dependent exit strategies are increasingly risky for both PE and VC investors\u2014don't assume public markets will absorb the massive PE backlog in 2027, particularly given extreme concentration in top-tier exits"
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 8,
+      "originalTitle": "PE's 2027 reality check"
+    },
+    {
       "id": "ea850aee",
       "title": "Maddyness",
       "source": "Maddyness",
@@ -27661,14 +27679,14 @@
   ],
   "themes": [
     {
+      "name": "VC & Deal Flow",
+      "color": "#E84B2E",
+      "count": 634
+    },
+    {
       "name": "European VC",
       "color": "#059669",
       "count": 164
-    },
-    {
-      "name": "VC & Deal Flow",
-      "color": "#E84B2E",
-      "count": 633
     },
     {
       "name": "Climate & Energy",
@@ -27691,5 +27709,5 @@
       "count": 43
     }
   ],
-  "lastUpdated": "2026-12-12T00:01:12.905664Z"
+  "lastUpdated": "2026-12-12T22:50:18.126748Z"
 }
