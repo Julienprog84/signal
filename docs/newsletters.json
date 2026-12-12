@@ -1,6 +1,150 @@
 {
   "newsletters": [
     {
+      "id": "ea850aee",
+      "title": "Maddyness",
+      "source": "Maddyness",
+      "date": "2026-12-11",
+      "theme": "European VC",
+      "themeColor": "#059669",
+      "region": "Europe",
+      "summary": "Lemlist, a French B2B sales prospecting platform, has reached a $270 million valuation through a secondary market transaction without a primary funding round, demonstrating strong unit economics with 50% annual growth and profitability. The newsletter also covers Orisha's aggressive European expansion strategy targeting 10 acquisitions annually, and Gojiberry's $4 million seed funding from Y Combinator and other backers to capitalize on AI-driven sales prospecting demand.",
+      "keyTakeaways": [
+        "Lemlist's profitable growth model ($90M secondary transaction with zero new capital raises) signals that European B2B SaaS can achieve unicorn-level valuations through organic means\u2014a viable alternative to traditional VC funding cycles for sustainable businesses.",
+        "Orisha's M&A-driven expansion strategy in European software represents a consolidation play targeting fragmented mid-market software vendors, suggesting investor appetite for roll-up models in underinvested regional markets.",
+        "The competitive clustering in AI-powered sales prospecting (Lemlist, Gojiberry) indicates this remains a hot sector attracting Y Combinator backing and institutional capital, though Lemlist's maturity and profitability positions it as a category leader versus emerging competitors."
+      ],
+      "url": "https://www.maddyness.com",
+      "readTime": 3,
+      "originalTitle": "11.12 - Lemlist valoris\u00e9 \u00e0 270 millions de dollars sans lev\u00e9e de fonds"
+    },
+    {
+      "id": "2ccb2226",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-11",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Wealth management firms are consolidating at a record pace, with 613 acquisitions worth $63 billion logged through early December 2026, backed heavily by PE investors betting on the industry's growth. This M&A surge is enabling wealth managers to expand into adjacent services like tax and research consulting, granting them greater negotiating power with alternative asset managers and accelerating retail access to alternatives. Meanwhile, Europe's venture market is concentrating dramatically, with AI-driven megarounds like Isomorphic Labs and Mistral AI commanding outsized valuations, while the top 10 PE funds are on track to capture a record 60% of regional PE fundraising.",
+      "keyTakeaways": [
+        "PE-backed wealth manager consolidation is a direct play on the generational wealth transfer and RIA fragmentation trends; the scale these firms are achieving lets them negotiate better terms with alternatives managers and pass those benefits to retail clients, expanding the addressable market for alts.",
+        "European VC is bifurcating into mega-deals (AI-heavy, billion-euro rounds) and everything else; valuation correction risk is high since AI deals already represent 80% of projected VC value, making concentrated bets on AI platforms a critical capital allocation decision for LPs.",
+        "Fund concentration is reaching extremes\u2014top 10 PE funds capturing 60% of EMEA fundraising and 0.1% of European VC deals representing one-third of value\u2014which signals limited dry powder for mid-market GPs and suggests smaller LPs may face consolidation pressure or forced LP-led continuation fund scenarios."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 5,
+      "originalTitle": "Wealth  managers\u2019  $63B buying binge"
+    },
+    {
+      "id": "a6b275ed",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-11",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Former Senator Joe Manchin reflected on his role in passing the 2022 Inflation Reduction Act, acknowledging that naming it after inflation rather than energy security obscured its true impact of spurring unprecedented domestic energy production. Manchin credited Russia's invasion of Ukraine as a catalyst for the legislation and emphasized that the IRA's full potential remains unrealized without complementary permitting reform, citing MIT research showing 74% of projected clean energy capacity continues advancing despite Trump administration repeal efforts.",
+      "keyTakeaways": [
+        "The IRA's energy production benefits remain intact and growing despite political opposition\u2014MIT data shows three-quarters of planned clean energy capacity is still being built, suggesting durable investment tailwinds for renewable energy infrastructure regardless of regulatory headwinds.",
+        "Permitting reform emerges as a critical unlocked value lever for energy projects; investors should monitor legislative efforts to streamline project approval timelines, as this bottleneck currently constrains capital deployment in solar, wind, and grid modernization.",
+        "Geopolitical energy security concerns (Putin's weaponization of energy) shifted U.S. policy from ideological opposition to fossil fuels toward pragmatic energy independence, signaling investor opportunities span both renewable energy and domestic energy production across multiple fuel types."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 4,
+      "originalTitle": "Manchin\u2019s \u2018Biggest Mistake\u2019"
+    },
+    {
+      "id": "0d56816a",
+      "title": "Deep Tech Newsletter",
+      "source": "Deep Tech Newsletter",
+      "date": "2026-12-11",
+      "theme": "Deep Tech & Science",
+      "themeColor": "#7C3AED",
+      "region": "Global",
+      "summary": "AI drug discovery is entering a reality-check phase where computational speedups don't guarantee successful therapies, forcing companies to confront persistent challenges in molecular behavior and clinical translation. Meanwhile, deep tech sectors beyond AI\u2014particularly semiconductors, quantum computing, fusion, nuclear, and space\u2014are attracting significant capital with TSMC committing an additional $100 billion to Arizona manufacturing and defense tech funding tripling in 2026, suggesting investors are identifying non-consensus opportunities in infrastructure-heavy sectors underserved relative to AI's $151 billion in 2024 private investment.",
+      "keyTakeaways": [
+        "AI-driven drug discovery has not solved fundamental biology problems: shorter timelines and fewer synthesized compounds mean little if clinical efficacy remains uncertain, signaling potential overvaluation of early-stage biotech AI platforms without validated pipeline success.",
+        "Capital is rotating toward deep tech infrastructure plays (semiconductors, fusion, nuclear, quantum) where $26 billion in space economy investment and emerging funding surges suggest VC/PE can capture value in founders solving real supply-chain and manufacturing bottlenecks rather than chasing saturated AI applications.",
+        "The $125 billion gap between AI and broader deep tech investment indicates a market inefficiency: founders in hard tech sectors face genuine capital constraints and are more mission-driven, suggesting superior risk-adjusted returns for contrarian capital allocators focusing on non-consensus bets in fusion, nuclear fuel, semiconductor manufacturing, and quantum sensing."
+      ],
+      "url": "https://deeptechnewsletter.com",
+      "readTime": 8,
+      "originalTitle": "DTN 192:AI Drug Discovery Faces Its Reality Check"
+    },
+    {
+      "id": "b6e064e4",
+      "title": "Term Sheet",
+      "source": "Fortune / Dan Primack",
+      "date": "2026-12-11",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Alterra Mountain Co.'s new CEO Kelly Vohs is pivoting away from the resort acquisition strategy that dominated the 2010s, signaling a broader industry shift toward service expansion over physical asset accumulation. While Alterra owns 19 resorts compared to rival Vail's 42, both companies now prioritize ancillary revenue streams like multi-resort passes, food and beverage, and hospitality services rather than purchasing marquee mountains, partly due to capital intensity and climate volatility pressuring returns.",
+      "keyTakeaways": [
+        "The ski resort M&A boom is cooling: Neither Alterra nor Vail has acquired a resort since 2024, and both are now focused on maximizing existing assets through service add-ons and pass network expansion rather than land grabs\u2014a significant strategy reversal from the 2010s race for branded properties.",
+        "Shareholder scrutiny is constraining deal-making: Vail faces activist pressure from Oasis Management (9.6% stake) over deteriorating stock performance (down 63% from 2021 highs), making large acquisitions harder to justify and forcing both operators to prove capital discipline.",
+        "Hospitality services and operational excellence are the new moat: Both companies are shifting toward revenue diversification through rentals, lessons, luxury hotel upgrades, snowmaking infrastructure, and F&B\u2014treating mountains as hospitality platforms rather than real estate consolidation plays, which aligns with private equity's operational leverage playbook."
+      ],
+      "url": "https://fortune.com/section/term-sheet/",
+      "readTime": 4,
+      "originalTitle": "Ski season"
+    },
+    {
+      "id": "a0e04bd7",
+      "title": "Pro Rata",
+      "source": "Axios / Dan Primack",
+      "date": "2026-12-11",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Joe Montana's Liquid 2 Ventures has quietly raised approximately $85 million for its fifth seed-stage fund and $175 million for its second later-stage \"Winners Fund,\" with plans to return to market for follow-ons in Q2 2027. In an interview, Montana discusses how AI has accelerated deal velocity (pushing his newsletter from a dozen to 30+ deals on busy days), his strategy of maintaining smaller fund sizes while staying in every round of best bets like Anduril, and his philosophy of non-interference investor relations. The firm has invested in over 800 companies including Anduril, Applied Intuition, GitLab, Rippling, and Whatnot, deliberately avoiding sports tech to escape sector labeling.",
+      "keyTakeaways": [
+        "Small, focused VC funds with deep follow-on capacity in core bets may outperform larger generalist funds in an AI-accelerated deal environment where velocity overwhelms traditional sourcing models",
+        "Investor base composition directly impacts fund performance\u2014Montana's shift from individual LPs to family offices and small institutions via SPVs enabled participation in larger rounds like Anduril's sequential financings",
+        "Sector specialization avoidance can be strategically valuable; Montana's rejection of sports tech branding despite his background allowed portfolio diversification and better risk-adjusted returns than peers who captured (and lost on) Peloton/Mirror"
+      ],
+      "url": "https://www.axios.com/newsletters/axios-pro-rata",
+      "readTime": 6,
+      "originalTitle": "\ud83c\udfc8 Axios Pro Rata: Joe Cool cash"
+    },
+    {
+      "id": "a8669749",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-11",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "The Bipartisan American Affordability and Jobs Act (BAAJA) permitting reform law has passed and now faces critical implementation challenges across multiple agencies, with new rules needed for data centers, transmission lines, and environmental protections within the next year. The Trump administration plans to allow AI data center development on military bases despite local county bans in nearly half of the targeted sites, setting up potential conflicts between federal and local governments. Meanwhile, climate trends like Super El Ni\u00f1o are creating unexpected economic opportunities for specific industries like ski resorts, while emerging startups are developing methane reduction technologies to address near-term global warming drivers.",
+      "keyTakeaways": [
+        "The permitting reform implementation creates immediate opportunities for infrastructure investors in data centers and transmission lines, but regulatory uncertainty remains high as federal agencies write rules over the next 12 months\u2014timing and execution risk should factor into project valuations.",
+        "Military base data center development could unlock significant real estate and AI infrastructure capital deployment, but investors should monitor local government opposition and potential litigation that could delay projects in key markets like Fort Bragg and Fort McCoy.",
+        "Climate-driven demand shifts are fragmenting market opportunities: methane reduction tech and extreme weather-resilient infrastructure (ski resort expansion) represent emerging venture sectors, while traditional energy transition plays face regulatory uncertainty from the new permitting regime."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 7,
+      "originalTitle": "Heatmap Daily: BAAJA, Fort Bragg, Snowboards\u00a0"
+    },
+    {
+      "id": "c60da913",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-10",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "British data center developer Nscale halted construction on a massive gas-powered AI facility in West Virginia meant for Anthropic, triggering a nearly 3% S&P 500 decline amid concerns about AI financing sustainability and rising interest rates. The project, which represents nearly half of Nscale's planned construction backlog and was poised for a 2025 IPO, faced challenges beyond financing including environmental concerns\u2014the Sierra Club flagged it as one of America's 12 most polluting proposed data centers, capable of emitting over 600 tons of hazardous air pollutants annually at full scale.",
+      "keyTakeaways": [
+        "AI infrastructure financing is tightening: Nscale's inability to secure funding despite Nvidia backing signals investor skepticism about mega-data center economics and suggests the AI capex boom may be hitting capital constraints sooner than anticipated.",
+        "Infrastructure-focused VC/PE faces execution risk on mega-projects: A project representing 50% of a company's backlog stalling indicates concentration risk and that environmental/permitting delays can materially impact returns in the neocloud sector.",
+        "Climate regulation is becoming a material financial constraint: Environmental opposition and permitting delays are now operational blockers for infrastructure projects, not just reputational issues\u2014investors betting on AI data center proliferation should model regulatory and emissions compliance costs as hard constraints on project viability."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 4,
+      "originalTitle": "Heatmap Daily: The Data Center Behind a Dip"
+    },
+    {
       "id": "5d07849b",
       "title": "Maddyness",
       "source": "Maddyness",
@@ -27519,17 +27663,22 @@
     {
       "name": "European VC",
       "color": "#059669",
-      "count": 163
+      "count": 164
     },
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 630
+      "count": 633
     },
     {
       "name": "Climate & Energy",
       "color": "#D97706",
-      "count": 593
+      "count": 596
+    },
+    {
+      "name": "Deep Tech & Science",
+      "color": "#7C3AED",
+      "count": 37
     },
     {
       "name": "Fintech",
@@ -27540,12 +27689,7 @@
       "name": "Strategy & Thesis",
       "color": "#0891B2",
       "count": 43
-    },
-    {
-      "name": "Deep Tech & Science",
-      "color": "#7C3AED",
-      "count": 36
     }
   ],
-  "lastUpdated": "2026-12-10T23:40:43.840439Z"
+  "lastUpdated": "2026-12-12T00:01:12.905664Z"
 }
