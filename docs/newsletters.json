@@ -1,6 +1,42 @@
 {
   "newsletters": [
     {
+      "id": "86760f6c",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-13",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Private credit managers are aggressively hunting for bargains in the software sector as valuations have collapsed from 20-25x EBITDA to 12-16x EBITDA in 2026. Lenders like H.I.G. WhiteHorse and Adams Street Partners are capitalizing on market dislocation by offering conservative leverage ratios (3.8x) at premium spreads (625 bps), with software borrowers paying 50-100 bps more than other industries as the sector faces sustained disfavor.",
+      "keyTakeaways": [
+        "Software valuation multiples have compressed by 25-35% year-over-year while leverage requirements have tightened significantly, creating a bifurcated market where only high-quality assets attract capital at favorable terms",
+        "Private credit is successfully undercutting historical market norms\u2014lenders now demand 3.8x leverage versus 8.5x headline leverage from prior years, allowing them to generate outsized returns with lower risk exposure on distressed software assets",
+        "The outsized spreads (100-150 bps premium) for software lending suggest this dislocation is structural rather than cyclical, potentially creating a multi-year opportunity for contrarian capital to acquire quality assets at depressed valuations"
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 5,
+      "originalTitle": "Fishing in the software wreckage"
+    },
+    {
+      "id": "08b92ceb",
+      "title": "Fintech Business Weekly",
+      "source": "Jason Mikula",
+      "date": "2026-12-13",
+      "theme": "Fintech",
+      "themeColor": "#0D9488",
+      "region": "Global",
+      "summary": "A service outage at Finzly, a 'sidecar core' payment infrastructure provider, disrupted wire and ACH payments for numerous banks and financial services firms last week, exposing critical dependencies on third-party technology providers. The incident affected major clients including Synovus, First Citizens, First Horizon, EverBank, and multiple regional banks, with some disruptions attributed to security incidents rather than simple technical failures. This outage underscores growing cybersecurity risks in fintech infrastructure as AI-enabled hacking becomes more sophisticated and financial services increasingly rely on interconnected third-party platforms.",
+      "keyTakeaways": [
+        "Third-party core infrastructure providers like Finzly have become single points of failure for entire segments of the banking system; a single outage can disrupt payment processing across dozens of financial institutions, creating systemic risk that regulators and investors should closely monitor.",
+        "Payment infrastructure vendors are increasingly attractive targets for sophisticated cyberattacks, making cybersecurity capability and incident response protocols critical due diligence criteria for fintech companies selecting core providers and for investors evaluating fintech business resilience.",
+        "The incident signals growing regulatory scrutiny and potential capital requirements around third-party risk management in fintech; banks may face pressure to diversify infrastructure providers or maintain redundant systems, reshaping the competitive dynamics and profitability of core banking technology vendors."
+      ],
+      "url": "https://fintechbusinessweekly.substack.com",
+      "readTime": 4,
+      "originalTitle": "Outages Illustrate Growing Risks of Third-Parties in the Age of AI-Enabled\r\n Hacking"
+    },
+    {
       "id": "680af64a",
       "title": "PitchBook",
       "source": "PitchBook",
@@ -27681,7 +27717,12 @@
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 634
+      "count": 635
+    },
+    {
+      "name": "Fintech",
+      "color": "#0D9488",
+      "count": 66
     },
     {
       "name": "European VC",
@@ -27699,15 +27740,10 @@
       "count": 37
     },
     {
-      "name": "Fintech",
-      "color": "#0D9488",
-      "count": 65
-    },
-    {
       "name": "Strategy & Thesis",
       "color": "#0891B2",
       "count": 43
     }
   ],
-  "lastUpdated": "2026-12-12T22:50:18.126748Z"
+  "lastUpdated": "2026-12-13T22:26:06.992900Z"
 }
