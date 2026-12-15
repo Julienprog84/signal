@@ -1,6 +1,150 @@
 {
   "newsletters": [
     {
+      "id": "eaa111f6",
+      "title": "Maddyness",
+      "source": "Maddyness",
+      "date": "2026-12-14",
+      "theme": "European VC",
+      "themeColor": "#059669",
+      "region": "Europe",
+      "summary": "French startups raised \u20ac54 million this week across nine deals, with an average ticket size of \u20ac6 million, down from \u20ac160 million the previous week. Three quantum computing companies\u2014Alice & Bob, Quandela, and Quobly\u2014were selected for France's sovereign quantum computer program (Proqcima) and will each receive \u20ac36 million in funding, while Pasqal and C12 were rejected. The newsletter also highlights that the Netherlands is leveraging AI to reduce civil service headcount by 25,000 positions by 2035, while France lags in using AI as a public sector transformation tool.",
+      "keyTakeaways": [
+        "French quantum computing startups have secured significant state backing with \u20ac36 million each for three winners in the Proqcima program, signaling government prioritization of sovereign quantum tech, though selection criteria excluded Pasqal and C12 despite their market presence.",
+        "Weekly fundraising volatility in France (\u20ac54M vs \u20ac160M prior week) suggests uneven capital deployment; however, AI-focused startups captured \u20ac24M of this week's total, indicating investor concentration in artificial intelligence despite broader tech sector uncertainty.",
+        "France's slower public sector AI adoption compared to Netherlands' aggressive digitalization strategy reveals a structural competitive disadvantage in government efficiency gains, potentially impacting long-term innovation ecosystem attractiveness for tech investors."
+      ],
+      "url": "https://www.maddyness.com",
+      "readTime": 3,
+      "originalTitle": "14.12 - Apr\u00e8s l\u2019\u00c9lys\u00e9e, Macron entrepreneur dans la tech \u00e0 l\u2019\u00e9tranger ?"
+    },
+    {
+      "id": "03a1f9c1",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-14",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "With SpaceX and Anthropic going public and OpenAI expected to list by mid-2027, the private markets are reshuffling its unicorn rankings. Among 69 unicorns valued at $10 billion or more, only 17 companies score highly on both momentum and quality, with Kalshi as the strongest candidate to enter the top 10, while Figure and Isomorphic Labs are likely entrants despite lower quality scores. Meanwhile, private equity firms are capturing an increasing share of corporate carveout deals at a significant 19.4% discount to traditional buyouts, with Europe leading the action and healthcare and energy sectors showing the most momentum.",
+      "keyTakeaways": [
+        "Only one of three predicted new top-10 unicorns (Kalshi) scores well on both quality and momentum metrics\u2014the other two likely entrants prioritize momentum over business fundamentals, suggesting the next wave of exits will be driven by hype and velocity rather than operational excellence.",
+        "PE carveouts are trading at an 8.7x EV/EBITDA versus 10.9x for traditional buyouts, representing a 19.4% discount in 2026 and averaging 26% since 2022\u2014this valuation gap creates attractive entry points but increasing sponsor competition could compress margins significantly.",
+        "Europe now accounts for 47.5% of PE carveout deal flow versus 39.1% in North America, with energy and healthcare driving momentum; this geographic and sectoral concentration suggests capital is flowing toward specific macro opportunities and corporate divestitures in cash-strapped regions."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 5,
+      "originalTitle": "Unicorns jockey to replace Anthropic"
+    },
+    {
+      "id": "44d7332c",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-14",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "The G20 summit in Miami reveals geopolitical fractures over energy policy as Trump pushes an 'energy abundance' agenda while facing coordinated pushback from Brazil and China over tariffs and energy flows tied to the ongoing Ukraine conflict. Meanwhile, ocean acidification is reaching critical thresholds in Antarctic waters within four years, coinciding with a projected 2.5% global rice production decline to 552.7 million tons against expected consumption of 558.6 million tons, driving rice futures up 90% year-to-date due to extreme weather, fertilizer cost spikes from supply chain disruptions, and shifting monsoon patterns.",
+      "keyTakeaways": [
+        "Energy infrastructure investment is becoming a geopolitical flashpoint: Trump's permitting easements face resistance from major economies, while energy security concerns (Iran's Strait of Hormuz closure, Russian refinery attacks) are reshaping global capital flows and contributing to electoral outcomes.",
+        "Agricultural commodity volatility presents both risk and opportunity: Rice supply-demand imbalances could persist through 2027, suggesting long hedging positions in agricultural futures and potential upside in fertilizer alternatives or climate-resilient crop technologies.",
+        "Ocean acidification represents an emerging systemic risk to marine-dependent industries within 4 years, potentially impacting seafood supply chains, aquaculture investments, and demand for carbon removal technologies\u2014a macro trend that could accelerate ESG-focused capital reallocation away from emissions-intensive sectors."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 4,
+      "originalTitle": "Welcome to Miami"
+    },
+    {
+      "id": "fbf8dacf",
+      "title": "Term Sheet",
+      "source": "Fortune / Dan Primack",
+      "date": "2026-12-14",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "The Savannah Bananas, a baseball entertainment company offering fast-paced 'Banana Ball,' could be valued at $1 billion, having grown attendance from 2.2 million fans in 2024 to 4.3 million in 2026 and generating an estimated $200 million in revenue. Founder Jesse Cole built the company without taking outside investment and is downplaying speculation that the enterprise could benefit from MLB's ongoing labor dispute and potential 2027 season cancellation. The Bananas' expansion to major streaming platforms including Disney+ and ESPN suggests a media-first growth strategy despite Cole's conservative public positioning.",
+      "keyTakeaways": [
+        "Bootstrap-to-unicorn potential: Cole's decision to build Banana Ball without external capital raises questions about unit economics and growth ceiling\u2014investors should analyze whether the company's $1B valuation is justified by recurring revenue streams or speculative media rights expansion.",
+        "Labor disruption as market catalyst: While Cole publicly downplays MLB lockout benefits, the $2.25B league war chest and $415M players' fund create a consumer vacuum that alternative sports entertainment could exploit\u2014this represents a 2027 tail-risk opportunity for competing entertainment ventures.",
+        "Sports entertainment consolidation trend: Banana Ball's simultaneous presence on Disney+, ESPN, YouTube, and HBO Max signals that fragmented streaming distribution is becoming table stakes for live sports IP, suggesting future valuations will depend on platform partnerships rather than traditional sports league economics."
+      ],
+      "url": "https://fortune.com/section/term-sheet/",
+      "readTime": 5,
+      "originalTitle": "Going Bananas"
+    },
+    {
+      "id": "8ca63e44",
+      "title": "Pro Rata",
+      "source": "Axios / Dan Primack",
+      "date": "2026-12-14",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "The Congressional Budget Office revised its carried interest tax revenue estimate upward to nearly $200 billion over 10 years\u2014more than 13 times its prior projection\u2014potentially reshaping the debate over taxing investment fund manager compensation. Simultaneously, Blackstone and Clayton Dubilier & Rice are pursuing takeover bids for Magnum Ice Cream, the \u20ac11.85 billion Ben & Jerry's spinout that controls 20% of the global ice cream market despite operating at lower margins than smaller competitors.",
+      "keyTakeaways": [
+        "The CBO's dramatic revenue estimate revision\u2014from under $15 billion to nearly $200 billion\u2014eliminates the traditional cost-containment argument against carried interest taxation, forcing PE/VC lobbyists to rely solely on the 'encourages risk capital' rationale during a critical policy window where Democrats control Congress and Trump remains in office.",
+        "Blackstone and CD&R's interest in Magnum despite the company's reluctance suggests confidence in operational upside; the target's premium brand portfolio coupled with below-peer margins creates an arbitrage opportunity for financial buyers willing to execute cost management.",
+        "The carried interest tax debate is reaching an inflection point with hard data replacing extrapolations; PE/VC firms should prepare for either legislative action or sustained pressure, as the political alignment and new evidence make this the most serious threat to the preferential treatment since the Obama era."
+      ],
+      "url": "https://www.axios.com/newsletters/axios-pro-rata",
+      "readTime": 5,
+      "originalTitle": "Axios Pro Rata: Carry quake"
+    },
+    {
+      "id": "e702bce1",
+      "title": "Latitude Media",
+      "source": "Latitude Media",
+      "date": "2026-12-14",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Latitude Media is launching State of Charge, a new conference scheduled for May 18-19, 2027 in Arlington, VA, focused on battery storage's role in grid transformation. The conference will explore evolving revenue models for storage developers, the emergence of data centers as infrastructure anchor tenants for batteries, new market designs leveraging battery flexibility, permitting reform impacts, supply chain outlook, and emerging battery chemistries for specialized applications.",
+      "keyTakeaways": [
+        "Battery storage is transitioning from a pure growth story to a grid infrastructure play, with fragmented revenue stacks varying by market\u2014this signals emerging opportunities in long-duration storage, peaking capacity, and ancillary services that differ by geography and regulatory regime.",
+        "Data centers represent a critical first-mover anchor tenant use case for storage infrastructure, bundling interconnection acceleration, flexible load management, and site resilience\u2014investors should track which storage developers and utilities are capturing this emerging channel.",
+        "Permitting reform and supply chain evolution remain material bottlenecks; companies solving these operational constraints alongside technical innovation in battery chemistry will likely capture disproportionate value as the sector matures from capital-intensive growth to margin-driven operations."
+      ],
+      "url": "https://www.latitudemedia.com",
+      "readTime": 2,
+      "originalTitle": "Introducing: State of Charge"
+    },
+    {
+      "id": "b28ab608",
+      "title": "Term Sheet",
+      "source": "Fortune / Dan Primack",
+      "date": "2026-12-14",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Fortune's weekly news quiz and trending business stories highlight labor market challenges at Dutch Bros, which received 780,000 job applications for only 19,000 positions, with leadership noting Gen Z and Alpha workers resist micromanagement. The newsletter also covers geopolitical supply chain vulnerabilities following a Serbian explosives plant destruction amid Russian hybrid warfare, and China's estimated $5 trillion investment in industrial policy to boost corporate competitiveness globally.",
+      "keyTakeaways": [
+        "Labor market dysfunction: Dutch Bros' 41-to-1 application-to-job ratio suggests oversupply of job seekers despite CEO claims about generational management preferences, indicating deeper structural employment issues for growth-stage companies.",
+        "Defense and supply chain risk: Vulnerabilities in U.S. and European military supply chains are expanding due to hybrid warfare tactics, creating investment opportunities in domestic defense manufacturing and supply chain resilience solutions.",
+        "Industrial policy arms race: China's $5 trillion competitive investment dwarfs Western spending, signaling that traditional venture and market-driven approaches may underperform against state-backed competitors, requiring portfolio diversification toward policy-protected sectors."
+      ],
+      "url": "https://fortune.com/section/term-sheet/",
+      "readTime": 3,
+      "originalTitle": "Can you guess what MJ's jacket sold for?"
+    },
+    {
+      "id": "bd060e73",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-14",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Congress is advancing the Connected Vehicle Security Act to ban Chinese-made EVs until 2042, citing cybersecurity concerns over Chinese software, though Chinese vehicles already face a 100% tariff and Biden-era restrictions. Senator Rand Paul has blocked the bill twice, objecting to an unspecified union-backed provision rather than the import ban itself, potentially delaying passage despite 75 Senate cosponsors. The rush to pass reflects concerns about Trump's upcoming trade negotiations with China rather than addressing a genuine policy gap in existing restrictions.",
+      "keyTakeaways": [
+        "The ban may be redundant given existing 100% tariffs and software restrictions already in place, suggesting the legislative push is primarily political positioning ahead of Trump-Xi negotiations rather than filling a regulatory void.",
+        "Chinese EV makers like BYD and Geely, which dominate in Europe, Asia, and Africa, face an entrenched U.S. market barrier regardless of this bill's passage, reducing near-term disruption risk to American automakers.",
+        "The bill's passage could set a precedent for tech-based protectionism disguised as security concerns, potentially triggering reciprocal restrictions from China on U.S. software-connected vehicles in their markets and complicating global supply chains."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 4,
+      "originalTitle": "Heatmap Daily: The Wrong Ban"
+    },
+    {
       "id": "86760f6c",
       "title": "PitchBook",
       "source": "PitchBook",
@@ -27715,24 +27859,24 @@
   ],
   "themes": [
     {
+      "name": "European VC",
+      "color": "#059669",
+      "count": 165
+    },
+    {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 635
+      "count": 639
+    },
+    {
+      "name": "Climate & Energy",
+      "color": "#D97706",
+      "count": 599
     },
     {
       "name": "Fintech",
       "color": "#0D9488",
       "count": 66
-    },
-    {
-      "name": "European VC",
-      "color": "#059669",
-      "count": 164
-    },
-    {
-      "name": "Climate & Energy",
-      "color": "#D97706",
-      "count": 596
     },
     {
       "name": "Deep Tech & Science",
@@ -27745,5 +27889,5 @@
       "count": 43
     }
   ],
-  "lastUpdated": "2026-12-13T22:26:06.992900Z"
+  "lastUpdated": "2026-12-15T03:00:05.959238Z"
 }
