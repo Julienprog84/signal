@@ -1,6 +1,114 @@
 {
   "newsletters": [
     {
+      "id": "69339166",
+      "title": "Maddyness",
+      "source": "Maddyness",
+      "date": "2026-12-16",
+      "theme": "European VC",
+      "themeColor": "#059669",
+      "region": "Europe",
+      "summary": "French billionaire Rodolphe Saad\u00e9, CEO of CMA CGM, has taken a minority stake in Doctolib, the French healthtech unicorn valued at \u20ac3.6 billion, following Nvidia's investment two months earlier. Meanwhile, Mistral AI secured \u20ac229 million in debt financing backed by French state guarantees for its data center expansion in Essonne, marking the first deployment of France's strategic guarantee program for AI infrastructure projects. French fintech investments exceeded \u20ac2 billion in 2026, though gains concentrated among elite startups while overall funding deals hit decade lows.",
+      "keyTakeaways": [
+        "Strategic corporate capital from Fortune 500-tier operators (Nvidia, CMA CGM) is now flowing into European healthtech and AI unicorns, signaling confidence in exit multiples and operational synergies rather than pure VC momentum.",
+        "State-backed debt financing for AI infrastructure is replacing traditional venture equity as the preferred capital structure for compute-intensive plays, reducing dilution for founders but increasing geopolitical dependencies.",
+        "European fintech consolidation is accelerating with winners capturing disproportionate capital; the ecosystem is bifurcating between mega-funded platforms (Alan, Pigment, Skello) and underfunded mid-market players facing capital drought."
+      ],
+      "url": "https://www.maddyness.com",
+      "readTime": 8,
+      "originalTitle": "16.12 - Rodolphe Saad\u00e9 entre au capital de Doctolib"
+    },
+    {
+      "id": "addce8d0",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-16",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "PitchBook's midyear VC outlook highlights that US venture capital reached record highs in H1 2026, driven primarily by OpenAI's $122 billion funding round, but warns of significant structural challenges ahead. Despite robust headline activity, the market faces persistent liquidity constraints, increasing concentration among top-tier firms, and barriers for first-time fund managers seeking market entry. The report examines where early-stage deal flow is heading, liquidity recovery prospects, and opportunities beyond the mega-IPO-dominated second half of 2026.",
+      "keyTakeaways": [
+        "OpenAI's $122 billion raise signals mega-fund dominance but masks underlying illiquidity\u2014most investors lack clear exit pathways, making H2 2026 a bifurcated market where only mega-cap rounds and select exits will generate returns.",
+        "Market consolidation is accelerating: first-time managers face structurally higher barriers to entry, suggesting future fundraising will concentrate at established firms, potentially reducing deal flow diversity and innovation in emerging categories.",
+        "Early-stage deployment opportunities may exist in underweighted sectors as capital clusters in AI mega-rounds\u2014investors should scout for mispriced Series A/B rounds and geographic markets (non-coastal) where competition for deals remains rational."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 8,
+      "originalTitle": "Midyear Outlook: Is your VC strategy ready for H2?"
+    },
+    {
+      "id": "8a2ea0e4",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-16",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Biotech has re-emerged as an investment counterweight to AI-dominated portfolios, with analysis of 5,000 VC-backed companies showing venture capital shifting away from oncology toward cardiometabolic, central nervous system, and ophthalmology sectors, while immunology companies command valuation premiums nearly double the market average. In separate deal activity, PE firms are aggressively consolidating fragmented fitness gym operators, with global deal value jumping from $2.5 billion in 2025 to $4 billion year-to-date in 2026, exemplified by Providence Equity Partners assembling a 900+ club European platform. BlackRock has proposed launching an exchange-traded interval fund to address liquidity pressures in private credit vehicles facing mounting redemption requests.",
+      "keyTakeaways": [
+        "Capital is rotating from established oncology into underweighted therapeutic areas like cardiometabolic and immunology\u2014investors should map their biopharma exposure against these shifting allocation patterns, particularly in immunology where valuations suggest premium risk-adjusted returns.",
+        "PE consolidation of regional gym operators is accelerating due to margin pressure on small clubs from rising energy and wage costs; this represents a classic buyout playbook with predictable 2027 deal flow, suggesting continued mid-market M&A momentum in fragmented fitness.",
+        "Structural liquidity mismatches in private credit funds are creating systemic pressure\u2014BlackRock's ETIF proposal signals that hybrid trading solutions for interval funds may become a competitive necessity for large managers, reshaping how LP redemptions are managed across the private markets industry."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 7,
+      "originalTitle": "5,000 biotech startups mapped"
+    },
+    {
+      "id": "a8e42224",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-16",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "The nuclear energy sector experienced unprecedented deal activity with six major transactions announced across three days in mid-December 2026, including SHINE Technologies raising over $300 million, Antares closing a $454 million Series D at $4 billion valuation, Google-backed Kairos Power securing fuel supply through 2037, and Amazon Web Services locking in 1.2 gigawatts from a Texas nuclear station. Meanwhile, the Trump administration advanced deep-sea mining commercialization by certifying The Metals Company's exploration and mining permits, signaling a shift toward extracting ocean-floor minerals critical for the energy transition.",
+      "keyTakeaways": [
+        "Nuclear technology companies are attracting massive capital at accelerating valuations\u2014Antares hit $4 billion after a $454 million raise\u2014suggesting investors view this sector as a core solution to AI-driven electricity demand and grid decarbonization.",
+        "Strategic supply chain deals are locking in long-term fuel security (Kairos-Kazakhstan through 2037) and power purchase agreements (AWS-Vistra 1.2 GW), indicating the market is maturing beyond proof-of-concept into infrastructure-scale commitments.",
+        "The near-simultaneous approval of deep-sea mining alongside nuclear expansion signals policy support for multiple decarbonization pathways; investors should monitor whether ocean-floor mineral extraction can scale fast enough to meet surging battery and reactor material demand without regulatory backlash."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 5,
+      "originalTitle": "6 Nuclear Deals in 3 Days"
+    },
+    {
+      "id": "474e607f",
+      "title": "Term Sheet",
+      "source": "Fortune / Dan Primack",
+      "date": "2026-12-16",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Senra Systems, founded by ex-SpaceX engineer Jordan Black, is modernizing wire harness manufacturing through software and automation\u2014a critical but overlooked supply chain component used in everything from consumer appliances to defense systems. The startup has raised $112 million from top-tier investors including Andreessen Horowitz and Sequoia Capital, and counts defense contractor Anduril among its customers, positioning itself within a broader wave of U.S. reindustrialization startups gaining significant capital momentum.",
+      "keyTakeaways": [
+        "Wire harnesses represent a massive, fragmented manufacturing bottleneck with minimal automation\u2014a critical infrastructure component that currently relies on craft labor and custom processes, creating a substantial venture opportunity in unglamorous but essential industrial automation.",
+        "The convergence of national security concerns (defense tech demand), supply chain reshoring, and capital availability is creating favorable conditions for hard-tech manufacturing startups; Senra's $112M raise and marquee investor list signals major institutional conviction in the sector.",
+        "The 'World War II-style manufacturing moment' framing suggests geopolitical tensions and defense spending are primary drivers of this reindustrialization wave, making supply-chain critical companies particularly attractive to investors focused on structural economic shifts."
+      ],
+      "url": "https://fortune.com/section/term-sheet/",
+      "readTime": 6,
+      "originalTitle": "Down to the wire"
+    },
+    {
+      "id": "5657d886",
+      "title": "Pro Rata",
+      "source": "Axios / Dan Primack",
+      "date": "2026-12-16",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Anthropic's Dario Amodei faces unusual animosity from venture capitalists despite leading what appears to be one of the best-performing venture investments ever, with the company's stock opening 61% above its IPO price. VCs harbor three primary grievances: beliefs that Anthropic is pursuing regulatory capture to entrench its market position under the guise of AI safety, skepticism about Amodei's genuine concerns regarding unaligned AI, and his refusal to accommodate the Trump administration. The newsletter argues much of this criticism reflects conspiracy theories and misunderstandings, while acknowledging Amodei's sometimes contradictory public statements on how AI regulation would simultaneously level the playing field and extend Anthropic's revenue runway.",
+      "keyTakeaways": [
+        "Anthropic's exceptional post-IPO performance (better than SpaceX) may actually intensify VC resentment rather than validate the investment thesis, suggesting founder reputation and perceived conduct matter as much as returns in venture ecosystems",
+        "The regulatory capture critique reveals a critical tension in AI investing: if safety regulations become law, they benefit incumbents with capital and compliance infrastructure while crushing bootstrapped competitors, creating a potential structural advantage for well-funded AI companies that VCs should evaluate carefully",
+        "The disconnect between Amodei's stated commitment to AI safety and his acknowledgment that regulations would protect Anthropic's market position highlights a broader issue in the AI sector where founder incentives and public interest claims may diverge, warranting skepticism in due diligence around AI safety-focused narratives"
+      ],
+      "url": "https://www.axios.com/newsletters/axios-pro-rata",
+      "readTime": 5,
+      "originalTitle": "Axios Pro Rata: Despising Dario"
+    },
+    {
       "id": "18728b99",
       "title": "Maddyness",
       "source": "Maddyness",
@@ -28005,17 +28113,17 @@
     {
       "name": "European VC",
       "color": "#059669",
-      "count": 166
+      "count": 167
     },
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 642
+      "count": 646
     },
     {
       "name": "Climate & Energy",
       "color": "#D97706",
-      "count": 602
+      "count": 603
     },
     {
       "name": "Strategy & Thesis",
@@ -28033,5 +28141,5 @@
       "count": 37
     }
   ],
-  "lastUpdated": "2026-12-16T02:43:42.928138Z"
+  "lastUpdated": "2026-12-16T17:41:18.027463Z"
 }
