@@ -1,6 +1,132 @@
 {
   "newsletters": [
     {
+      "id": "41ebe40d",
+      "title": "Maddyness",
+      "source": "Maddyness",
+      "date": "2026-12-17",
+      "theme": "European VC",
+      "themeColor": "#059669",
+      "region": "Europe",
+      "summary": "Criteo, a former French Tech flagship in online advertising, is being acquired by American company AppLovin for $1.5 billion, marking another transition of a prominent European tech company to U.S. ownership. The acquisition reflects AppLovin's strategy to accelerate expansion in European markets while highlighting continued challenges for French tech companies to remain independent at scale.",
+      "keyTakeaways": [
+        "Major French tech exits to U.S. acquirers continue at scale\u2014Criteo's $1.5B acquisition demonstrates that even established, profitable European ad-tech companies face pressure to sell to larger American platforms seeking geographic expansion.",
+        "Cybersecurity due diligence is becoming a critical gating factor in startup funding rounds, potentially impacting capital allocation decisions and creating new requirements for founders seeking investment.",
+        "Diversity in tech requires systemic workplace changes beyond recruitment\u2014companies must evolve hiring practices, work environments, and career progression structures to retain female talent, suggesting ESG-conscious investors should scrutinize these operational metrics."
+      ],
+      "url": "https://www.maddyness.com",
+      "readTime": 5,
+      "originalTitle": "17.12 - Criteo va se faire racheter pour 1,5 milliard de dollars"
+    },
+    {
+      "id": "9ddb4dcf",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-17",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "PE-backed portfolio company executives are increasingly demanding cash compensation over equity stakes, as 41% of those who experienced liquidity events received less than three-quarters of their expected payouts. Meanwhile, AI assistant startups are gaining traction in hardware with devices from Plaud, Omi AI, and Pocket leading customer growth metrics, while LPs are finding workarounds to invest in aerospace and defense despite ESG concerns, with PE deals in the sector rising 84.9% in Q3 2026.",
+      "keyTakeaways": [
+        "PE firms must rethink compensation structures by layering retention bonuses tied to operational milestones and increasing cash components, as talent now heavily discounts equity upside given unpredictable exit timelines and historically lower-than-expected payouts",
+        "AI assistant hardware devices are outperforming software-only models in early user traction despite big tech competition, suggesting niche hardware plays may warrant allocation despite chip commoditization risks",
+        "Defense and aerospace sector is seeing significant capital influx as LPs navigate ESG constraints through GPs and intermediaries, signaling a structural shift in responsible investing frameworks around military technology"
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 5,
+      "originalTitle": "C-suite execs just want cash"
+    },
+    {
+      "id": "d637bcbc",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-17",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "The Trump administration awarded Fervo Energy a $4.3 billion conditional loan commitment to build a gigawatt of enhanced geothermal capacity at its Cape Station in Utah, marking the Department of Energy's first funding of next-generation geothermal technology that uses oil and gas drilling methods to access previously untappable hot rocks. New polling data shows that specifying nuclear fuel recycling increases support for atomic power plants by 9 percentage points overall and 15 points among women, suggesting messaging around uranium recycling could unlock political and social capital for nuclear expansion.",
+      "keyTakeaways": [
+        "Fervo Energy's $4.3B DOE loan signals major institutional bet on enhanced geothermal as a gigawatt-scale dispatchable power source, positioning the company as a leading cleantech infrastructure play with government backing.",
+        "The 9-point swing in nuclear support tied to recycled fuel messaging indicates significant untapped demand for atomic power if waste concerns are addressed\u2014investors should monitor fuel recycling policy as a material lever for nuclear sector growth.",
+        "Federal energy financing is pivoting toward next-generation technologies (geothermal, advanced nuclear) beyond traditional renewables, suggesting capital will increasingly flow to breakthrough energy infrastructure rather than commodity solar/wind projects."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 8,
+      "originalTitle": "Jingle Bell Hot Rocks"
+    },
+    {
+      "id": "1eec9eed",
+      "title": "Term Sheet",
+      "source": "Fortune / Dan Primack",
+      "date": "2026-12-17",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Long Journey Ventures, a seed-stage VC firm founded by Lee Jacobs, Cyan Banister, and Arielle Zuckerberg, has closed its fifth fund at $236.4 million\u2014double the previous fund\u2014and positions itself as a contrarian investor seeking \"magically weird\" founders while the industry concentrates capital into mega-rounds. The firm has backed notable companies including Crusoe (valued at $30.9 billion), Substrate, Together, and Fawn Friends, an embodied AI startup, arguing that venture capital faces a \"crisis of originality\" as 87.5% of U.S. VC dollars in H1 2026 flowed into rounds exceeding $100 million.",
+      "keyTakeaways": [
+        "Long Journey's strategy of pursuing unconventional founders as a \"second believer\" represents a differentiated thesis in an oversaturated market\u2014seed-stage allocators focused on differentiation should consider whether backing \"weirdos\" (non-consensus founders) offers alpha versus consensus mega-round participation.",
+        "With 87.5% of VC capital concentrated in $100M+ rounds, seed-stage capital deployed into early-stage contrarian bets may face lower competition for deal flow and potentially higher returns if thesis validation occurs\u2014this implies capital allocation efficiency favors smaller fund sizes chasing uncrowded opportunity sets.",
+        "The \"crisis of originality\" in VC suggests the industry is in a herd-mentality phase around AI and established narratives; independent investors with conviction on emerging but non-consensus themes (embodied AI, robotics, biotech adjacencies) may achieve outsized returns by operating counter to mainstream deployment patterns."
+      ],
+      "url": "https://fortune.com/section/term-sheet/",
+      "readTime": 5,
+      "originalTitle": "\u201cWhere are all the independent weirdos?\u201d"
+    },
+    {
+      "id": "619a96c0",
+      "title": "Latitude Media",
+      "source": "Latitude Media",
+      "date": "2026-12-16",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "PJM, the nation's largest grid operator, is facing significant regulatory and legal challenges as it restructures its capacity auction process to handle skyrocketing data center demand. Consumer advocates from Maryland, New Jersey, and Washington D.C. are appealing to federal court to overturn PJM's emergency 15-year contract plan, arguing the price ceiling is too high and costs will unfairly burden ratepayers rather than data centers. The contested auction highlights systemic inefficiencies in PJM's interconnection queue and market design that have become critical bottlenecks in the energy infrastructure serving the AI boom.",
+      "keyTakeaways": [
+        "Data center energy demand is creating urgent capacity shortages that existing grid markets cannot solve efficiently, creating regulatory uncertainty and litigation risk for infrastructure investors dependent on PJM's decisions.",
+        "Long-term contract structures (15-year terms) being proposed as emergency fixes may set precedent for cost allocation between commercial users and ratepayers, directly impacting utility profitability and renewable energy project returns in the PJM region.",
+        "PJM's operational dysfunction presents both risk and opportunity: the grid operator's needed overhaul could favor nimble private operators, storage solutions, and distributed generation while creating headwinds for traditional utility business models in the region."
+      ],
+      "url": "https://www.latitudemedia.com",
+      "readTime": 5,
+      "originalTitle": "A hotly contested auction caps off a messy year at PJM"
+    },
+    {
+      "id": "c3838131",
+      "title": "Latitude Media",
+      "source": "Latitude Media",
+      "date": "2026-12-16",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "NextWave Energy Monitoring and Kipp & Zonen are hosting a webinar addressing a critical pain point in solar asset management: the difficulty of detecting revenue loss across distributed portfolios. The session covers how monitoring quality depends on sensor and data integrity, and how asset managers can distinguish real underperformance from weather variation using exception-based monitoring approaches.",
+      "keyTakeaways": [
+        "Solar portfolios lose revenue 'quietly' rather than through catastrophic failures, creating demand for sophisticated monitoring solutions that can scale across dozens or hundreds of sites\u2014a significant market opportunity for companies providing data analytics and sensor technology.",
+        "Data quality is a competitive moat in solar monitoring; weak underlying sensor data undermines even sophisticated analytics, suggesting investors should evaluate monitoring vendors on measurement rigor alongside algorithmic sophistication.",
+        "As distributed solar deployment accelerates, the ability to aggregate and interpret performance metrics across portfolios becomes critical infrastructure for asset owners managing capital efficiency\u2014positioning monitoring platforms as increasingly essential to solar project ROI."
+      ],
+      "url": "https://www.latitudemedia.com",
+      "readTime": 2,
+      "originalTitle": "What trustworthy solar monitoring looks like"
+    },
+    {
+      "id": "050d0388",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-16",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Stellantis, the multinational conglomerate owning Jeep, Dodge, and European brands like Peugeot and Fiat, is facing severe financial distress, having suspended supplier payments and frozen all nine North American factories due to excess inventory. The company's stock dropped 9% to its lowest level since 2021, raising questions about whether America's traditional Big Three automakers will shrink to a Big Two, with potential policy implications as the emergence of Tesla, Rivian, and Lucid creates new domestic production alternatives that could influence government bailout decisions.",
+      "keyTakeaways": [
+        "Stellantis represents a critical stress test for the traditional auto industry during EV transition; its collapse would mark the first major automotive casualty of the transition and could trigger a wave of M&A or government intervention that reshapes the competitive landscape.",
+        "Unlike the 2009 crisis, policymakers may face less political pressure to bailout legacy automakers given the emergence of domestic EV competitors (Tesla, Rivian, Lucid) that can substitute for lost production capacity, potentially allowing market discipline to operate.",
+        "The interconnection between Chinese EV market penetration, domestic inventory gluts, and legacy automaker profitability signals that tariff and trade policy\u2014not just capital availability\u2014will determine survival rates, creating significant policy risk for investors with exposure to traditional automotive supply chains."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 4,
+      "originalTitle": "Heatmap Daily: The Big Two?"
+    },
+    {
       "id": "69339166",
       "title": "Maddyness",
       "source": "Maddyness",
@@ -28113,17 +28239,17 @@
     {
       "name": "European VC",
       "color": "#059669",
-      "count": 167
+      "count": 168
     },
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 646
+      "count": 648
     },
     {
       "name": "Climate & Energy",
       "color": "#D97706",
-      "count": 603
+      "count": 607
     },
     {
       "name": "Strategy & Thesis",
@@ -28141,5 +28267,5 @@
       "count": 37
     }
   ],
-  "lastUpdated": "2026-12-16T17:41:18.027463Z"
+  "lastUpdated": "2026-12-17T13:54:18.561578Z"
 }
