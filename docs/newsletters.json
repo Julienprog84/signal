@@ -1,6 +1,114 @@
 {
   "newsletters": [
     {
+      "id": "d241b4c2",
+      "title": "Maddyness",
+      "source": "Maddyness",
+      "date": "2026-12-18",
+      "theme": "European VC",
+      "themeColor": "#059669",
+      "region": "Europe",
+      "summary": "European tech startups are unifying under a new organization called 'Startups for Europe,' formed from the merger of Allied for Startups and European Startup Network, led by Atomico's Niklas Zennstr\u00f6m and former French Tech director Kat Borlongan, to increase collective influence on EU policy debates in Brussels. The newsletter also covers Greenly's second acquisition in 2026\u2014a UK food carbon footprint specialist following its Swedish rival acquisition\u2014and highlights a critical AI adoption risk where 66% of employees using AI make decisions without verification, raising questions about workplace AI reliability and governance.",
+      "keyTakeaways": [
+        "European startups are consolidating political advocacy power through a unified lobbying structure, signaling that tech founders believe collective EU-level influence is now essential to competitive advantage and regulatory outcomes",
+        "Greenly's aggressive M&A strategy in carbon accounting (two acquisitions in three months) indicates consolidation in the ESG tech sector where scale and comprehensive solutions are becoming table stakes for market leadership",
+        "AI adoption is outpacing organizational safeguards\u2014the 66% employee trust gap without verification suggests significant operational and reputational risks for portfolio companies relying on AI-driven workflows, requiring VCs to pressure investees on AI governance frameworks"
+      ],
+      "url": "https://www.maddyness.com",
+      "readTime": 5,
+      "originalTitle": "18.12 - Comment la tech europ\u00e9enne veut unifier ses forces pour peser dans les d\u00e9bats \u00e0 Bruxelles"
+    },
+    {
+      "id": "d4d22366",
+      "title": "Deep Tech Newsletter",
+      "source": "Deep Tech Newsletter",
+      "date": "2026-12-18",
+      "theme": "Deep Tech & Science",
+      "themeColor": "#7C3AED",
+      "region": "Global",
+      "summary": "A deep tech newsletter covering major breakthroughs and funding announcements across nuclear, aerospace, and biotech sectors. Key highlights include scientists achieving a new superconductivity record at minus three degrees Celsius, the DOE authorizing Valar Atomics to independently operate its Ward250 power reactor as the first startup to receive unrestricted operations approval, and substantial government contracts including Hermeus securing a record $921 million DIU contract for high-speed aircraft and Fervo Energy receiving a $4.8 billion DOE loan for geothermal expansion.",
+      "keyTakeaways": [
+        "Nuclear and energy infrastructure is attracting significant government validation and capital: Valar Atomics' DOE clearance for independent reactor operations signals regulatory confidence in startup-led nuclear, while Fervo's $4.8B loan and multiple aerospace contracts indicate aggressive federal backing for deep tech infrastructure with multi-year deployment timelines.",
+        "Superconductivity breakthroughs remain incremental but accelerating toward practical applications: the new record of minus three degrees Celsius represents meaningful progress toward room-temperature superconductors, which could unlock significant value in energy transmission, magnetics, and industrial applications\u2014investors should monitor reproducibility and commercialization timelines closely.",
+        "Macro demand tailwinds are driving sector consolidation and venture scale-up: government demand for defense, energy, and space capabilities is creating rare windows for deep tech companies to scale from R&D to commercial operations, evidenced by multiple nine-figure contracts and the consolidation of Airbus's space business into Cerberus's Republic Space venture."
+      ],
+      "url": "https://deeptechnewsletter.com",
+      "readTime": 8,
+      "originalTitle": "DTN 193: A new superconductivity record"
+    },
+    {
+      "id": "f83462b8",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-18",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Big Tech companies including OpenAI, Google, Nvidia, and Apple are increasingly using \"acqui-hire\" deals to acquire AI talent and technology without full acquisitions, with Nvidia spending $23.9 billion across three such deals since 2025. Regulators are scrutinizing these transactions as potential antitrust violations disguised as hiring arrangements. Meanwhile, healthcare venture capital is expected to shift in 2027 from funding AI tool builders to investing in effective AI deployment, AI-derived therapeutics, and automation services as the sector's VC share dropped to 7.9% from previous highs.",
+      "keyTakeaways": [
+        "Acqui-hire deals represent a regulatory arbitrage opportunity for Big Tech to consolidate AI innovation while avoiding traditional merger scrutiny; antitrust enforcement could significantly impact deal structures going forward",
+        "Healthcare VC investors should rotate capital away from AI infrastructure and toward clinical applications and therapeutics, as 2026 may represent a funding peak for AI tool builders with valuations detaching from fundamentals",
+        "The secondaries market is accelerating with GP-led deals now closing in 2-4 weeks versus traditional timelines, indicating increased market efficiency and potential for compressed exit timelines across the broader VC landscape"
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 8,
+      "originalTitle": "AI\u2019s  trendiest exit strategy"
+    },
+    {
+      "id": "45827fbb",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-18",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Congress has passed a 15-year ban on Chinese electric vehicle imports and sales, targeting companies like BYD and Xiaomi and protecting Detroit automakers like Stellantis from competition until 2042. Meanwhile, the Trump administration is negotiating with China to increase U.S. crude oil exports for refining, while the Federal Energy Regulatory Commission dismissed a challenge from Republican-controlled states against the Midwest's transmission expansion plans, confirming support for regional grid modernization costs.",
+      "keyTakeaways": [
+        "The Chinese EV ban removes a major competitive threat to legacy U.S. automakers (Ford, GM, Stellantis) and domestic EV makers, creating a 15-year protected market window\u2014critical for investors evaluating American automotive and EV battery supply chain opportunities.",
+        "Energy export negotiations signal a pivot toward fossil fuel production alignment with China, potentially benefiting U.S. oil companies and refineries while complicating clean energy transition narratives and creating policy uncertainty for renewable energy investments.",
+        "FERC's transmission approval protects regional grid expansion needed for renewable energy scaling, suggesting institutional support for infrastructure capital deployment despite state-level pushback, creating opportunities in grid modernization and transmission technology sectors."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 5,
+      "originalTitle": "Bye, BYD"
+    },
+    {
+      "id": "2af3cc5f",
+      "title": "Pro Rata",
+      "source": "Axios / Dan Primack",
+      "date": "2026-12-17",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Dragos founder Rob Lee, whose cybersecurity company sold a majority stake to Accenture at $3.25 billion after facing 100+ VC rejections a decade ago, is now a venture partner at Canaan Partners spotlighting a structural shift in the cyber market. Industry experts argue that traditional human-defender models are obsolete and AI-native security built from the ground up is now essential, requiring VCs to develop genuine domain expertise rather than chasing hype. Additionally, Ramp, a corporate spend management platform, raised $3 billion at a $78 billion post-money valuation led by Coatue, signaling continued mega-round activity in enterprise software.",
+      "keyTakeaways": [
+        "AI-native security architectures where autonomous agents perform defense, diagnostics, and security work are replacing legacy human-centric models\u2014VCs without deep operational technology (OT) expertise are making costly mistakes by treating cyber as a monolithic opportunity without understanding critical subsectors like industrial cybersecurity.",
+        "The cyber spending ratio is fundamentally misaligned: 95% historically flows to enterprise IT while only 5% goes to operational technology despite OT having greater national security impact, creating a structural reallocation opportunity for investors who can identify underserved OT-focused plays.",
+        "Cybersecurity is transitioning from hype cycle to locked-in sustained spend driven by genuine capability shifts (new AI model capabilities, national security concerns), meaning winners will be determined by technical differentiation and domain expertise rather than timing alone."
+      ],
+      "url": "https://www.axios.com/newsletters/axios-pro-rata",
+      "readTime": 5,
+      "originalTitle": "Axios Pro Rata: Secure send"
+    },
+    {
+      "id": "527f9e95",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-17",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "A new book by University of Michigan law professor Nick Bagley argues that overly complex administrative procedures and judicial oversight\u2014initially rejected by FDR\u2014have inadvertently become the primary barrier to ambitious federal climate and infrastructure action. The legal regime, termed the \"procedural fetish,\" effectively blocks major climate initiatives like carbon pollution regulation and pipeline shutdowns while paradoxically allowing tax credit-based incentives to proceed, creating a structural disadvantage for direct regulatory approaches over market-based mechanisms.",
+      "keyTakeaways": [
+        "Climate tech and clean energy investors should anticipate that tax-credit-driven business models (like IRA incentives) will remain more viable than companies dependent on direct environmental regulation, creating a structural market skew toward subsidy-dependent vs. regulatory-driven solutions.",
+        "Legal and regulatory risk for infrastructure projects remains elevated; companies pursuing transit, pipeline opposition, or emissions regulation face decades of litigation exposure, making permitting timelines and costs increasingly unpredictable and favoring established players with litigation resources.",
+        "The \"procedural fetish\" represents a fundamental governance bottleneck that may require legislative reform rather than administrative fixes\u2014this is a macro-level constraint on decarbonization velocity that cannot be solved through venture capital or operational efficiency alone."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 5,
+      "originalTitle": "Heatmap Daily: A Well-Meaning Mistake"
+    },
+    {
       "id": "41ebe40d",
       "title": "Maddyness",
       "source": "Maddyness",
@@ -28239,17 +28347,22 @@
     {
       "name": "European VC",
       "color": "#059669",
-      "count": 168
+      "count": 169
+    },
+    {
+      "name": "Deep Tech & Science",
+      "color": "#7C3AED",
+      "count": 38
     },
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 648
+      "count": 650
     },
     {
       "name": "Climate & Energy",
       "color": "#D97706",
-      "count": 607
+      "count": 609
     },
     {
       "name": "Strategy & Thesis",
@@ -28260,12 +28373,7 @@
       "name": "Fintech",
       "color": "#0D9488",
       "count": 66
-    },
-    {
-      "name": "Deep Tech & Science",
-      "color": "#7C3AED",
-      "count": 37
     }
   ],
-  "lastUpdated": "2026-12-17T13:54:18.561578Z"
+  "lastUpdated": "2026-12-18T13:30:48.323474Z"
 }
