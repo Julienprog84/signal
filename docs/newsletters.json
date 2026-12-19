@@ -1,6 +1,96 @@
 {
   "newsletters": [
     {
+      "id": "e64598aa",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-19",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "A structural bifurcation is reshaping venture capital: 696 firms that raised funds between 2021-2023 are estimated to never raise again, with 601 being emerging managers, as large established firms capture institutional allocations during the liquidity drought. Meanwhile, health care AI expansion-stage deals surged to $8.4 billion across 242 deals through Q3 2026, with AI-integrated companies now commanding nearly 30% of expansion-stage health care funding, signaling sustained momentum for 2027.",
+      "keyTakeaways": [
+        "The venture middle market is being hollowed out: Fund 3 is becoming a graveyard for emerging managers, with historical data showing only 25% of Fund 1 firms historically reached Fund 4 status. Emerging managers should expect significantly reduced access to capital unless they demonstrate exceptional early returns.",
+        "Large multi-stage institutional managers are consolidating power during downturns, as their ability to weather liquidity droughts locks in LP allocations\u2014a structural advantage that smaller firms cannot overcome without exceptional track records or niche expertise.",
+        "Health care AI remains a bright spot with $8.4B in expansion-stage deals through Q3 2026 (up 25% YoY), suggesting that AI-integrated health tech companies will continue attracting generalist capital and cross-industry M&A through 2027, making it a defensible sector for investors."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 5,
+      "originalTitle": "696 VC firms may never raise again"
+    },
+    {
+      "id": "b41924fa",
+      "title": "Term Sheet",
+      "source": "Fortune / Dan Primack",
+      "date": "2026-12-18",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "CapitalG investor Mo Jomaa achieved a 5.8x return by backing OpenRouter's $113 million Series B at $1.3 billion valuation in May 2026, before Stripe acquired the company for $7.5 billion three months later. Jomaa's contrarian bet against the consensus narrative favoring Anthropic and OpenAI was grounded in identifying the multi-model, multi-provider future and recognizing OpenRouter's platform value as a unified API gateway. His investment philosophy, influenced by CapitalG's Laela Sturdy, centers on identifying 'outlier metrics'\u2014non-traditional performance indicators like customer loyalty and usage patterns\u2014that distinguish exceptional, fund-returning companies from standard high-growth ventures.",
+      "keyTakeaways": [
+        "Contrarian positioning within hype cycles can generate outsized returns: Jomaa's willingness to bet against the dominant 'Anthropic is eating the world' narrative while others chased AI giants led to a 5.8x return in three months, suggesting value exists in questioning consensus among investors during bubble conditions.",
+        "Look beyond traditional growth metrics for 'outlier metrics' that signal enduring competitive advantages\u2014such as involuntary customer churn rates, usage stickiness, or network effects\u2014rather than relying solely on user acquisition and revenue growth rates that often drive overvaluation in frothy markets.",
+        "Infrastructure and platform plays enabling fragmented markets may outperform concentrated bets on market winners: As the AI ecosystem becomes more competitive with open-weight models gaining traction, neutral platforms aggregating multiple providers are becoming more strategically valuable than dominance by any single provider."
+      ],
+      "url": "https://fortune.com/section/term-sheet/",
+      "readTime": 5,
+      "originalTitle": "Outlier metrics"
+    },
+    {
+      "id": "1da70ff2",
+      "title": "Pro Rata",
+      "source": "Axios / Dan Primack",
+      "date": "2026-12-18",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Global M&A reached $5 trillion in 2026, up 18% from 2025 but below the 2021 record of $5.47 trillion, with U.S. deals accounting for over half at $2.65 trillion. The FTC and DOJ issued a joint warning that large acqui-hires are subject to antitrust review, explicitly targeting Big Tech companies like Meta and Nvidia that have used this strategy to avoid regulatory scrutiny. Databricks raised $4 billion at a $236 billion valuation with CEO Ali Ghodsi signaling aggressive acquisition appetite and plans for a future IPO once OpenAI and other AI giants go public.",
+      "keyTakeaways": [
+        "FTC-DOJ antitrust crackdown on acqui-hires creates new M&A friction: Big Tech's historical ability to acquire talent without regulatory review is ending, forcing companies to either report deals or restructure acquisitions as traditional transactions, which may slow strategic hiring in competitive talent markets.",
+        "U.S. M&A is consolidating rather than diversifying: The 23% value increase paired with 20% deal count decline signals mega-deals dominating while mid-market activity weakens; capital is concentrating in larger transactions with better risk-adjusted returns.",
+        "Late-stage venture capital remains acquisition-focused despite valuation pressures: Databricks and other unicorns are actively pursuing bolt-on acquisitions despite public market uncertainty, suggesting private company M&A will remain robust independent of IPO timing."
+      ],
+      "url": "https://www.axios.com/newsletters/axios-pro-rata",
+      "readTime": 5,
+      "originalTitle": "Axios Pro Rata: $5 trillion year"
+    },
+    {
+      "id": "bbad8f22",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-18",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Despite a recent permitting deal, the Trump administration is maintaining a freeze on wind energy projects, with the Department of Defense reversing approvals for dozens of wind initiatives according to a new court filing. This action signals continued regulatory headwinds for the renewable energy sector despite prior negotiations suggesting a compromise on permitting procedures.",
+      "keyTakeaways": [
+        "Wind energy companies face significant execution risk as federal approvals are being reversed retroactively, creating uncertainty for projects in advanced stages of development and threatening near-term revenue recognition.",
+        "The permitting deal announced does not translate to actual project advancement, suggesting investors should closely scrutinize the gap between political agreements and actual regulatory implementation in the clean energy space.",
+        "This policy reversal creates a structural headwind for the renewable energy sector that could benefit incumbent fossil fuel producers and delay the energy transition, potentially reshaping capital allocation decisions in the power generation sector."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 2,
+      "originalTitle": "Despite Permitting Deal, Trump\u2019s Wind Freeze Is Still On"
+    },
+    {
+      "id": "2546350d",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-18",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Congress passed the Connected Vehicle Security Act banning Chinese-made cars and trucks for 15 years, with the bill heading to President Trump's desk. The legislation strengthens a Biden-era ban and has gained support from the United Auto Workers union, which sees it as protection against job losses in the auto industry. Meanwhile, the Trump administration's wind project permitting approvals have been partially reversed, with the Department of Defense walking back approvals for at least 77 wind projects despite recent permitting reform deals.",
+      "keyTakeaways": [
+        "The EV supply chain is now a major political battleground with bipartisan support for Chinese auto restrictions, creating potential competitive advantages for domestic and allied automakers while blocking market entry for Chinese competitors for at least 15 years",
+        "Despite permitting reforms, regulatory risk remains high for renewable energy projects\u201477 wind permits were reversed by DoD after initial approval, signaling policy volatility that could impact capital allocation to clean energy infrastructure",
+        "Labor unions are successfully leveraging policy wins on trade and permitting issues to shift focus toward broader demands like R&D spending and anti-buyback positions, potentially reshaping corporate strategy in the auto and energy sectors"
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 4,
+      "originalTitle": "Heatmap Daily: The New EV Ban, El Ni\u00f1o, and Wind Denials"
+    },
+    {
       "id": "d241b4c2",
       "title": "Maddyness",
       "source": "Maddyness",
@@ -28345,6 +28435,16 @@
   ],
   "themes": [
     {
+      "name": "VC & Deal Flow",
+      "color": "#E84B2E",
+      "count": 653
+    },
+    {
+      "name": "Climate & Energy",
+      "color": "#D97706",
+      "count": 611
+    },
+    {
       "name": "European VC",
       "color": "#059669",
       "count": 169
@@ -28353,16 +28453,6 @@
       "name": "Deep Tech & Science",
       "color": "#7C3AED",
       "count": 38
-    },
-    {
-      "name": "VC & Deal Flow",
-      "color": "#E84B2E",
-      "count": 650
-    },
-    {
-      "name": "Climate & Energy",
-      "color": "#D97706",
-      "count": 609
     },
     {
       "name": "Strategy & Thesis",
@@ -28375,5 +28465,5 @@
       "count": 66
     }
   ],
-  "lastUpdated": "2026-12-18T13:30:48.323474Z"
+  "lastUpdated": "2026-12-19T12:52:54.296441Z"
 }
