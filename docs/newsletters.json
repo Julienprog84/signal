@@ -1,6 +1,24 @@
 {
   "newsletters": [
     {
+      "id": "f457b819",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-20",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Fintech funding grew only 8% in 2026, significantly trailing the 80% growth in overall VC and 116% surge in AI, as the sector struggles to capitalize on generative AI due to regulatory constraints. Despite this slowdown, major rounds from Ramp ($3B at $78B valuation) and Monzo ($500M+ raise at $9.4B valuation) signal renewed investor interest, with VCs anticipating agentic payments and stablecoins will drive the next growth phase after fintech dropped from third to ninth place in investor priorities since ChatGPT's arrival.",
+      "keyTakeaways": [
+        "Fintech's regulatory barriers prevented early adoption of generative AI, causing the sector to miss the initial AI investment wave\u2014investors should monitor whether emerging applications in agentic payments and stablecoins can reignite capital flows or if the sector remains structurally disadvantaged versus AI-native verticals.",
+        "The gap between fintech's 8% growth and overall VC's 80% growth represents significant capital reallocation away from the vertical; investors must reassess fintech's role in portfolios given it now ranks ninth by deal value versus third in 2022, with mega-rounds like Ramp and Monzo potentially masking sector-wide underperformance.",
+        "The emergence of agentic AI and stablecoins as anticipated growth drivers suggests fintech's next phase depends on solving specific regulatory-compliant use cases rather than broad AI integration, implying concentrated bets on companies addressing payment automation and digital currency infrastructure rather than diversified exposure."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 5,
+      "originalTitle": "Fintech missed the AI boom. Now what?"
+    },
+    {
       "id": "e64598aa",
       "title": "PitchBook",
       "source": "PitchBook",
@@ -28437,7 +28455,7 @@
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 653
+      "count": 654
     },
     {
       "name": "Climate & Energy",
@@ -28465,5 +28483,5 @@
       "count": 66
     }
   ],
-  "lastUpdated": "2026-12-19T12:52:54.296441Z"
+  "lastUpdated": "2026-12-20T12:57:57.498674Z"
 }
