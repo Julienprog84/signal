@@ -1,6 +1,132 @@
 {
   "newsletters": [
     {
+      "id": "b74ff8b5",
+      "title": "Maddyness",
+      "source": "Maddyness",
+      "date": "2026-12-21",
+      "theme": "European VC",
+      "themeColor": "#059669",
+      "region": "Europe",
+      "summary": "Mistral AI, a French AI decacorn, launched two new open-weight models\u2014Mistral 5 Nano and Mistral 5 Flash\u2014developed in partnership with Nvidia, positioning itself competitively in the open-weight segment. The newsletter also highlights five European startups focused on technological sovereignty across AI, quantum computing, cybersecurity, infrastructure, and energy that raised funding in 2026 and warrant close monitoring as Europe seeks to reclaim control over critical technologies.",
+      "keyTakeaways": [
+        "Mistral's strategic focus on open-weight models with Nvidia backing differentiates it from closed-source competitors and signals a viable alternative path for European AI champions to capture market share without direct competition with OpenAI's proprietary approach.",
+        "European VCs should monitor the five emerging startups in critical tech sovereignty domains, as regulatory tailwinds (AI Act Article 27 enforcement on December 2, 2027) and geopolitical incentives create favorable conditions for capital deployment in infrastructure and compliance-focused AI solutions.",
+        "The EU's technological sovereignty agenda is creating a multi-year investment thesis across multiple verticals; companies addressing regulatory requirements and critical infrastructure gaps will likely attract both VC and strategic capital from established players like Sopra Steria in 2027."
+      ],
+      "url": "https://www.maddyness.com",
+      "readTime": 8,
+      "originalTitle": "21.12 - Mistral et Nvidia, une lune de miel qui dure"
+    },
+    {
+      "id": "bc6b74a4",
+      "title": "Latitude Media",
+      "source": "Latitude Media",
+      "date": "2026-12-21",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Paces analyzed 40 M&A diligence studies in the energy sector and found that over 75% of data rooms contained material issues significant enough to halt or stop deals. With U.S. energy projects now taking more than five years to reach commercial operation, buyers are paying premiums to acquire developed projects and skip development timelines, though this strategy does not eliminate underlying risks associated with aging due diligence documentation.",
+      "keyTakeaways": [
+        "Three-quarters of energy M&A transactions have material data room deficiencies, suggesting significant operational and legal risk exists even in bought projects; buyers should implement rigorous independent verification protocols rather than relying solely on seller-supplied documentation.",
+        "The 5+ year development timeline creates a market inefficiency where buyers are willing to pay acquisition premiums for ready-to-operate assets, but this pricing power for sellers may compress if data room quality issues become deal-stoppers more frequently.",
+        "The energy transition is creating a bifurcated market where development risk and timeline certainty command substantial valuations; investors should focus on platforms that can rapidly remediate data room issues or acquire projects with the most complete, recently verified documentation."
+      ],
+      "url": "https://www.latitudemedia.com",
+      "readTime": 3,
+      "originalTitle": "Buy vs. Build: What Energy Buyers Are Paying For"
+    },
+    {
+      "id": "1c046a08",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-21",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "White Wolf Capital is exploring a sale of NSC Staffing, a skilled-trades placement firm that grew EBITDA from $4 million to nearly $40 million over a decade by supplying personnel to data centers and AI infrastructure projects. Meanwhile, venture capitalists who launched funds during the 2021-2022 peak are facing a difficult third fund raise, as LPs demand cash distributions rather than paper gains, with only 61% of two-fund managers historically able to raise a third fund.",
+      "keyTakeaways": [
+        "AI infrastructure buildout is creating significant M&A opportunities in unsexy but resilient sectors like skilled trades staffing, where demand for welders, electricians, and HVAC technicians far exceeds supply\u2014the construction industry needs 349,000 net new workers this year alone.",
+        "The venture industry is becoming structurally K-shaped, with established mega-managers thriving while younger 2021-2022 vintage fund managers struggle in their third raise due to poor cash-on-cash returns, creating potential distress in emerging manager fundraising.",
+        "Two potential catalysts could rescue the 2021 VC class: either broader public market appetite for AI companies beyond megacaps, or lower inflation and rates that redirect LP capital back into riskier venture assets."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 5,
+      "originalTitle": "Cashing out on  AI\u2019s  blue-collar boom"
+    },
+    {
+      "id": "13407927",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-21",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "A federal court ordered the Department of Energy to reinstate billions in cancelled clean energy grants, reviving funding for regional hydrogen hubs like California's ARCHES project. Amazon announced a 20-year power purchase agreement with Vistra for Pennsylvania's Beaver Valley Nuclear Plant and committed to finance an expansion with 12 small modular reactors from X-energy, in which Amazon holds an equity stake, adding 960 megawatts of capacity. The Latin American nuclear sector is gaining attention as regulators convene at an International Atomic Energy Agency summit to establish best practices for the region.",
+      "keyTakeaways": [
+        "Federal reinstatement of clean energy grants signals policy reversal and creates near-term capital deployment opportunities for hydrogen infrastructure projects, particularly benefiting West Coast hubs like ARCHES that could unlock hundreds of thousands of jobs and attract private investment.",
+        "Amazon's dual strategy\u2014combining legacy nuclear plant power purchases with new small modular reactor construction\u2014validates SMR commercialization and positions X-energy as a market leader; this hybrid approach reduces technology risk while securing long-term energy supply for hyperscale data center operations.",
+        "Latin America emerging as a growth frontier for nuclear energy presents export opportunities for U.S. reactor manufacturers and signals a shift in global energy infrastructure away from coal toward carbon-free baseload power in developing economies."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 8,
+      "originalTitle": "All I Want for Christmas Is H2"
+    },
+    {
+      "id": "40eced14",
+      "title": "Term Sheet",
+      "source": "Fortune / Dan Primack",
+      "date": "2026-12-21",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Fortune's Term Sheet newsletter previews its 2027 Crystal Ball predictions from dealmakers, highlighting expectations for AI wealth creation, U.S.-China tech competition, grid cybersecurity vulnerabilities, and open-source model development. The newsletter also covers recent venture funding rounds including Avla's $47 million Series funding, ORCA Computing's \u00a332 million quantum computing raise, and Sugar.fit's $17 million Series B for diabetes care.",
+      "keyTakeaways": [
+        "AI wealth is creating a new generation of 30-something millionaires with concentrated stock positions and different wealth management needs than traditional clients\u2014venture firms should anticipate disruption in wealth advisory services targeting this demographic.",
+        "U.S.-China competition will increasingly focus on semiconductors and critical minerals in 2027, suggesting capital deployment opportunities in domestic semiconductor, rare earth, and energy independence technologies.",
+        "Grid cybersecurity vulnerabilities are expected to drive substantial investment in residential solar, batteries, and energy independence systems\u2014a potential macro tailwind for clean energy and distributed power startups."
+      ],
+      "url": "https://fortune.com/section/term-sheet/",
+      "readTime": 5,
+      "originalTitle": "Looking forward"
+    },
+    {
+      "id": "27c433ee",
+      "title": "Pro Rata",
+      "source": "Axios / Dan Primack",
+      "date": "2026-12-21",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "The Senate passed the Protect College Sports Act of 2026, which paradoxically creates clearer economic visibility for private equity investment in college athletics despite initial proposals to restrict PE involvement. The legislation establishes salary caps for student-athletes, transfer rules, and coach buyout restrictions, while including only disclosure requirements\u2014not prohibitions\u2014on foreign sovereign wealth fund participation, effectively smoothing the path for PE firms to enter the space. Meanwhile, Warburg Pincus exited Fetch Pet Insurance through a $1.2 billion sale to Progressive, demonstrating successful portfolio monetization in the InsurTech space after tripling covered pets from 2019 acquisition through a dividend recap earlier this year.",
+      "keyTakeaways": [
+        "PE firms now have a regulatory green light to pursue college sports deals: the Protect College Sports Act removed proposed PE bans and only mandates disclosure of foreign funding, creating a smoother pathway for the small handful of firms already exploring opportunities in this previously opaque sector.",
+        "The legislation's 75% pooling requirement for media rights suggests persistent fragmentation and smaller individual deals, creating multiple entry points for PE capital rather than winner-take-all consolidation, which could favor sponsors with deep pockets and regional expertise.",
+        "The Fetch Pet Insurance sale validates the InsurTech exit strategy and cross-selling potential within larger insurance platforms, suggesting PE should look for similar distribution arbitrage opportunities where venture-backed specialty insurers can plug into established carrier customer bases."
+      ],
+      "url": "https://www.axios.com/newsletters/axios-pro-rata",
+      "readTime": 4,
+      "originalTitle": "Axios Pro Rata: College cash"
+    },
+    {
+      "id": "ecee576c",
+      "title": "Fintech Business Weekly",
+      "source": "Jason Mikula",
+      "date": "2026-12-20",
+      "theme": "Fintech",
+      "themeColor": "#0D9488",
+      "region": "Global",
+      "summary": "Evolve Bank & Trust settled with New York's Attorney General for $1.1 million over its mishandling of a Russian ransomware attack by Lockbit that exposed 33 terabytes of sensitive customer data including Social Security numbers and banking credentials. The incident highlighted critical security failures in Evolve's Azure infrastructure and core banking systems, raising regulatory and cybersecurity concerns across the fintech industry amid ongoing debanking-related compliance pressures.",
+      "keyTakeaways": [
+        "Banking-as-a-service providers face intensified regulatory scrutiny and enforcement risk: Evolve's $1.1M settlement signals regulators will penalize inadequate cybersecurity practices, potentially affecting regulatory approval and capital requirements for other fintech infrastructure companies.",
+        "Critical infrastructure vulnerabilities in cloud-based banking systems pose systemic risk: Compromise of Azure tenants and Federal Reserve system credentials represents a material operational and compliance liability that could cascade through dependent fintech platforms and payment processors.",
+        "The 'debanking' environment is creating a compliance trap for emerging fintech banks: regulatory pressure on traditional banking relationships combined with weak security practices creates a vicious cycle where alternative banks face both operational vulnerability and legal/reputational damage."
+      ],
+      "url": "https://fintechbusinessweekly.substack.com",
+      "readTime": 4,
+      "originalTitle": "\u201cDebanking\u201d Circus Continues with New Department of Justice Report"
+    },
+    {
       "id": "f457b819",
       "title": "PitchBook",
       "source": "PitchBook",
@@ -28453,19 +28579,24 @@
   ],
   "themes": [
     {
-      "name": "VC & Deal Flow",
-      "color": "#E84B2E",
-      "count": 654
+      "name": "European VC",
+      "color": "#059669",
+      "count": 170
     },
     {
       "name": "Climate & Energy",
       "color": "#D97706",
-      "count": 611
+      "count": 613
     },
     {
-      "name": "European VC",
-      "color": "#059669",
-      "count": 169
+      "name": "VC & Deal Flow",
+      "color": "#E84B2E",
+      "count": 657
+    },
+    {
+      "name": "Fintech",
+      "color": "#0D9488",
+      "count": 67
     },
     {
       "name": "Deep Tech & Science",
@@ -28476,12 +28607,7 @@
       "name": "Strategy & Thesis",
       "color": "#0891B2",
       "count": 44
-    },
-    {
-      "name": "Fintech",
-      "color": "#0D9488",
-      "count": 66
     }
   ],
-  "lastUpdated": "2026-12-20T12:57:57.498674Z"
+  "lastUpdated": "2026-12-21T16:28:15.363493Z"
 }
