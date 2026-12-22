@@ -1,6 +1,96 @@
 {
   "newsletters": [
     {
+      "id": "664b6944",
+      "title": "Maddyness",
+      "source": "Maddyness",
+      "date": "2026-12-22",
+      "theme": "European VC",
+      "themeColor": "#059669",
+      "region": "Europe",
+      "summary": "French Tech experienced a landmark 2026 with historic AI fundraises and multi-billion dollar deals alongside industrial and legal setbacks. The newsletter highlights the top 10 stories defining the ecosystem, while examining the Saclay plateau's emergence as a French innovation hub and the new unified European advocacy group \"Startups for Europe\" positioning itself to influence Brussels policymaking.",
+      "keyTakeaways": [
+        "French AI startups (particularly Mistral) are attracting record-breaking capital, signaling investor conviction in European AI capabilities despite competition from US and China\u2014watch for consolidation and acquisition targets in this segment.",
+        "European SaaS companies face an existential pricing model crisis: AI integration reduces end-user headcount at customer sites, eroding the per-seat revenue model that powers profitability, requiring immediate business model innovation.",
+        "Political unification of European tech through \"Startups for Europe\" under established operators (Atomico's Zennstr\u00f6m, ex-French Tech leadership) suggests the region is professionalizing its advocacy to secure favorable regulation and funding policy\u2014a macro tailwind for European-domiciled venture capital."
+      ],
+      "url": "https://www.maddyness.com",
+      "readTime": 8,
+      "originalTitle": "22.12 - Les 10 actus qui ont marqu\u00e9 la French Tech en 2026"
+    },
+    {
+      "id": "7683b54a",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-22",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Lightyear Capital is in advanced talks to invest in Freeman Mathis & Gary, a 650-attorney insurance-defense law firm, marking the second major PE push into law firm consolidation in as many weeks following Aquiline Capital's letter of intent for Tyson & Mendes at 16-17x EBITDA multiples. Canadian defense tech startups struggle to scale beyond seed rounds domestically, with median late-stage funding at $3.4 million versus $20.7 million in the US, forcing reliance on cross-border US investor syndicates for growth. Meanwhile, RiverBay Capital, a spinout from UBS O'Connor led by former co-heads Baxter Wasson and Rodrigo Trelles, is raising $1 billion for its debut credit solutions fund targeting lower-middle-market direct lending.",
+      "keyTakeaways": [
+        "Law firm consolidation via MSO structures is attracting serious PE capital; two major deals in consecutive weeks suggest this is becoming a systematic strategy for financial services investors seeking recurring revenue and operational improvements.",
+        "Canadian defense tech faces structural funding constraints at scale; investors should expect continued US-led syndication and eventual US relocation for companies seeking growth capital beyond $5 million Series A rounds.",
+        "Credit market expansion among boutique UBS spinouts indicates ongoing appetite for specialty lending vehicles in lower-middle-market financing, suggesting competition may intensify for direct lending deal flow in the $5-50 million range."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 5,
+      "originalTitle": "Lightyear lines up law firm deal"
+    },
+    {
+      "id": "177d4e50",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-22",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "A mining spill at Anglo American's Los Bronces copper mine in Chile\u2014which holds 2% of world reserves\u2014has halted operations and raised concerns about drinking water contamination for Santiago, highlighting supply chain vulnerabilities as copper prices surge amid AI demand. The Nuclear Company took its first regulatory step toward building a six-unit Westinghouse AP1000 nuclear station in Kentucky by notifying the Nuclear Regulatory Commission, adopting China's strategy of replicating large-scale reactor designs to drive down costs.",
+      "keyTakeaways": [
+        "The Los Bronces mine shutdown exposes critical supply chain risk for copper investors; with 2% of global reserves offline and prices near records, any prolonged shutdown could spike material costs for semiconductor, EV battery, and renewable energy infrastructure projects",
+        "The Nuclear Company's formal NRC notification signals that institutional capital is now backing modular, replicable nuclear construction at scale; this represents a potential competitive threat to distributed microreactor startups backed by DOE and others",
+        "Environmental and regulatory risks are increasingly material to mining economics\u2014Anglo American's forced 10-day suspension and presidential pressure from Chile demonstrates that ESG compliance failures can rapidly impair supply and trigger geopolitical friction in critical mineral markets"
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 5,
+      "originalTitle": "Brass Tacks"
+    },
+    {
+      "id": "f4b358a8",
+      "title": "Term Sheet",
+      "source": "Fortune / Dan Primack",
+      "date": "2026-12-22",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "A finance reporter expresses serious concerns about the opacity and risk concentration in AI infrastructure financing, where off-balance-sheet commitments and GPU-backed loans obscure the true leverage picture. Combined liabilities for major tech companies (Nvidia, Microsoft, Google, Amazon, Meta, etc.) reached $2 trillion as of November 2026, while less visible commitments including long-term leases and chip value guarantees tripled to $4.8 trillion\u2014creating a complex web of private credit, bonds, and circular financing arrangements that makes it difficult to identify who ultimately bears the risk if the buildout stalls.",
+      "keyTakeaways": [
+        "Risk is increasingly hidden in off-balance-sheet arrangements: Long-term GPU leases, purchase commitments, and special-purpose vehicles that hold chips sit outside traditional balance sheet reporting, meaning companies' true debt obligations may be significantly understated and harder for investors to evaluate.",
+        "Circular financing creates contagion risk: Multiple financial institutions (Blackstone, Apollo, BlackRock, Goldman Sachs, JPMorgan Chase, Morgan Stanley) are entangled in overlapping commercial relationships with the same borrowers, potentially amplifying systemic exposure if a major player faces difficulties.",
+        "The AI infrastructure boom's financial structure resembles previous bubbles but with worse transparency: Unlike telecom or dot-com era deals, modern GPU and data center financing operates through opaque private markets, making it nearly impossible to track aggregate leverage or identify concentration of risk among a small group of counterparties."
+      ],
+      "url": "https://fortune.com/section/term-sheet/",
+      "readTime": 5,
+      "originalTitle": "The vibes are off"
+    },
+    {
+      "id": "a5247c68",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-21",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "More than 850 U.S. towns and counties now have active restrictions or moratoriums on data center construction, up from over 500 in July 2026, according to a Heatmap Pro survey. While the pace of new ordinances has slowed since October, the regulatory barriers reflect persistent local political backlash against data centers' energy consumption and emissions impact, with six additional states expected to impose stricter policies when Democratic administrations take office in January.",
+      "keyTakeaways": [
+        "Data center developers face a fragmented regulatory landscape that is becoming increasingly hostile\u2014850+ jurisdictions with restrictions means companies must navigate complex local approval processes and may face project delays or cancellations, impacting the supply chain for cloud computing and AI infrastructure.",
+        "The slowdown in new restrictions (162 ordinances since October vs. 220 from July-September) suggests the market may be finding an equilibrium, but capital allocation to data center infrastructure will face higher siting costs and longer permitting timelines, favoring developers with established relationships in permissive regions.",
+        "The data center boom is creating a political liability for tech companies and AI development\u2014this regulatory friction, combined with declining public support for data centers and their association with nuclear power concerns, represents a structural headwind for growth in computing infrastructure that could redirect investment toward alternative power solutions or offshoring."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 3,
+      "originalTitle": "Heatmap Daily: New Data Center Data"
+    },
+    {
       "id": "b74ff8b5",
       "title": "Maddyness",
       "source": "Maddyness",
@@ -28581,17 +28671,17 @@
     {
       "name": "European VC",
       "color": "#059669",
-      "count": 170
-    },
-    {
-      "name": "Climate & Energy",
-      "color": "#D97706",
-      "count": 613
+      "count": 171
     },
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 657
+      "count": 659
+    },
+    {
+      "name": "Climate & Energy",
+      "color": "#D97706",
+      "count": 615
     },
     {
       "name": "Fintech",
@@ -28609,5 +28699,5 @@
       "count": 44
     }
   ],
-  "lastUpdated": "2026-12-21T16:28:15.363493Z"
+  "lastUpdated": "2026-12-22T14:43:19.218189Z"
 }
