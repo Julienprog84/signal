@@ -1,6 +1,132 @@
 {
   "newsletters": [
     {
+      "id": "9e8888cc",
+      "title": "Maddyness",
+      "source": "Maddyness",
+      "date": "2026-12-23",
+      "theme": "European VC",
+      "themeColor": "#059669",
+      "region": "Europe",
+      "summary": "French fintech unicorn Pigment is reportedly being acquired by German software giant SAP just two months after completing its Series E funding round at a $2.3 billion valuation. The acquisition represents a significant exit for the European venture capital ecosystem and highlights accelerating consolidation among high-growth European startups by larger strategic acquirers.",
+      "keyTakeaways": [
+        "Post-Series E acquisitions are becoming common exit paths for European unicorns\u2014Pigment's rapid SAP acquisition suggests strategic buyers may be moving faster than traditional IPO timelines, particularly for profitable or near-profitability fintech platforms.",
+        "The $2.3B Series E valuation followed by an imminent acquisition indicates potential overvaluation or strategic value realization; investors should monitor whether SAP's acquisition price exceeds or justifies this recent round, signaling market sentiment on European fintech multiples.",
+        "Cross-border strategic acquisitions of European tech unicorns by larger enterprise software players (SAP is German, Pigment is French) may accelerate as AI and automation reshape financial operations\u2014this trend could reduce the pool of independent European IPO candidates and reshape regional venture exit strategies."
+      ],
+      "url": "https://www.maddyness.com",
+      "readTime": 3,
+      "originalTitle": "23.12 - Pigment en passe d\u2019\u00eatre rachet\u00e9 par SAP"
+    },
+    {
+      "id": "18d91b0d",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-23",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Venture capital closed 38,977 deals globally in 2026, with AI companies capturing 71% of disclosed deal value, while just five megadeals (OpenAI, Anthropic, xAI, and Waymo) accounted for 28.3% of total VC value. The evergreen fund landscape is shifting as direct lending strategies face redemption pressures following software borrower concerns, with capital flows redirecting toward PE, VC, and infrastructure funds. Private equity sponsors increasingly sell minority stakes to generate LP distributions while maintaining control, though incoming investors negotiate protective terms that may undervalue headline acquisition prices.",
+      "keyTakeaways": [
+        "AI concentration risk is severe in VC: the top 99 deals represent only 0.25% of deal count but capture 50% of all disclosed dollars, indicating extreme capital concentration in a handful of companies and sectors.",
+        "Evergreen fund strategies are rotating away from direct lending due to redemption pressure\u2014VC evergreen NAV surged from under $3B in 2024 to $26B today, signaling investor flight-to-quality and AI euphoria driving fund flows.",
+        "Minority stake sales may mask true valuation expectations; sponsors using this structure to satisfy LP distributions while maintaining control should expect sophisticated buyers to demand protective provisions that erode common equity value."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 8,
+      "originalTitle": "The year in VC deals"
+    },
+    {
+      "id": "42af53b5",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-23",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "A climate and energy-focused newsletter covering geopolitical energy crises and clean energy investments. Key stories include U.S. military preparations against Cuba following a fuel blockade that has crippled the island nation and spurred solar production, Trump-backed USA Rare Earth facing potential default on $1.6 billion in government funding despite equity stakes and loans, and Chile suing Anglo American over a copper mine spill\u2014all reflecting tensions between energy security, domestic manufacturing initiatives, and environmental accountability.",
+      "keyTakeaways": [
+        "Government-backed 'national champion' ventures like USA Rare Earth are struggling despite substantial public investment ($277M equity + $1.3B loans), signaling that capital injection alone cannot overcome market fundamentals\u2014a cautionary tale for investors betting on state-directed industrial policy in critical minerals.",
+        "Energy blockades and supply disruptions are driving distributed renewable adoption (solar in Cuba) and geopolitical instability, suggesting investors should monitor how energy scarcity reshapes both conflict risk and clean energy demand in developing economies.",
+        "Mining companies face compounding pressure from environmental litigation (Anglo American) and energy constraints, indicating that copper and rare earth supply chains remain vulnerable to both regulatory and physical disruption\u2014critical for anyone exposed to EV supply chains or green energy transition plays."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 8,
+      "originalTitle": "Havana Yourself a Merry Little Christmas"
+    },
+    {
+      "id": "5fbcbfac",
+      "title": "Pro Rata",
+      "source": "Axios / Dan Primack",
+      "date": "2026-12-23",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Leading venture capitalists predict 2027 will see record venture distributions concentrated among a dozen mega-firms, while midsize VC funds face extinction and many 2018-2021 vintage funds never raise again. The predictions span concentrated returns, geographic shifts (NY closing more funds but SF raising $50B+ more capital), private valuation adjustments following public market downturns, and emerging risks including SPV fraud and private credit stress weighing on PE returns.",
+      "keyTakeaways": [
+        "Venture distributions will hit all-time highs in 2027, but extreme concentration means over half will flow through just 12 firms\u2014signaling a winner-take-most market where smaller LPs face meaningful dry powder risk.",
+        "Midsize VC firms face existential pressure as traditional fundraising becomes nearly impossible for underperforming 2018-2021 funds, while simultaneously VCs shift to fractional hiring, forcing platform/ops services to become a standalone business opportunity.",
+        "Private valuations will lag public market downturns by 6-9 months, creating a valuation reset wave in mid-2027; simultaneously, the $1 trillion projected surge in secondaries volume will bifurcate pricing with premiums for breakout stakes (SpaceX, OpenAI, Anthropic) and steep discounts elsewhere, alongside mounting fraud in SPV offerings."
+      ],
+      "url": "https://www.axios.com/newsletters/axios-pro-rata",
+      "readTime": 5,
+      "originalTitle": "\ud83d\udd2e Axios Pro Rata: 2027 Prediction (Volume II)"
+    },
+    {
+      "id": "be55245c",
+      "title": "Pro Rata",
+      "source": "Axios / Dan Primack",
+      "date": "2026-12-22",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Axios Pro Rata published over 500 venture capital predictions for 2027, with this edition focusing on AI and technology trends. Key predictions include AI agents reaching billion-dollar valuations, compute scarcity driving electricity-style pricing models, frontier AI labs monetizing training data from enterprise workflows, and significant regulatory risks including potential Chinese robotics bans and AI-enabled securities fraud.",
+      "keyTakeaways": [
+        "AI labor market disruption will create backend demand: cutting junior talent to save costs now will backfire as companies lose institutional knowledge and face dependency on smaller, expensive senior talent pools.",
+        "Infrastructure constraints are becoming pricing mechanisms: compute scarcity and data-center permitting issues will force AI pricing models to shift from per-seat to outcome-based or time-of-use pricing, fundamentally changing unit economics.",
+        "Frontier labs are pivoting from commoditized model access to proprietary discovery: rather than selling top-tier models as products, leading AI companies will retain them internally for competitive advantage, reshaping software venture returns."
+      ],
+      "url": "https://www.axios.com/newsletters/axios-pro-rata",
+      "readTime": 5,
+      "originalTitle": "\ud83d\udd2e Axios Pro Rata: 2027 predictions"
+    },
+    {
+      "id": "0b83f3e7",
+      "title": "Benedict Evans",
+      "source": "Benedict Evans",
+      "date": "2026-12-22",
+      "theme": "Strategy & Thesis",
+      "themeColor": "#0891B2",
+      "region": "Global",
+      "summary": "OpenAI's Skydive real-time computer control feature is positioned as a major breakthrough but represents only incremental automation of existing workflows rather than new capabilities, since it lacks access to integrated data sources and APIs. Beyond the headline demos, the more significant implications lie in how real-time audio, video, and computer control could be recombined for different applications, while regulatory capture concerns emerge as Anthropic CEO Dario Amodei claims involvement in writing state AI regulations and restricts competitor access to research.",
+      "keyTakeaways": [
+        "Skydive is a bridge solution for legacy systems without APIs, not a transformative capability\u2014it automates what users already do (like finding emails) rather than enabling new abstractions (like cross-platform intelligence). This suggests AI productivity gains will plateau without systematic API modernization across enterprise software.",
+        "The real competitive moat forms around data integration and cross-system context, not UI automation. Companies controlling APIs and connectors (Salesforce, Microsoft, AWS) are better positioned than those offering screen-scraping solutions.",
+        "Regulatory capture by AI incumbents like Anthropic (writing state laws, restricting research access) could entrench market leaders and slow innovation. This represents a macro risk to venture capital's thesis that AI remains a competitive, open-source-influenced ecosystem."
+      ],
+      "url": "https://www.ben-evans.com/newsletter",
+      "readTime": 8,
+      "originalTitle": "Benedict's Newsletter: No. 674"
+    },
+    {
+      "id": "babdde38",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-22",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Congress has permanently authorized E15 (15% ethanol blend) at gas stations nationwide through the new farm bill, cementing a policy that climate researchers argue is counterproductive. A 2022 influential study found corn-based ethanol has equivalent or worse carbon intensity than gasoline (at least 24% higher), making it a \"Bush-era boondoggle\" despite renewable fuel mandates, though the article highlights ethanol's complex hemispheric history tied to the leaded gasoline phase-out and Brazil's 1970s-80s fuel policies.",
+      "keyTakeaways": [
+        "Permanent E15 authorization signals sustained government support for corn ethanol despite climate science questioning its environmental benefits\u2014investors in agricultural biotech and ethanol production now have regulatory certainty, while cleantech investors focused on genuine carbon reduction should view this as crowding out better alternatives",
+        "The ethanol mandate creates a structural market floor for corn-based fuels through the Renewable Fuels Standard, providing predictable demand but potentially locking in a suboptimal technology that underperforms versus advanced biofuels or electrification pathways",
+        "Policy lock-in around ethanol demonstrates how incumbent agricultural interests can maintain subsidies disguised as climate policy, suggesting carbon-removal and advanced biofuel startups face entrenched competition and may need to target non-mandated markets or international jurisdictions"
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 6,
+      "originalTitle": "Heatmap Daily: Ethanol\u2019s Unlikely Hour"
+    },
+    {
       "id": "664b6944",
       "title": "Maddyness",
       "source": "Maddyness",
@@ -28671,17 +28797,22 @@
     {
       "name": "European VC",
       "color": "#059669",
-      "count": 171
+      "count": 172
     },
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 659
+      "count": 662
     },
     {
       "name": "Climate & Energy",
       "color": "#D97706",
-      "count": 615
+      "count": 617
+    },
+    {
+      "name": "Strategy & Thesis",
+      "color": "#0891B2",
+      "count": 45
     },
     {
       "name": "Fintech",
@@ -28692,12 +28823,7 @@
       "name": "Deep Tech & Science",
       "color": "#7C3AED",
       "count": 38
-    },
-    {
-      "name": "Strategy & Thesis",
-      "color": "#0891B2",
-      "count": 44
     }
   ],
-  "lastUpdated": "2026-12-22T14:43:19.218189Z"
+  "lastUpdated": "2026-12-23T14:31:29.584182Z"
 }
