@@ -1,6 +1,42 @@
 {
   "newsletters": [
     {
+      "id": "51783d9d",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-24",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Lewis Brisbois, an Am Law 100 firm with $852 million in revenue, is exploring private equity backing in what could be the first PE investment in a top-100 law firm, as PE investors target insurance-defense practices for margin improvement through automation and back-office consolidation. Meanwhile, venture capital is shifting away from software toward harder-to-replicate deep tech\u2014robotics and physical AI investments nearly doubled to $50.4 billion by Q3 2026\u2014as AI commoditizes traditional software. The 2021 PE vintage faces slower exit velocities compared to previous cohorts, creating a backlog that sponsors must resolve.",
+      "keyTakeaways": [
+        "PE is aggressively moving upstream in legal services; if Lewis Brisbois deal closes, it signals PE confidence in scaling law firm operations and automation\u2014watch for follow-on deals in top-50 firms with recurring institutional client bases.",
+        "The venture capital market is rotating from software to physical infrastructure plays (robotics, chips, nuclear energy), suggesting investors believe AI commoditization limits returns in pure software and that capital will concentrate in ventures with structural defensibility.",
+        "2021 vintage PE sponsors facing exit headwinds may hold portfolio companies longer or accept lower valuations, creating potential acquisition opportunities for strategic buyers and secondary market activity in 2027."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 5,
+      "originalTitle": "Lewis Brisbois explores PE backing"
+    },
+    {
+      "id": "3f933ef1",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-23",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "More than 800 U.S. local governments enacted data center bans or restrictions in 2026, creating a major backlash against AI infrastructure expansion that dominated midterm politics and permitting debates. Meanwhile, clean energy projects faced ongoing local opposition, though pairing renewables with battery storage improved project approval rates. Heatmap's reporting documented how dozens of data center projects representing $260 billion in planned investment were canceled due to community resistance.",
+      "keyTakeaways": [
+        "Data center opposition has scaled dramatically\u2014from dozens of local bans at year-start to 800+ by year-end\u2014signaling a structural permitting challenge for AI infrastructure that could constrain capital deployment in computing and cloud services sectors throughout 2027.",
+        "Battery storage paired with clean energy projects showed improved approval odds, suggesting hybrid renewable-storage solutions may face less local resistance than standalone projects and could become a preferred investment thesis.",
+        "The $260 billion in scrubbed data center investment and accelerating local restrictions indicate that permitting reform and community engagement strategies will become critical deal factors for infrastructure investors, potentially favoring companies with strong local relationships or siting flexibility."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 3,
+      "originalTitle": "Heatmap Daily: The Double Backlash"
+    },
+    {
       "id": "9e8888cc",
       "title": "Maddyness",
       "source": "Maddyness",
@@ -28795,19 +28831,19 @@
   ],
   "themes": [
     {
-      "name": "European VC",
-      "color": "#059669",
-      "count": 172
-    },
-    {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 662
+      "count": 663
     },
     {
       "name": "Climate & Energy",
       "color": "#D97706",
-      "count": 617
+      "count": 618
+    },
+    {
+      "name": "European VC",
+      "color": "#059669",
+      "count": 172
     },
     {
       "name": "Strategy & Thesis",
@@ -28825,5 +28861,5 @@
       "count": 38
     }
   ],
-  "lastUpdated": "2026-12-23T14:31:29.584182Z"
+  "lastUpdated": "2026-12-24T14:31:33.642250Z"
 }
