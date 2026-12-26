@@ -1,6 +1,24 @@
 {
   "newsletters": [
     {
+      "id": "7460c37c",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-26",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "PitchBook's 2026 research roundup covers critical challenges and opportunities across private markets, including nearly 4,600 PE-backed zombie companies trapped at peak valuations with $860 billion in dry powder in aging funds, alongside emerging opportunities in AI infrastructure, agentic software, obesity therapeutics, and warehouse automation. The newsletter introduces proprietary frameworks for evaluating evergreen funds, interval fund liquidity mechanics, and AI business quality across the Frontier Five companies, while mapping the complex 25-layer AI technology stack and analyzing how agentic systems are reshaping software economics.",
+      "keyTakeaways": [
+        "PE sponsors face a structural liquidity crisis: nearly 4,600 portfolio companies held 5+ years are stuck between unacceptable sponsor valuations and unwilling exit markets, suggesting the low-rate M&A multiples of 2021-2022 were largely unsustainable and may require significant repricing or extended hold periods.",
+        "Evergreen and interval funds are reshaping LP access to illiquid assets, but managers face new liability management complexities around redemption mechanics\u2014investors must scrutinize whether liquidity promises are truly sustainable or sacrificing returns, particularly as these vehicles scale to broader retail investor bases.",
+        "AI is bifurcating into distinct investment narratives: a consolidated Frontier Five commanding disproportionate capital (OpenAI, Anthropic, xAI, Databricks, Safe Superintelligence), and a broader infrastructure/applications stack where agentic AI is shifting competitive advantages from licensing to workflow automation, suggesting capital may be increasingly mispriced in crowded downstream markets like obesity drugs."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 8,
+      "originalTitle": "Our best research of 2026"
+    },
+    {
       "id": "51783d9d",
       "title": "PitchBook",
       "source": "PitchBook",
@@ -28833,7 +28851,7 @@
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 663
+      "count": 664
     },
     {
       "name": "Climate & Energy",
@@ -28861,5 +28879,5 @@
       "count": 38
     }
   ],
-  "lastUpdated": "2026-12-25T14:25:32.911242Z"
+  "lastUpdated": "2026-12-26T13:53:37.649721Z"
 }
