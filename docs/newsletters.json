@@ -1,6 +1,24 @@
 {
   "newsletters": [
     {
+      "id": "e9f989fd",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-27",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "PitchBook's year-end review highlights a turbulent 2026 for private markets marked by AI automation across PE and VC, persistent liquidity constraints, and growing skepticism about valuation practices. Key stories include Ethos Capital's AI-driven PE operations, independent sponsors outperforming traditional buyout funds with 23.8% median returns, and widespread concerns about inflated EBITDA adjustments and misaligned CEO compensation in PE-backed companies.",
+      "keyTakeaways": [
+        "Independent sponsors are delivering superior returns (23.8% median) compared to traditional PE buyout funds, suggesting that smaller, operator-focused teams may be better positioned in the current market environment than large institutional funds.",
+        "EBITDA adjustments have become increasingly aggressive and unrealistic, signaling potential valuation risk in PE portfolios and suggesting LPs should scrutinize exit multiples more carefully as these accounting practices could mask deteriorating fundamentals.",
+        "AI integration is reshaping private markets infrastructure\u2014from automating PE firm operations to creating new legal alternatives like Kepler\u2014which could disrupt traditional fee-based business models and create competitive pressure on established players."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 8,
+      "originalTitle": "The year in private markets"
+    },
+    {
       "id": "7460c37c",
       "title": "PitchBook",
       "source": "PitchBook",
@@ -28851,7 +28869,7 @@
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 664
+      "count": 665
     },
     {
       "name": "Climate & Energy",
@@ -28879,5 +28897,5 @@
       "count": 38
     }
   ],
-  "lastUpdated": "2026-12-26T13:53:37.649721Z"
+  "lastUpdated": "2026-12-27T14:06:59.299374Z"
 }
