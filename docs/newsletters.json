@@ -1,6 +1,24 @@
 {
   "newsletters": [
     {
+      "id": "e23b58f7",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-28",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Private equity buyers are applying stricter underwriting standards to software acquisitions in 2027 after the 2026 market downturn, with deal volume down 27% to 474 buyouts and total value at $35.91 billion. The shift from traditional per-seat SaaS pricing to consumption-based models for AI-powered software has made revenue projections less predictable, causing even Rule of 40-compliant companies to trade at 5-10x revenue multiples instead of their former 10x+ premiums. PE firms are now demanding evidence of sustainable growth, strong retention metrics, regulatory compliance, and AI risk exposure analysis before committing capital at higher financing costs and tighter covenants.",
+      "keyTakeaways": [
+        "Software valuations have undergone a structural reset: companies that previously traded at 10x+ revenue now command mid-single-digit multiples, with weaker performers falling to 2-3x revenue or failing to attract buyers\u2014forcing investors to fundamentally rethink their terminal value models.",
+        "The transition from SaaS recurring revenue to consumption-based pricing for AI-enabled software has eliminated predictability in cash flow forecasts, making the traditional Rule of 40 metric unreliable as a valuation anchor for deal underwriting.",
+        "Only businesses with genuine competitive moats\u2014proprietary infrastructure, core decisioning software, or embedded solutions\u2014are expected to command premium valuations going forward, suggesting PE capital will concentrate on defensible assets rather than broad software plays."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 5,
+      "originalTitle": "How PE will underwrite software next year"
+    },
+    {
       "id": "e9f989fd",
       "title": "PitchBook",
       "source": "PitchBook",
@@ -28869,7 +28887,7 @@
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 665
+      "count": 666
     },
     {
       "name": "Climate & Energy",
@@ -28897,5 +28915,5 @@
       "count": 38
     }
   ],
-  "lastUpdated": "2026-12-27T14:06:59.299374Z"
+  "lastUpdated": "2026-12-28T17:23:48.167013Z"
 }
