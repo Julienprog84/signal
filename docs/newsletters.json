@@ -1,6 +1,24 @@
 {
   "newsletters": [
     {
+      "id": "49351848",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-29",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Nvidia has become central to the AI ecosystem, with 27.2% of global VC deal value ($219.5 billion) involving the chipmaker in 2026, but faces three major tests in 2027: ensuring neocloud customers secure independent financing after Nvidia tightens its buyback commitments, managing frontier labs' public scrutiny as Anthropic goes public and OpenAI prepares to list, and navigating regulatory pressure following a corporate scandal involving CEO Jensen Huang.",
+      "keyTakeaways": [
+        "Neocloud financing crunch: Nvidia's $32 billion buyback guarantee now only activates after startups close independent funding, creating immediate liquidity pressure for GPU rental companies facing higher debt costs and fewer willing lenders.",
+        "Circular financing risk: Seven frontier labs account for 80% of Nvidia's VC-backed deals, many bundled as equity plus GPU purchase commitments; if labs like OpenAI miss growth targets (as reportedly happened in April), both chip orders and Nvidia's equity stakes deteriorate simultaneously.",
+        "Public market accountability: With Anthropic's IPO revealing $901 billion in computing commitments through 2045 and OpenAI expected to list in 2027, Nvidia's historically opaque dealmaking and interdependencies with AI labs will face unprecedented disclosure and investor scrutiny."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 5,
+      "originalTitle": "Nvidia in 2027: What to watch"
+    },
+    {
       "id": "e23b58f7",
       "title": "PitchBook",
       "source": "PitchBook",
@@ -28887,7 +28905,7 @@
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 666
+      "count": 667
     },
     {
       "name": "Climate & Energy",
@@ -28915,5 +28933,5 @@
       "count": 38
     }
   ],
-  "lastUpdated": "2026-12-28T17:23:48.167013Z"
+  "lastUpdated": "2026-12-29T15:32:16.873318Z"
 }
