@@ -1,6 +1,42 @@
 {
   "newsletters": [
     {
+      "id": "0ad910e1",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-30",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Evergreen funds reached $675 billion in net asset value by end of 2026, with US PE evergreen funds growing from $22.2 billion in 2022 to $115.7 billion by September 2026, though expansion is slowing. The sector faces critical liquidity challenges exemplified by Partners Group's June gate capping withdrawals at 5% of NAV, prompting industry innovation including BlackRock's pending SEC approval for exchange-traded interval funds. Meanwhile, retail investor access to private markets is gradually widening following the Labor Department's December 2026 safe harbor rule for 401(k) alternatives, with particular momentum in Europe where PE-backed companies now outnumber listed ones by more than 2-to-1.",
+      "keyTakeaways": [
+        "Liquidity constraints are becoming the primary limiting factor for evergreen fund growth\u2014prorated redemptions at flagship funds could reduce net AUM growth by 1-2% through 2027, signaling that structural solutions like hybrid ETF-interval fund models will determine which managers capture retail capital flows.",
+        "Evergreen fund performance convergence risk: current 10.1% one-year returns exceed drawdown benchmarks at 5.6%, but this gap will compress as evergreen holdings from 2023 onward mature, requiring investors to reassess return assumptions and fee justification.",
+        "Europe's public-to-private shift accelerates capital concentration\u2014with PE take-privates at \u20ac52.8 billion versus \u20ac43.3 billion in PE-backed IPO exits in 2026, the investment landscape is fundamentally restructuring toward illiquidity, making fund structure innovation and secondary market solutions strategically critical."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 5,
+      "originalTitle": "Can evergreen funds keep exits open?"
+    },
+    {
+      "id": "de450535",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-29",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Heatmap News reflects on Tesla's decision to wind down Cybertruck production after a troubled three-year run marked by delivery delays, cost overruns, 11 recalls, and quality issues including faulty accelerators and windshield wipers. The newsletter connects the vehicle's commercial failure to Elon Musk's broader reputational challenges, including his acquisition of X, election involvement, and government role, examining how the truck became emblematic of culture war divisions. The editor also highlights emerging climate tech trends including SpaceX alumni founding climate companies, Anthropic's investment in Frontier Climate, and research showing U.S. natural gas generation capacity expanding faster than China's.",
+      "keyTakeaways": [
+        "Tesla's Cybertruck failure despite massive hype demonstrates execution risk in EV manufacturing\u2014vehicles shipping 2 years late at 2x projected cost with significant quality control problems can destroy brand equity and investor returns regardless of initial market enthusiasm.",
+        "Elon Musk's reputational challenges are creating tangible business consequences; associates and ex-employees are founding competing climate tech ventures, fragmenting talent and capital flows away from Tesla/SpaceX ecosystems into new entrants.",
+        "AI infrastructure buildout is driving unexpected energy demand: frontier AI labs are expanding natural gas capacity faster than China and without disclosed emissions data, suggesting climate tech investors should monitor energy intensity of AI operations and potential regulatory risks around disclosure requirements."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 5,
+      "originalTitle": "Heatmap Daily: A Eulogy for the Cybertruck"
+    },
+    {
       "id": "49351848",
       "title": "PitchBook",
       "source": "PitchBook",
@@ -28905,12 +28941,12 @@
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 667
+      "count": 668
     },
     {
       "name": "Climate & Energy",
       "color": "#D97706",
-      "count": 618
+      "count": 619
     },
     {
       "name": "European VC",
@@ -28933,5 +28969,5 @@
       "count": 38
     }
   ],
-  "lastUpdated": "2026-12-29T15:32:16.873318Z"
+  "lastUpdated": "2026-12-30T14:48:19.512682Z"
 }
