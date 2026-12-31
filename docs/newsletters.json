@@ -1,6 +1,96 @@
 {
   "newsletters": [
     {
+      "id": "3a086ba2",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2026-12-31",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Venture capital enters 2027 with substantial paper gains but minimal actual cash returns to investors, mirroring the precarious position of 2022. Despite two trillion-dollar IPOs in 2026 (SpaceX and Anthropic), most VC funds show negative net distributions of -$202 billion since 2022, with 2022-2025 vintage funds returning only 0.1x or less of paid-in capital. High interest rates, upcoming Fed hikes, and a concentration of AI bets mean the industry faces a potential shakeout unless a wave of AI company IPOs materializes.",
+      "keyTakeaways": [
+        "VC funds are trapped in a liquidity crunch: net distributions to LPs have been negative $202 billion since 2022, and without a sustained IPO boom, 562 firms from the 2021-22 cohort are expected to fail to raise new funds\u2014257 above historical norms.",
+        "Portfolio concentration risk is acute: AI companies now represent 65% of global unicorn value, meaning venture funds have transformed from diversified tech portfolios into a concentrated bet that depends on multiple AI exits succeeding in a high-rate environment without macroeconomic tailwinds.",
+        "Scale advantage is consolidating further: mega-funds ($1B+) captured 68% of 2026 capital and will likely dominate exits and returns, while emerging managers face structural pressure to prove smaller funds justify the risk\u2014a critical shift for LP allocation strategy."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 5,
+      "originalTitle": "VCs' stockings are full of paper gains"
+    },
+    {
+      "id": "ae97097c",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-30",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Heatmap Daily's year-end feature examines seven major energy and climate stories affecting small island nations, highlighting infrastructure vulnerabilities and emerging opportunities in renewable energy sectors. The newsletter showcases how island economies are grappling with aging electrical grids, blackouts, and climate impacts, while also covering emerging technologies like TRISO nuclear fuel and geoengineering regulations that could reshape energy markets.",
+      "keyTakeaways": [
+        "Island nation infrastructure crises present investment opportunities in grid modernization, battery storage, and distributed renewable energy solutions\u2014the U.S. Virgin Islands' ongoing blackouts demonstrate the urgent need for capital deployment in electrical system upgrades.",
+        "Nuclear technology is experiencing renewed investor interest through uprates and advanced fuels like TRISO (produced via Antares Nuclear and BWX Technologies partnership), signaling a shift in how capital allocates within the clean energy sector.",
+        "Geoengineering and climate modification technologies are moving from theoretical to regulatory frameworks, suggesting early-stage policy clarity may drive venture and growth stage investment in this emerging sector over the next 2-3 years."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 8,
+      "originalTitle": "Heatmap Daily: The Year\u2019s 7 Biggest Little Island Stories"
+    },
+    {
+      "id": "27db8237",
+      "title": "Heatmap",
+      "source": "Heatmap News",
+      "date": "2026-12-30",
+      "theme": "Climate & Energy",
+      "themeColor": "#D97706",
+      "region": "Global",
+      "summary": "Heatmap News recaps 2026 as a transformative year for climate and energy policy, marked by Trump administration rollbacks of climate regulations, a U.S.-Israel war with Iran that reshattered global energy markets, and a midterm election that produced a generational GOP defeat on energy issues. Key legislative outcomes included voter rejection of data center expansion (75% opposition in polling), a congressional vote to ease energy infrastructure permitting, and opposition to Chinese EV imports, signaling major shifts in how Americans and policymakers view the energy transition.",
+      "keyTakeaways": [
+        "Data center expansion faces significant public headwinds: 75% of Americans oppose data center construction near their homes as of August 2026, creating regulatory and permitting risk for hyperscalers and infrastructure investors planning AI/cloud buildouts.",
+        "Geopolitical energy shocks are reshaping market dynamics: The U.S.-Israel conflict with Iran sent oil prices surging, demonstrating how quickly energy markets can be disrupted and validating China's strategic pivot to EVs, solar, and energy independence.",
+        "Political momentum is shifting toward building energy infrastructure but blocking Chinese competition: Congress voted to streamline permitting for energy projects while rejecting Chinese EV imports, suggesting capital will flow toward domestic energy and manufacturing but face localization constraints."
+      ],
+      "url": "https://heatmap.news",
+      "readTime": 3,
+      "originalTitle": "Your essential guide to 2027"
+    },
+    {
+      "id": "19abdb24",
+      "title": "Fintech Business Weekly",
+      "source": "Jason Mikula",
+      "date": "2026-12-30",
+      "theme": "Fintech",
+      "themeColor": "#0D9488",
+      "region": "Global",
+      "summary": "Fintech Business Weekly's year-end roundup highlights eight major stories from 2026, with the most-read story detailing how Kontigo, a Venezuelan stablecoin startup backed by Y Combinator, Coinbase Ventures, and DST Global, allegedly facilitated sanctions evasion through major infrastructure providers including Stripe, PayPal, and JPMorgan Chase (via Checkbook). After the reporting, Stripe, Bridge, Rain, and PayPal all cut ties with Kontigo, and Venezuelan regulators suspended the company's license in November, leaving users unable to access funds. The overarching theme reflects systemic risks in fintech: unclear liability chains where intermediaries enable problematic activity until regulatory or reputational pressure forces disconnection.",
+      "keyTakeaways": [
+        "Due diligence on fintech infrastructure providers is critical\u2014major platforms like Stripe and PayPal can inadvertently enable sanctions violations through layers of less-regulated intermediaries, creating sudden exit risks for portfolio companies relying on these payment rails.",
+        "Regulatory arbitrage plays in emerging markets face extreme binary outcomes; Kontigo's profitable currency arbitrage model collapsed overnight when regulators and infrastructure partners withdrew simultaneously, wiping out user access to funds and demonstrating how geopolitical risk can instantly destroy fintech valuations.",
+        "The proliferation of 'virtual account' services and payment orchestration platforms (like Checkbook offering JPMorgan Chase accounts) creates accountability gaps\u2014investors should view these layered solutions as heightened compliance red flags where ultimate responsibility remains ambiguous until enforcement action occurs."
+      ],
+      "url": "https://fintechbusinessweekly.substack.com",
+      "readTime": 8,
+      "originalTitle": "The Best of Fintech Business Weekly 2026"
+    },
+    {
+      "id": "de9b8dd9",
+      "title": "Term Sheet",
+      "source": "Fortune / Dan Primack",
+      "date": "2026-12-30",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "US",
+      "summary": "Fortune's weekly news quiz highlights major wealth movements among billionaires, including Jeff Bezos' 2019 divorce settlement with MacKenzie Scott and recent portfolio losses by Oracle's Larry Ellison and LVMH's Bernard Arnault, who shed a combined $169 billion in wealth. The newsletter also covers Bill Gates' new $10.2 billion nonprofit initiative with minimal overhead and lobbying freedom, plus emerging geopolitical risks to crude oil markets from Cuba.",
+      "keyTakeaways": [
+        "Massive wealth transfers among ultra-high-net-worth individuals (Bezos, Gates, Ellison, Arnault) are reshaping capital allocation, with Gates' employee-free nonprofit model suggesting new philanthropic structures that could impact traditional foundation investment patterns.",
+        "The $169 billion wealth shed by Ellison and Arnault in 2026 projections signals potential liquidity events and portfolio rebalancing in tech and luxury sectors, creating both market volatility and acquisition opportunities.",
+        "Geopolitical risks to commodity markets (Cuba crude exposure) combined with billionaire wealth concentration shifts indicate investors should monitor macro factors affecting energy and emerging market valuations alongside founder/founder-family portfolio moves."
+      ],
+      "url": "https://fortune.com/section/term-sheet/",
+      "readTime": 3,
+      "originalTitle": "Can you guess what Bezos' divorce cost per day?"
+    },
+    {
       "id": "0ad910e1",
       "title": "PitchBook",
       "source": "PitchBook",
@@ -28941,12 +29031,17 @@
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 668
+      "count": 670
     },
     {
       "name": "Climate & Energy",
       "color": "#D97706",
-      "count": 619
+      "count": 621
+    },
+    {
+      "name": "Fintech",
+      "color": "#0D9488",
+      "count": 68
     },
     {
       "name": "European VC",
@@ -28959,15 +29054,10 @@
       "count": 45
     },
     {
-      "name": "Fintech",
-      "color": "#0D9488",
-      "count": 67
-    },
-    {
       "name": "Deep Tech & Science",
       "color": "#7C3AED",
       "count": 38
     }
   ],
-  "lastUpdated": "2026-12-30T14:48:19.512682Z"
+  "lastUpdated": "2026-12-31T14:59:17.469464Z"
 }
