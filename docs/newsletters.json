@@ -1,6 +1,24 @@
 {
   "newsletters": [
     {
+      "id": "5d90812a",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2027-01-01",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "Private equity's bet on bourbon barrels as an uncorrelated asset class is unraveling as US spirits consumption hits 1939 lows, forcing investors to confront illiquid inventory with poor collateral value. Republic National Distributing Company's July bankruptcy filing and the fire-sale of 27,467 Kentucky Owl barrels for just $486 each signal broader distress in a sector that boomed during pandemic lockdowns but now faces oversupply of 16.6 million barrels in Kentucky warehouses alone.",
+      "keyTakeaways": [
+        "Spirits inventory is a terrible collateral asset: whiskey barrels can't be repossessed by distillers (who are already owed money), wholesalers have no long-term contracts to back them, and liquor stores are oversaturated, forcing distressed sales at pennies on the dollar with no alternative buyers.",
+        "PE and credit funds with no spirits expertise made a fatal assumption that barrel-leasing returns were uncorrelated to consumer spending; when tenants stop paying rent and whiskey sits warehoused for years, the diversification thesis collapses entirely.",
+        "The wholesale distribution model is structurally vulnerable: one supplier loss can represent 30% of volume yet leave fixed costs (trucks, warehouses, payroll) intact, creating cascading bankruptcies like RNDC's $11B revenue company filing Chapter 11 in July despite asset sales and debt paydowns."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 5,
+      "originalTitle": "Dry January hits PE's bourbon barrel bets"
+    },
+    {
       "id": "3a086ba2",
       "title": "PitchBook",
       "source": "PitchBook",
@@ -29031,7 +29049,7 @@
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 670
+      "count": 671
     },
     {
       "name": "Climate & Energy",
@@ -29059,5 +29077,5 @@
       "count": 38
     }
   ],
-  "lastUpdated": "2026-12-31T14:59:17.469464Z"
+  "lastUpdated": "2027-01-01T15:28:59.722876Z"
 }
