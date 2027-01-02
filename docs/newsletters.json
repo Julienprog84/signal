@@ -1,6 +1,24 @@
 {
   "newsletters": [
     {
+      "id": "cdd22889",
+      "title": "PitchBook",
+      "source": "PitchBook",
+      "date": "2027-01-02",
+      "theme": "VC & Deal Flow",
+      "themeColor": "#E84B2E",
+      "region": "Global",
+      "summary": "PitchBook analysts predict dealmakers will struggle to achieve their 2027 priorities of unlocking liquidity and monetizing AI investments, with venture capital facing continued shallow exit opportunities and a bifurcated market favoring large managers. Private equity is bracing for rising distressed debt and realized losses from 2020-2022 vintage funds, with rolling PE returns stuck in mid-single digits rather than the customary double-digit range. Data center infrastructure and defense electronics emerge as the strongest deployment areas, while hydrogen and other overheated subsectors present significant downside risks.",
+      "keyTakeaways": [
+        "PE sponsors managing the 2020-2022 vintage crisis should expect credit stress concentrated in CCC-rated credits and software companies, but existing tools may prevent systemic breaks\u2014equity returns will remain pressured with low IRRs and DPI figures throughout 2027.",
+        "Data center buildout for AI infrastructure creates immediate M&A opportunities in HVAC and electrical equipment (105 and outpacing deals made through all of 2025), while defense electronics buyouts have nearly doubled since 2024, offering tactical deployment areas.",
+        "VC market bifurcation between tier-one managers and others will deepen as AI-focused valuations stratify; IPO liquidity remains severely constrained with a narrow 2027 pipeline and most candidates valued below $1 billion, leaving a $276.1 billion net cash flow deficit for venture exits."
+      ],
+      "url": "https://pitchbook.com/news/newsletters",
+      "readTime": 8,
+      "originalTitle": "8 predictions for 2027"
+    },
+    {
       "id": "5d90812a",
       "title": "PitchBook",
       "source": "PitchBook",
@@ -29049,7 +29067,7 @@
     {
       "name": "VC & Deal Flow",
       "color": "#E84B2E",
-      "count": 671
+      "count": 672
     },
     {
       "name": "Climate & Energy",
@@ -29077,5 +29095,5 @@
       "count": 38
     }
   ],
-  "lastUpdated": "2027-01-01T15:28:59.722876Z"
+  "lastUpdated": "2027-01-02T14:11:03.169543Z"
 }
